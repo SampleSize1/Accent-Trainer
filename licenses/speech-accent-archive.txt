@@ -1,0 +1,20 @@
+Speech Accent Archive
+Steven H. Weinberger, George Mason University
+https://accent.gmu.edu/
+
+The recordings this tool plays, the paragraph the speakers read (data/passage.js) and the
+speaker details in data/speakers.js come from the Speech Accent Archive and are licensed under
+Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0):
+https://creativecommons.org/licenses/by-nc-sa/4.0/
+
+That means: credit the archive, do not use the material commercially, and share anything built
+from it under the same licence.
+
+Changes made here: speakers are grouped into accents (data/accents.js decides how), a few
+birthplace entries are tidied, and second-language speakers who began English very young are left
+out. If the tool hosts its own audio files (the audio/ folder), those are the archive's
+recordings with silence trimmed from both ends, loudness evened out and re-encoded as MP3.
+
+How to cite the archive:
+Weinberger, Steven. (2015). Speech Accent Archive. George Mason University.
+Retrieved from http://accent.gmu.edu
