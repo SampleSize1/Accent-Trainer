@@ -1,3 +1,4 @@
+// @ts-check
 /* What the tool remembers between visits. Everything stays in this browser (see progress.js). */
 import { emptyStats } from './core/stats.js';
 

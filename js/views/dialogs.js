@@ -1,3 +1,4 @@
+// @ts-check
 /* Overlays: confirming something that cannot be undone, and picking a set of one's own. */
 import { h } from '../dom.js';
 import { t } from '../text.js';

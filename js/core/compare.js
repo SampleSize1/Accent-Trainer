@@ -1,3 +1,4 @@
+// @ts-check
 /* Telling two accents apart: the written tip for the pair, and their cues lined up by kind. */
 import { cuesFor, lineage } from './tree.js';
 

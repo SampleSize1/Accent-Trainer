@@ -10,13 +10,13 @@ Made by [@samplesize_1](https://www.instagram.com/samplesize_1/). Every voice co
 
 - 70 accents in a tree: families (Romance, Slavic, East Asian…), the accents in them (Spanish, Russian, Korean…) and regional varieties (Southern US, Northern England, Gulf Arabic…)
 - A course of 23 sets in four levels, from "which part of the world?" down to regions of one country, plus sets you pick yourself
-- **Learn**: what gives each accent away, tied to the exact words of the paragraph where you can hear it, with many voices to step through
+- **Explore**: what gives each accent away, tied to the exact words of the paragraph where you can hear it, with many voices to step through
 - **Compare**: two accents side by side on the same opening lines, with their differences lined up
-- **Practice**: hear a clip, choose, and see who was speaking and why. Accents you miss come up more often, a missed recording returns a few questions later, and no voice is used twice in a row
-- **Test**: a score on voices that never appear in Practice, so it measures whether you know the accent and not the people
-- **Progress**: how each set is going and which accents you mix up, with a one-click drill for any pair
+- **Learn**: hear a clip, choose, and see who was speaking and why. Accents you miss come up more often, a missed recording returns a few questions later, and no voice is used twice in a row
+- **Test**: a score on voices that never appear in Learn, so it measures whether you know the accent and not the people
+- **Progress** (under the settings): how each set is going and which accents you mix up, with a one-click drill for any pair
 - Three clip lengths (shorter is harder), hints, keyboard shortcuts, a clean view for recording, and a phone layout
-- Progress stays in your browser: no account, nothing is sent anywhere
+- It is in English and 25 other languages (German, Spanish, French, Italian, Dutch, Portuguese, Polish, Russian, Ukrainian, Japanese, Korean, Chinese simplified and traditional, Turkish, Vietnamese, Indonesian, Swedish, Greek, Hungarian, Hindi, Bengali, Arabic, Persian, Hebrew and Urdu): the interface, the names of the accents, sets and levels, and the accents' notes and the tips. The paragraph and the speakers' details are in English. Progress stays in your browser: no account, nothing is sent anywhere
 
 ## Run it yourself
 
@@ -32,7 +32,7 @@ Then open http://localhost:8000.
 
 | File | What it is |
 | --- | --- |
-| `index.html`, `accent-trainer.css` | The page and its styles |
+| `index.html`, `style.css` | The page and its styles |
 | `js/app.js` | The page's behaviour: one state object, one action per control |
 | `js/core/` | The learning logic, with no page code: the accent tree, voice pools and the practice/test split, question choice, progress, tests |
 | `js/views/` | The markup of each screen |

@@ -1,0 +1,2189 @@
+{
+	"ui": {
+		"home_aria": "Startpagina van SampleSize_1",
+		"sub": "Train je oor om accenten uit elkaar te houden",
+		"modes_aria": "Modus",
+		"mode.progress": "Voortgang",
+		"stat_acc": "Nauwkeurigheid",
+		"stat_streak": "Reeks",
+		"stat_heard": "Stemmen gehoord",
+		"course": "Cursus",
+		"settings": "Instellingen",
+		"clean_exit": "Vrij zicht verlaten",
+		"done": "Klaar",
+		"level_n": "Niveau {n}",
+		"level_yours": "Eigen niveau",
+		"your_own": "Eigen",
+		"change_set": "Je selectie wijzigen",
+		"pick_yourself": "Zelf accenten kiezen",
+		"clip_length": "Fragmentlengte",
+		"help.learn": "Luister naar elk accent en zie wat het verraadt. Zet er twee naast elkaar om het verschil te horen.",
+		"help.practice": "Hoor een stem en kies het accent. Je ziet elke keer het antwoord, en accenten die je mist komen vaker terug.",
+		"clip.short": "Kort",
+		"clip.medium": "Middel",
+		"clip.full": "Heel",
+		"clip_note.short": "Kort fragment",
+		"clip_note.medium": "Middellang fragment",
+		"clip_note.full": "Heel fragment",
+		"clips.short": "korte fragmenten",
+		"clips.medium": "middellange fragmenten",
+		"clips.full": "hele fragmenten",
+		"length_hint_phrase": "Kortere fragmenten zijn moeilijker. Een kort fragment is één zinsdeel, ergens uit de tekst.",
+		"length_hint_start": "Kortere fragmenten zijn moeilijker. Een kort fragment is de eerste zes seconden van de tekst.",
+		"hints_label": "Hints bij de antwoorden",
+		"hints_title": "Onder elk accent de beschrijving van één regel tonen (H)",
+		"autoplay_label": "Automatisch afspelen",
+		"autoplay_title": "Elke opname starten zodra de vraag verschijnt",
+		"this_set": "Deze selectie",
+		"open_in_learn": "{name} openen in Verkennen",
+		"dropped": {
+			"one": "{names} blijft voorlopig weg: het archief heeft minder dan {min} stemmen ({counts}).",
+			"other": "{names} blijven voorlopig weg: het archief heeft minder dan {min} stemmen ({counts})."
+		},
+		"best_at": "Beste toets ({clips}): {score}/{total}",
+		"no_best": "Nog geen toets met deze fragmentlengte",
+		"clean_view": "Vrij zicht",
+		"keys_hint": "<kbd>Spatie</kbd> afspelen · <kbd>1</kbd>–<kbd>9</kbd> antwoorden · <kbd>Enter</kbd> volgende · <kbd>H</kbd> hints · <kbd>C</kbd> vrij zicht",
+		"credit": "Opnamen: {archive}, Steven H. Weinberger, George Mason University, {licence}. Iedereen leest dezelfde alinea. Gemaakt door @samplesize_1.",
+		"mastery.mastered": "Beheerst",
+		"mastery.strong": "Sterk",
+		"mastery.learning": "Aan het leren",
+		"mastery.started": "Begonnen",
+		"mastery.new": "Nieuw",
+		"play_recording": "De opname afspelen",
+		"passage_aria": "De alinea die elke spreker leest",
+		"shared_by": "Geldt voor de hele groep: {name}",
+		"sex_f": "Vrouw",
+		"sex_m": "Man",
+		"born_in": "geboren in {place}",
+		"speaker_native": "{who}.",
+		"speaker_l2": "{who}. Moedertaal: {l1}{onset}.",
+		"onset_birth": ", Engels vanaf de geboorte",
+		"onset_age": ", Engels vanaf {n} jaar",
+		"l2_english": "Engels als tweede taal",
+		"pair_name": "{a} of {b}?",
+		"your_own_set": "Je eigen selectie",
+		"custom_blurb": "Accenten die je zelf hebt gekozen.",
+		"cancel": "Annuleren",
+		"compare": "Vergelijken",
+		"full_reading": "Hele tekst",
+		"varieties": "Varianten",
+		"any_accent": "Elk accent",
+		"compare_with": "Vergelijken met",
+		"nothing": "Niets",
+		"accents_group": "Accenten",
+		"languages_group": "Meer talen, om te beluisteren",
+		"no_recordings": "Nog geen opnamen voor dit accent.",
+		"play_opening": "De eerste regels afspelen, {name}",
+		"play_voice": "Deze stem afspelen, {name}",
+		"voice_n": "Stem {i} van {n}",
+		"next_voice": "Volgende stem",
+		"previous": "Vorige",
+		"listen_for": "Waar je op let",
+		"no_notes_language": "Voor deze taal zijn er nog geen luisternotities. Luister naar een paar stemmen en ontdek wat ze gemeen hebben.",
+		"cue_hint": "Kies een kenmerk om de woorden te laten oplichten waarin je het hoort. Het zijn neigingen: een vloeiende spreker laat er misschien maar één of twee horen. (De notities zijn in het Engels.)",
+		"keys_learn": "<kbd>Spatie</kbd> speelt af, <kbd>N</kbd> gaat naar de volgende stem.",
+		"compare_hint": "Elke ronde knop speelt dezelfde eerste regels, zodat je op dezelfde woorden heen en weer kunt. <kbd>←</kbd> speelt de eerste, <kbd>→</kbd> de tweede.",
+		"quickest_test": "Snelste toets",
+		"side_by_side": "Naast elkaar",
+		"no_notes_pair": "Een van de twee heeft geen luisternotities, dus er is niets naast elkaar te zetten. Vergelijk ze op het gehoor.",
+		"answers_aria": "Antwoorden",
+		"need_two": "Kies minstens twee accenten om uit elkaar te leren houden.",
+		"need_voices": "Deze selectie heeft twee accenten met elk minstens {min} stemmen nodig, en de beschikbare opnamen dekken dat nog niet.",
+		"pick_accents": "Accenten kiezen",
+		"which_accent": "Welk accent is dit?",
+		"play_space": "De opname afspelen (Spatie)",
+		"listen_choose": "Luister en kies dan.",
+		"question_n": "Vraag {n}",
+		"second_try": "terug voor een tweede poging",
+		"practice_intro": "Je hoort een opname en kiest tussen {names}. Na elk antwoord zie je wie er sprak en wat het accent verraadt. Accenten die je mist komen vaker, en een gemiste opname komt een paar vragen later terug.",
+		"fact.accents": "accenten",
+		"fact.practice_voices": "oefenstemmen",
+		"fact.recent": "recente nauwkeurigheid",
+		"fact.level": "je niveau",
+		"carry_on": "Verder oefenen",
+		"start_practising": "Beginnen met oefenen",
+		"learn_first": "Verken eerst deze accenten",
+		"right_name": "Goed: {name}",
+		"it_was": "Het was: {name}",
+		"hear_again": "Opnieuw horen (Spatie)",
+		"you_chose": "je koos: {name}",
+		"tell_apart": "Houd ze uit elkaar",
+		"next": "Volgende",
+		"hear_voice": "Een stem horen: {name}",
+		"compare_two": "De twee vergelijken",
+		"flag_aria": "Deze opname melden",
+		"flag_title": "Deze opname voortaan weglaten",
+		"flag_pick": "Melden…",
+		"flag.unclear": "Het accent is moeilijk te horen",
+		"flag.mislabelled": "Klinkt als een ander accent",
+		"flag.bad audio": "Slechte geluidskwaliteit",
+		"gives_away": "Wat het verraadt: {name}",
+		"trouble_title": "De opnamen laden niet",
+		"trouble_text": "Meerdere opnamen achter elkaar konden niet worden afgespeeld. Controleer je verbinding; als je online bent, is de site van het Speech Accent Archive misschien even onbereikbaar.",
+		"try_again": "Opnieuw proberen",
+		"test_lede": "Stemmen waarmee je nooit hebt geoefend, en geen feedback tot het eind.",
+		"test_intro": "Elk van {names} komt {n} keer. Eén op de vier stemmen wordt hiervoor buiten Leren gehouden, zodat de score laat zien of je het accent kent en niet de mensen.",
+		"fact.questions": "vragen",
+		"fact.clip_length": "fragmentlengte",
+		"fact.best": "beste tot nu toe",
+		"fact.best_time": "beste tijd",
+		"start_test": "De toets starten",
+		"question_of": "Vraag {i} van {n}",
+		"end_test": "De toets beëindigen",
+		"result_eyebrow": "Toetsresultaat · {set}",
+		"fact.guessing": "door te gokken",
+		"borrowed": "{n} van de stemmen komen ook voor in Leren, omdat een van deze accenten weinig opnamen heeft.",
+		"th_accent": "Accent",
+		"th_right": "Goed",
+		"practise_set": "Deze selectie oefenen",
+		"missed": {
+			"=1": "Die je miste",
+			"other": "De {n} die je miste"
+		},
+		"play": "Afspelen",
+		"chose": "Je koos: {name}",
+		"not_answered": "Niet beantwoord",
+		"end_title": "Deze toets beëindigen?",
+		"end_yes": "De toets beëindigen",
+		"end_no": "Doorgaan",
+		"end_message": "Je hebt {n} van de {total} beantwoord. Een toets die vroeg wordt beëindigd, telt niet.",
+		"how_doing": "Hoe je oor het doet",
+		"nothing_yet": "Nog niets te zien",
+		"nothing_text": "Oefen een selectie en je nauwkeurigheid, zwakke plekken en toetsscores verschijnen hier. Alles wordt alleen in deze browser bewaard: geen account, er wordt niets verstuurd.",
+		"fact.answers": "oefenantwoorden",
+		"fact.right": "goed in totaal",
+		"heard_of": "{n} van {total}",
+		"fact.heard": "stemmen gehoord",
+		"fact.sets": "selecties begonnen",
+		"sets": "Selecties",
+		"th_set": "Selectie",
+		"th_mastery": "Beheersing",
+		"th_recent": "Recent",
+		"th_best": "Beste toets",
+		"mixups": "Accenten die je verwart",
+		"mixups_text": "Oefen een paar apart: twee antwoorden, veel stemmen, tot het verschil overduidelijk is.",
+		"heard_as": "{truth} gehoord als {guess}",
+		"mix_count": {
+			"one": "{n} keer, {pct} van de {name} opnamen die je kreeg",
+			"other": "{n} keer, {pct} van de {name} opnamen die je kreeg"
+		},
+		"drill_pair": "Dit paar oefenen",
+		"flagged": "Gemelde opnamen",
+		"flagged_text": "Deze worden weggelaten uit Verkennen, Leren en Toets. Kopieer de lijst om ze voor iedereen uit de tool te halen (die gaat in het uitsluitingsbestand in de buildmap).",
+		"put_back": "Terugzetten",
+		"copy_list": "Lijst kopiëren",
+		"start_over": "Opnieuw beginnen",
+		"start_over_text": "Wist je antwoorden, toetsscores en de lijst van stemmen die je hebt gehoord. Instellingen en gemelde opnamen blijven.",
+		"clear_mine": "Mijn voortgang wissen",
+		"reset_title": "Je voortgang wissen?",
+		"reset_yes": "Wissen",
+		"reset_no": "Bewaren",
+		"reset_message": "Je antwoorden, toetsscores en de lijst van gehoorde stemmen worden uit deze browser verwijderd. Dit kan niet ongedaan worden gemaakt.",
+		"custom_intro": "Vink de accenten aan die je uit elkaar wilt houden: twee voor een oefening, meer voor een uitdaging. Een accent heeft {min} stemmen nodig; het getal ernaast zegt hoeveel het er heeft.",
+		"tick_two": "Vink er minstens twee aan.",
+		"n_accents": {
+			"one": "{n} accent",
+			"other": "{n} accenten"
+		},
+		"use_these": "Deze gebruiken",
+		"toast_replaced": "Die opname laadde niet, dus hier is een andere stem.",
+		"toast_dropped": "Die opname laadde niet, dus de vraag is geschrapt.",
+		"toast_failed": "Die opname laadde niet.",
+		"toast_flagged": "Gemeld. Die opname wordt voortaan weggelaten.",
+		"toast_clip_locked": "De fragmentlengte blijft hetzelfde tot de toets klaar is.",
+		"toast_copied": "Gekopieerd. Plak het in source/exclude.json onder \"speakers\".",
+		"toast_copy_failed": "Kopiëren lukte niet. Selecteer de lijst en kopieer hem met de hand.",
+		"toast_no_copy": "Kopiëren kan niet in deze browser."
+	},
+	"levels": {
+		"1": [
+			"Delen van de wereld",
+			"De grofste indeling. Begin hier."
+		],
+		"2": [
+			"Landen en talen",
+			"Een stap fijner: welke taal of welk land."
+		],
+		"3": [
+			"Naaste buren",
+			"Accenten die de meeste klanken delen."
+		],
+		"4": [
+			"Regio’s",
+			"Varianten binnen één land of één taal."
+		]
+	},
+	"decks": {
+		"world-english": [
+			"Engels over de hele wereld",
+			"Mensen die met Engels zijn opgegroeid. Waar vandaan?"
+		],
+		"world-regions": [
+			"Welk deel van de wereld?",
+			"Mensen die Engels als tweede taal hebben geleerd. Uit welke regio komen ze?"
+		],
+		"europe-west": [
+			"West-Europa",
+			"De zes grote talen van West-Europa."
+		],
+		"asia": [
+			"Dwars door Azië",
+			"Van de Golf tot Japan."
+		],
+		"world-regions-all": [
+			"Alle acht regio’s",
+			"De hele kaart, met Zuidoost-Azië en Afrika erbij."
+		],
+		"famous-ten": [
+			"Tien bekende accenten",
+			"De tweedetaalaccenten die mensen het vaakst proberen te raden."
+		],
+		"east-asia": [
+			"Oost-Azië",
+			"Chinees, Japans of Koreaans, en welk Chinees."
+		],
+		"southeast-asia": [
+			"Zuidoost-Azië",
+			"Vier accenten die allemaal woordeinden inslikken, elk op hun eigen manier."
+		],
+		"romance": [
+			"Romaanse talen",
+			"Vijf accenten met hetzelfde gelijkmatige ritme."
+		],
+		"germanic": [
+			"Germaanse talen",
+			"Lichte accenten die zich in losse klanken verstoppen."
+		],
+		"slavic": [
+			"Slavische talen",
+			"Russisch en zijn buren."
+		],
+		"middle-east": [
+			"Midden-Oosten",
+			"Vier niet-verwante talen die vaak op één hoop worden gegooid."
+		],
+		"south-asia": [
+			"Zuid-Azië",
+			"De lastigste buren: ze delen bijna alles."
+		],
+		"africa": [
+			"Afrika",
+			"West, Oost en de Hoorn."
+		],
+		"britain-ireland": [
+			"Groot-Brittannië en Ierland",
+			"Noord- of Zuid-Engeland, Schotland, Wales of een kant van de Ierse grens."
+		],
+		"north-america": [
+			"Amerikaans of Canadees?",
+			"Een berucht lastig paar."
+		],
+		"down-under": [
+			"Australisch of Nieuw-Zeelands?",
+			"Eén klinker beslist het."
+		],
+		"us-regions": [
+			"Regio’s van de Verenigde Staten",
+			"Vijf regio’s. Bij jongere sprekers zijn de verschillen klein."
+		],
+		"spanish-varieties": [
+			"Spanje of Latijns-Amerika?",
+			"Spaanstaligen van beide kanten van de Atlantische Oceaan."
+		],
+		"arabic-varieties": [
+			"Arabisch: drie regio’s",
+			"De Golf, de Levant en Irak, of Noord-Afrika."
+		],
+		"dutch-varieties": [
+			"Nederland of Vlaanderen?",
+			"Nederlandstaligen van beide kanten van de grens."
+		],
+		"french-varieties": [
+			"Frankrijk of Quebec?",
+			"Franstaligen uit Europa of uit Canada."
+		],
+		"mandarin-varieties": [
+			"Vasteland van China of Taiwan?",
+			"Mandarijnsprekers van het vasteland of uit Taiwan."
+		]
+	},
+	"accents": {
+		"native": "Engels als moedertaal",
+		"north-american": "Noord-Amerikaans",
+		"american": "Amerikaans",
+		"us-south": "Zuiden van de VS",
+		"us-new-england": "New England",
+		"us-new-york": "New York City",
+		"us-midwest": "Midwesten en Grote Meren",
+		"us-west": "Westen van de VS",
+		"canadian": "Canadees",
+		"british-irish": "Brits en Iers",
+		"scottish": "Schots",
+		"welsh": "Welsh",
+		"northern-irish": "Noord-Iers",
+		"english-england": "Engels (Engeland)",
+		"england-south": "Zuid-Engeland",
+		"england-north": "Noord-Engeland en Midlands",
+		"irish": "Iers",
+		"australasian": "Australisch en Nieuw-Zeelands",
+		"australian": "Australisch",
+		"new-zealand": "Nieuw-Zeelands",
+		"caribbean": "Caribisch",
+		"south-african": "Zuid-Afrikaans",
+		"l2": "Engels als tweede taal",
+		"romance": "Romaans",
+		"spanish": "Spaans",
+		"spanish-spain": "Spaans (Spanje)",
+		"spanish-latam": "Spaans (Latijns-Amerika)",
+		"portuguese": "Portugees",
+		"french": "Frans",
+		"french-france": "Frans (Europa)",
+		"french-canada": "Frans (Canada)",
+		"italian": "Italiaans",
+		"romanian": "Roemeens",
+		"germanic": "Germaans",
+		"german": "Duits",
+		"dutch": "Nederlands",
+		"dutch-netherlands": "Nederlands (Nederland)",
+		"dutch-belgium": "Nederlands (Vlaanderen)",
+		"scandinavian": "Scandinavisch",
+		"slavic": "Slavisch",
+		"russian": "Russisch",
+		"ukrainian": "Oekraïens",
+		"polish": "Pools",
+		"czech-slovak": "Tsjechisch en Slowaaks",
+		"bulgarian": "Bulgaars",
+		"macedonian": "Macedonisch",
+		"serbo-croatian": "Servisch, Kroatisch en Bosnisch",
+		"middle-eastern": "Midden-Oosters",
+		"arabic": "Arabisch",
+		"arabic-gulf": "Golfarabisch",
+		"arabic-levant": "Levant en Irak",
+		"arabic-north-africa": "Noord-Afrikaans Arabisch",
+		"persian": "Perzisch",
+		"turkish": "Turks",
+		"hebrew": "Hebreeuws",
+		"kurdish": "Koerdisch",
+		"south-asian": "Zuid-Aziatisch",
+		"hindi-urdu": "Hindi en Urdu",
+		"bengali": "Bengaals",
+		"nepali": "Nepalees",
+		"punjabi": "Punjabi",
+		"gujarati": "Gujarati",
+		"dravidian": "Zuid-Indiaas",
+		"pashto": "Pasjtoe",
+		"east-asian": "Oost-Aziatisch",
+		"chinese": "Chinees",
+		"mandarin": "Mandarijn",
+		"mandarin-mainland": "Mandarijn (vasteland van China)",
+		"mandarin-taiwan": "Mandarijn (Taiwan)",
+		"cantonese": "Kantonees",
+		"japanese": "Japans",
+		"korean": "Koreaans",
+		"mongolian": "Mongools",
+		"southeast-asian": "Zuidoost-Aziatisch",
+		"vietnamese": "Vietnamees",
+		"thai": "Thai",
+		"filipino": "Filipijns",
+		"indonesian-malay": "Indonesisch en Maleis",
+		"african": "Afrikaans (Afrika)",
+		"west-african": "West-Afrikaans",
+		"ethiopian-eritrean": "Ethiopisch en Eritrees",
+		"east-african": "Oost-Afrikaans"
+	},
+	"kinds": {
+		"r": "R-klanken",
+		"th": "TH-klanken",
+		"vowel": "Klinkers",
+		"l": "L-klanken",
+		"t": "T-klanken",
+		"final": "Woordeinden",
+		"cluster": "Medeklinkerclusters",
+		"vw": "V en W",
+		"stops": "P, T, K, B, D, G",
+		"sib": "S, Z, SH, CH",
+		"h": "H",
+		"ng": "NG",
+		"rhythm": "Ritme en melodie"
+	},
+	"notes": {
+		"native": [
+			"Engels vanaf de wieg. De kleine woorden krimpen en de beklemtoonde dragen het ritme.",
+			[
+				[
+					"Kleine woorden verdwijnen bijna",
+					"Moedertaalsprekers pletten de kleine woorden: “to”, “of”, “and”, “a”, “for”, “at” krijgen een snelle, neutrale “uh”. Wie Engels als tweede taal spreekt, geeft ze meestal hun volle gewicht."
+				]
+			]
+		],
+		"north-american": [
+			"Elke R klinkt, en een T tussen klinkers wordt een snelle D.",
+			[
+				[
+					"Elke R klinkt",
+					"De R na een klinker wordt volledig uitgesproken, met de tong opgebold of teruggekruld."
+				],
+				[
+					"De T wordt een snelle D",
+					"“meet her” loopt samen tot “meeder”: de T is een zacht tikje, geen scherpe T."
+				],
+				[
+					"Eén platte A",
+					"“ask”, “plastic”, “snack” en “bags” delen allemaal de platte A van “cat”. In “ask” zit geen lange “ah”."
+				],
+				[
+					"Open “ah” voor de korte O",
+					"“Bob” klinkt als “Bahb” en “frog” is open en niet gerond."
+				]
+			]
+		],
+		"american": [
+			"De Noord-Amerikaanse basis. De regio hoor je vooral in de klinkers.",
+			[
+				[
+					"A blijft laag voor G",
+					"Buiten het noordelijke Midwesten houdt “bags” dezelfde A als “snack”. Een Canadese “bags” schuift vaak richting “baygs”."
+				],
+				[
+					"De regio zit in de klinkers",
+					"Medeklinkers veranderen in de VS nauwelijks. Om een Amerikaan te plaatsen, luister je naar “five”, “call”, “Bob”, “bags” en “spoons”."
+				]
+			]
+		],
+		"us-south": [
+			"Een trager slepen: “five” wordt plat tot “fahv” en korte klinkers rekken uit tot twee.",
+			[
+				[
+					"“five” wordt plat",
+					"De glijder in “five” verdwijnt: “fahv”. Dit is het betrouwbaarste kenmerk van het Zuiden."
+				],
+				[
+					"De drawl",
+					"Korte klinkers rekken uit en breken in tweeën: “red” richting “ray-ud”, “kids” richting “kee-uds”, “bags” richting “bay-ugs”."
+				],
+				[
+					"E wordt I voor N",
+					"“Wednesday” begint als “Win-”; “things” en “bring” neigen naar “thangs” en “brang”."
+				],
+				[
+					"Naar voren geschoven OO en OH",
+					"“spoons”, “blue” en “scoop” beginnen ver voor in de mond, en “snow” en “go” starten met een “eh”-kleur."
+				],
+				[
+					"Melodie zonder haast",
+					"Een trager tempo met lange beklemtoonde lettergrepen en een brede stijging en daling."
+				]
+			]
+		],
+		"us-new-england": [
+			"Het oosten van New England kan zijn R’s laten vallen en de klinker van “Bob” ronden.",
+			[
+				[
+					"De R kan verdwijnen",
+					"Rond Boston en verder langs de kust wordt “store” “stoah” en verliest “her” zijn R. Veel jongeren houden de R, dus het ontbreken ervan zegt meer dan de aanwezigheid."
+				],
+				[
+					"“Bob” en “call” vallen samen",
+					"“Bob”, “frog”, “call” en “small” delen één geronde klinker, dus “Bob” neigt naar “Bawb”."
+				],
+				[
+					"Brede A in “ask”",
+					"Traditionele sprekers geven “ask” een langere, opener “ah”."
+				]
+			]
+		],
+		"us-new-york": [
+			"Een hoge, geronde “aw” in “call” en “small”, en een korte A die zich in tweeën splitst.",
+			[
+				[
+					"Hoge “aw”",
+					"“call”, “small”, “also” en “store” krijgen een hoge, geronde klinker die naar binnen glijdt: “caw-ul”, “smaw-ul”."
+				],
+				[
+					"Twee verschillende korte A’s",
+					"“ask”, “bags” en “slabs” zijn gespannen en hoog (“eh-uhsk”), terwijl “snack” plat blijft. Beide bij één spreker horen is de New Yorkse vingerafdruk."
+				],
+				[
+					"De R kan verdwijnen",
+					"Traditioneel New Yorks laat de R na klinkers vallen: “brother” als “bruthuh”. Het komt en gaat bij dezelfde spreker."
+				],
+				[
+					"TH richting D en T",
+					"“these” en “the” kunnen met een D-achtige klank beginnen, en “things” met een T-achtige."
+				]
+			]
+		],
+		"us-midwest": [
+			"De steden aan de Grote Meren tillen de A van “snack” op; het noordelijke Midwesten houdt lange, zuivere O’s.",
+			[
+				[
+					"Opgetilde A",
+					"Rond Chicago, Detroit en Cleveland klimt de A in “snack”, “ask” en “plastic” richting “ee-ah”: “snee-ack”."
+				],
+				[
+					"“Bob” schuift naar voren",
+					"In dezelfde steden glijdt “Bob” richting “Bab”."
+				],
+				[
+					"Lange, zuivere O",
+					"Minnesota en Wisconsin houden “snow”, “go” en “also” aan als één lange, vaste “oh”, en “bags” stijgt tot “baygs”."
+				],
+				[
+					"Een sterke R",
+					"Volledig uitgesproken, vaak iets harder dan aan de kusten."
+				]
+			]
+		],
+		"us-west": [
+			"De minst opvallende Amerikaanse klank. “Bob” en “call” delen een klinker, en de OO begint voorin.",
+			[
+				[
+					"“Bob” en “call” vallen samen",
+					"“call”, “small”, “Bob” en “frog” delen allemaal één open, ongeronde “ah”."
+				],
+				[
+					"Naar voren geschoven OO",
+					"Vooral in Californië beginnen “spoons”, “blue” en “scoop” voorin, dicht bij “spewns”."
+				],
+				[
+					"A zakt, behalve voor N",
+					"“ask” en “snack” gaan open richting “ahsk”, terwijl “and” en “can” gespannen blijven."
+				],
+				[
+					"Niets valt op",
+					"Geen ingeslikte R’s, geen drawl, geen opgetilde klinkers. Het ontbreken van andere kenmerken is het kenmerk."
+				]
+			]
+		],
+		"canadian": [
+			"Dicht bij het westen van de VS, met een lagere, naar achteren getrokken A en een “bags” die stijgt tot “baygs”.",
+			[
+				[
+					"“bags” stijgt",
+					"Voor G klimt de A: “bags” richting “baygs”."
+				],
+				[
+					"A naar achteren getrokken",
+					"“ask”, “snack” en “plastic” gaan open richting “ah”: “plahstic”. Dit is de Canadian Shift."
+				],
+				[
+					"“Bob” en “call” vallen samen",
+					"“Bob”, “frog”, “call”, “small” en “also” delen één licht geronde klinker."
+				],
+				[
+					"Vastere lange klinkers",
+					"Op de prairies glijden “snow”, “go” en “maybe” minder dan in de meeste delen van de VS."
+				],
+				[
+					"Het beroemde kenmerk ontbreekt",
+					"Deze alinea heeft geen “about” of “house”, dus de opgetilde OU die Canadezen verraadt komt nooit voor. De A-klinkers moeten het werk doen."
+				]
+			]
+		],
+		"british-irish": [
+			"Een scherpe T in “meet her”. De R, de A van “ask” en de klinker van “brother” delen de regio’s in.",
+			[
+				[
+					"De T blijft een T",
+					"“meet her” houdt een echte T, of een stop in de keel, nooit de Amerikaanse D."
+				],
+				[
+					"Korte, geronde O",
+					"“Bob” en “frog” hebben een korte, geronde O, met de lippen naar voren."
+				]
+			]
+		],
+		"scottish": [
+			"Een getikte R bij elke R, en korte, zuivere klinkers zonder glijden.",
+			[
+				[
+					"Overal een getikte R",
+					"Elke R klinkt, als een snel tikje of een korte rol, ook na klinkers."
+				],
+				[
+					"Zuivere, korte klinkers",
+					"“snow” en “go” zijn een gewone “oh”; “snake” en “train” een gewone “eh”. Geen glijden aan het eind."
+				],
+				[
+					"Naar voren geschoven OO",
+					"“spoons”, “blue” en “scoop” worden ver voorin gemaakt, zoals de Franse “u”."
+				],
+				[
+					"Eén korte A",
+					"“ask”, “plastic”, “snack” en “bags” delen één korte, open A."
+				],
+				[
+					"Overal een donkere L",
+					"De L is dik, zelfs aan het begin van een lettergreep."
+				]
+			]
+		],
+		"welsh": [
+			"Een zangerige melodie die stijgt op de beklemtoonde lettergreep, en lange, zuivere klinkers.",
+			[
+				[
+					"De zangerigheid",
+					"De toonhoogte springt omhoog op de beklemtoonde lettergreep en blijft daar hangen, wat een zingende lijn geeft."
+				],
+				[
+					"Lange, zuivere klinkers",
+					"“snow”, “go”, “snake” en “train” worden vast aangehouden, zonder glijden."
+				],
+				[
+					"Verlengde medeklinkers in het midden",
+					"De medeklinker midden in een woord wordt aangehouden: “Stel-la”."
+				],
+				[
+					"Geen R na klinkers, elders getikt",
+					"“her” en “store” verliezen hun R; “three” en “red” krijgen een licht tikje."
+				]
+			]
+		],
+		"northern-irish": [
+			"Een harde R, een OO die voor in de mond wordt gemaakt, en uitspraken die aan het eind stijgen.",
+			[
+				[
+					"Stijgende uitspraken",
+					"Gewone mededelende zinnen eindigen stijgend, waar de meeste accenten dalen."
+				],
+				[
+					"Zeer ver naar voren geschoven OO",
+					"“spoons”, “blue” en “scoop” klinken bijna als “spyoons”."
+				],
+				[
+					"“snake” breekt in tweeën",
+					"“snake”, “train” en “station” gaan richting “snee-uk”, “tree-un”."
+				],
+				[
+					"Een harde R",
+					"Elke R klinkt, sterk teruggekruld, dichter bij de Amerikaanse dan bij de Schotse."
+				],
+				[
+					"Verlaagde korte I",
+					"“six”, “big” en “kids” zakken richting “sex”, “beg”, “keds”."
+				]
+			]
+		],
+		"english-england": [
+			"De R verdwijnt na klinkers, en “snow” begint bij een neutrale “uh”.",
+			[
+				[
+					"Geen R na een klinker",
+					"“her” is “huh”, “store” is “staw”, “brother” eindigt op “-uh”."
+				],
+				[
+					"“snow” begint in het midden",
+					"“snow”, “go” en “also” beginnen bij een neutrale “uh” en glijden omhoog."
+				],
+				[
+					"Scherpe of ingeslikte T",
+					"De T in “meet her” wordt duidelijk losgelaten of vervangen door een stop in de keel."
+				]
+			]
+		],
+		"england-south": [
+			"“ask” met een lange “ah”, en “brother” met een open “uh”.",
+			[
+				[
+					"Lange “ah” in “ask”",
+					"“ask” is “ahsk”, met de klinker van “father”."
+				],
+				[
+					"Open “uh” in “brother”",
+					"“brother” heeft een heldere, open “uh”, anders dan de klinker van “put”."
+				],
+				[
+					"Londen: ingeslikte T",
+					"In en rond Londen wordt de T van “meet her” en “at” een stop in de keel."
+				],
+				[
+					"Londen: TH richting F en V",
+					"“things” als “fings”, “three” als “free”, “brother” als “bruvver”, “with” als “wiv”."
+				],
+				[
+					"Londen: L richting W",
+					"Een L aan het eind van een lettergreep wordt een “w”: “call” als “caw-w”, “small”, “will”."
+				],
+				[
+					"Londen: brede “ay”",
+					"“snake”, “train” en “station” gaan open richting “snike”, “trine”."
+				]
+			]
+		],
+		"england-north": [
+			"“ask” met de korte A van “cat”, en “brother” met de klinker van “put”.",
+			[
+				[
+					"Korte A in “ask”",
+					"“ask” heeft de korte, platte A van “cat”, nooit “ahsk”."
+				],
+				[
+					"“brother” zoals “put”",
+					"“brother” ligt dicht bij “broother”: er is geen aparte open “uh”."
+				],
+				[
+					"Zuivere lange klinkers",
+					"In Yorkshire en Lancashire zijn “snow” en “go” een vaste “oh” en “snake” en “train” een vaste “eh”."
+				],
+				[
+					"Liverpool: hijgerige K en T",
+					"In Merseyside worden K en T aan het woordeinde sissend: “snack” als “snakh”, “thick” als “thikh”."
+				],
+				[
+					"Birmingham: “five” als “foive”",
+					"In de West Midlands begint “five” gerond, en “please” drijft richting “pleyz”."
+				]
+			]
+		],
+		"irish": [
+			"Een zachte R bij elke R, en TH als een T of D tegen de tanden.",
+			[
+				[
+					"TH als T en D",
+					"“things” als “tings”, “three” als “tree”, “thick” als “tick”, “these” als “dese”."
+				],
+				[
+					"Overal een zachte R",
+					"Elke R klinkt, glad en zacht."
+				],
+				[
+					"Hijgerige T aan het eind",
+					"Een T aan het eind van “meet” of “at” is een zacht gesis, dicht bij “sh”."
+				],
+				[
+					"Zuivere lange klinkers",
+					"“snow”, “go”, “snake” en “train” zijn vast, zonder glijden."
+				],
+				[
+					"Overal een heldere L",
+					"De L is licht, ook aan het eind: “call”, “small”, “will”."
+				],
+				[
+					"Dublin: “five” als “foive”",
+					"Het plaatselijke Dublins rondt het begin van “five” en geeft “brother” de klinker van “put”."
+				]
+			]
+		],
+		"australasian": [
+			"Geen R na klinkers, en een “snake” die wijd opengaat richting “snike”.",
+			[
+				[
+					"“snake” gaat wijd open",
+					"“snake”, “maybe”, “train” en “station” beginnen laag en open: “snike”, “mybe”."
+				],
+				[
+					"“five” begint achterin",
+					"“five” gaat richting “foive”."
+				],
+				[
+					"Geen R na een klinker",
+					"“her” is “huh” en “store” is “staw”, zoals in Engeland."
+				],
+				[
+					"De T wordt een snelle D",
+					"“meet her” kan samenlopen tot “meeder”, zoals in Noord-Amerika."
+				],
+				[
+					"Stijgende zinseinden",
+					"Mededelingen eindigen vaak stijgend."
+				]
+			]
+		],
+		"australian": [
+			"De korte I spant zich richting “ee”: “six” neigt naar “seex”.",
+			[
+				[
+					"Gespannen korte I",
+					"“six”, “thick”, “big” en “kids” zijn gespannen en hoog, en neigen naar “seex” en “keeds”."
+				],
+				[
+					"Lange “ah” in “ask”",
+					"“ask” is “ahsk”; “plastic” houdt meestal de korte A."
+				],
+				[
+					"A richting E",
+					"“snack” en “bags” neigen naar “sneck” en “begs”, maar minder dan in Nieuw-Zeeland."
+				],
+				[
+					"Naar voren geschoven OO",
+					"“spoons”, “blue” en “scoop” beginnen voorin en glijden."
+				]
+			]
+		],
+		"new-zealand": [
+			"De korte I zakt in tot “uh” en de korte E klimt tot “i”: “six red kids” als “sux rid kuds”.",
+			[
+				[
+					"“six” als “sux”",
+					"“six”, “thick”, “big” en “kids” zakken naar een neutrale “uh”: “sux”, “thuck”, “bug”, “kuds”. Australië gaat de andere kant op, richting “seex”."
+				],
+				[
+					"“red” als “rid”",
+					"“red”, “fresh”, “Stella” en “Wednesday” stijgen richting “rid”, “frish”, “Stilla”, “Widnesday”."
+				],
+				[
+					"“snack” als “sneck”",
+					"“snack”, “bags” en “plastic” stijgen richting “sneck”, “begs”, “plestic”."
+				]
+			]
+		],
+		"caribbean": [
+			"TH als T en D, zuivere klinkers, en elke lettergreep met zijn volle gewicht.",
+			[
+				[
+					"TH als T en D",
+					"“these” als “dese”, “things” als “tings”, “three” als “tree”, “brother” als “brudda”."
+				],
+				[
+					"Zuivere klinkers",
+					"“snake”, “maybe” en “train” zijn een vaste “eh” of “ie”; “snow” en “go” een vaste “oh”."
+				],
+				[
+					"“Bob” als “Bab”",
+					"De korte O is ongerond en open: “Bab”, “frag”."
+				],
+				[
+					"Gelijk gewicht, wijde toonhoogte",
+					"Lettergrepen komen in een gelijkmatig tempo en de kleine woorden worden niet geplet, met grote uitslagen in toonhoogte."
+				]
+			]
+		],
+		"south-african": [
+			"Geen R na klinkers, een diepe, achterste “ah” in “ask”, en een korte E die richting “i” stijgt.",
+			[
+				[
+					"De korte I splitst",
+					"“with” en “will” zakken richting “wuth” en “wull”, maar naast K of G blijft de I scherp: “six”, “kids”, “big”, “thick”."
+				],
+				[
+					"Diepe “ah” in “ask”",
+					"“ask” heeft een lange, zeer achterste “ah”, dicht bij “awsk”."
+				],
+				[
+					"“red” richting “rid”",
+					"“red”, “fresh” en “Stella” stijgen, en “snack” en “bags” neigen naar “sneck”, “begs”."
+				],
+				[
+					"“five” wordt plat",
+					"In bredere spraak verliest “five” zijn glijder: “fahv”."
+				],
+				[
+					"Geen R na een klinker",
+					"Zoals in Engeland; een R voor een klinker kan getikt zijn."
+				]
+			]
+		],
+		"l2": [
+			"De klanken en het ritme van een eerste taal meegenomen in het Engels.",
+			[
+				[
+					"Gelijk gewicht op elke lettergreep",
+					"De meeste talen geven elke lettergreep ongeveer evenveel tijd. Let erop of “to”, “of”, “and” en “for” volledig worden uitgesproken, waar een moedertaalspreker ze plet."
+				]
+			]
+		],
+		"romance": [
+			"Spaans, Portugees, Frans, Italiaans, Roemeens: vijf heldere klinkers en lettergrepen in een gelijkmatig tempo.",
+			[
+				[
+					"Korte I wordt “ee”",
+					"“six”, “thick”, “big” en “kids” rekken uit richting “seeks”, “theek”, “beeg”, “keeds”."
+				],
+				[
+					"Geen luchtstootje",
+					"P, T en K beginnen zonder het kleine stootje adem: “please”, “call”, “toy” klinken zachter, dicht bij B, D, G."
+				],
+				[
+					"Mitrailleurritme",
+					"Lettergrepen komen in een gelijkmatig tempo en kleine woorden worden volledig uitgesproken."
+				]
+			]
+		],
+		"spanish": [
+			"Een klinker voor S-clusters (“eStella”), geen stemhebbende Z, en een getikte R.",
+			[
+				[
+					"“eStella”",
+					"Voor S plus medeklinker verschijnt een korte “e”: “eStella”, “espoons”, “esnow”, “esmall”, “estore”, “estation”."
+				],
+				[
+					"Geen Z",
+					"De Z komt eruit als een sissende S: “please”, “these”, “peas”, “cheese” en “bags” eindigen allemaal op “ss”."
+				],
+				[
+					"Getikte of gerolde R",
+					"De R is een snel tikje met de tongpunt, gerold aan het begin van een woord."
+				],
+				[
+					"V richting B",
+					"“five” neigt naar “fibe”: in het Spaans zijn V en B één klank."
+				],
+				[
+					"SH en CH wisselen",
+					"“she” kan eruit komen als “chee”, en “cheese” als “sheese”."
+				],
+				[
+					"Eindmedeklinkers vervagen",
+					"Clusters aan het eind worden ingekort: “and” als “an”, “kids” als “kis”."
+				]
+			]
+		],
+		"spanish-spain": [
+			"TH hoort thuis in Spanje, de S is dik en slissend, en de H schraapt.",
+			[
+				[
+					"Een goede TH",
+					"Het Castiliaans heeft zijn eigen TH, dus “things”, “thick” en “three” zijn meestal goed."
+				],
+				[
+					"Een dikke S",
+					"De S wordt met de tongpunt gemaakt en klinkt een beetje als “sh”."
+				],
+				[
+					"Een schrapende H",
+					"“her” begint met een ruwe klank achter in de mond."
+				]
+			]
+		],
+		"spanish-latam": [
+			"TH wordt T of S, en de S is licht, aan het woordeinde soms weg.",
+			[
+				[
+					"TH als T of S",
+					"“things” als “tings” of “sings”, “three” als “tree”, “these” als “dese”."
+				],
+				[
+					"Een lichte S",
+					"De S is dun en schoon. Sprekers uit het Caribisch gebied laten hem aan het eind vaak vallen: “peas”, “kids”, “slabs”."
+				],
+				[
+					"Een zachte H",
+					"“her” begint met een lichte zucht, zachter dan in Spanje."
+				]
+			]
+		],
+		"portuguese": [
+			"Een “ee” na eindmedeklinkers, een L die W wordt, en nasale klinkers.",
+			[
+				[
+					"Een extra “ee”",
+					"Een kleine “ee” volgt op een eindmedeklinker: “big” als “biggy”, “Bob” als “Bobby”, “frog” als “froggy”, “snack” als “snacky”."
+				],
+				[
+					"T en D worden CH en J",
+					"Met die “ee” erachter wordt T “ch” en D “j”: “meet” als “meechy”, “red” als “hedgy”, “plastic” als “plaschic”."
+				],
+				[
+					"De eind-L wordt W",
+					"“call” als “caw”, “small” als “smaw”, “will” als “wiw”."
+				],
+				[
+					"R aan het begin als H",
+					"Brazilianen spreken een R aan het begin van een woord uit als H: “red” als “hed”."
+				],
+				[
+					"Nasale klinkers",
+					"Een klinker voor N of M wordt door de neus geneuried en de N zelf vervaagt: “and”, “can”, “train”, “station”, “from”."
+				]
+			]
+		],
+		"french": [
+			"Geen H, TH als Z en S, een keel-R, en de klemtoon op de laatste lettergreep.",
+			[
+				[
+					"TH als Z en S",
+					"“these” als “zeez”, “the” als “ze”, “things” als “sings”, “three” als “sree”, “brother” als “brozzer”."
+				],
+				[
+					"Weggevallen H",
+					"“her” verliest zijn H: “’er”."
+				],
+				[
+					"Keel-R",
+					"De R wordt achter in de keel gemaakt, een zacht gorgelen."
+				],
+				[
+					"Klemtoon op de laatste lettergreep",
+					"“StelLA”, “plasTIC”, “WednesDAY”, “staTION”: het eind van elk woord en elk zinsdeel is het zware deel."
+				],
+				[
+					"Korte I wordt “ee”",
+					"“six” als “seeks”, “big” als “beeg”."
+				]
+			]
+		],
+		"french-france": [
+			"Frankrijk, België, Zwitserland. Het Franse accent uit het leerboek: TH als Z en S.",
+			[
+				[
+					"Z en S voor TH",
+					"“the” als “ze” en “things” als “sings”."
+				]
+			]
+		],
+		"french-canada": [
+			"TH als D en T in plaats van Z en S, met meer Noord-Amerikaanse klinkers.",
+			[
+				[
+					"D en T voor TH",
+					"Sprekers uit Quebec zeggen “dese tings” en “tree”, waar Frankrijk “zeez sings” zegt."
+				],
+				[
+					"T en D met een sis",
+					"T en D voor “ee” krijgen er een S of Z bij: een lichte “ts” in “plastic”."
+				],
+				[
+					"Noord-Amerikaanse klinkers",
+					"De klinkers in “snack”, “Bob” en “call” liggen dichter bij het Canadees-Engels."
+				]
+			]
+		],
+		"italian": [
+			"Een klinker achter eindmedeklinkers (“big-a”), dubbele medeklinkers en een gerolde R.",
+			[
+				[
+					"Een extra “uh”",
+					"Een kleine klinker volgt op een eindmedeklinker: “big-a”, “frog-a”, “Bob-a”, “and-a”, “red-a”."
+				],
+				[
+					"Dubbele medeklinkers",
+					"Een medeklinker midden in een woord wordt aangehouden: “Stel-la”."
+				],
+				[
+					"Gerolde R",
+					"De R wordt met de tongpunt gerold."
+				],
+				[
+					"Weggevallen H",
+					"“her” als “’er”."
+				],
+				[
+					"TH als T en D",
+					"“things” als “tings”, “three” als “tree”, “these” als “dese”."
+				],
+				[
+					"Een huppelende melodie",
+					"Beklemtoonde klinkers worden uitgerekt, met de toonhoogte die op elk ervan stijgt en daalt."
+				]
+			]
+		],
+		"romanian": [
+			"Een Romaans accent dat zijn H houdt: gerolde R, heldere klinkers, geen extra klinker.",
+			[
+				[
+					"De H blijft, en sterk",
+					"“her” heeft een heldere, licht ruwe H. Sprekers van het Frans, Italiaans en Spaans verzwakken hem of laten hem vallen."
+				],
+				[
+					"Gerolde R",
+					"Een stevige rol, ook na klinkers."
+				],
+				[
+					"Schone einden",
+					"Na “big” of “frog” komt geen klinker, wat het onderscheidt van het Italiaans en Portugees."
+				],
+				[
+					"TH als T, D, S of Z",
+					"“things” als “tings” of “sings”."
+				]
+			]
+		],
+		"germanic": [
+			"Duits, Nederlands, Scandinavisch: een Engels-achtig ritme, met stemhebbende einden die hard worden.",
+			[
+				[
+					"Einden worden hard",
+					"Een stemhebbende medeklinker aan het eind verliest zijn stem: “bags” als “backs”, “kids” als “kits”, “frog” als “frock”, “Bob” als “Bop”, “red” als “ret”, “five” als “fife”."
+				],
+				[
+					"A richting E",
+					"“snack” en “bags” stijgen richting “sneck” en “begs”."
+				],
+				[
+					"Dicht bij het moedertaalritme",
+					"Klemtoon en timing liggen dicht bij het Engels, dus het accent verstopt zich in losse klanken."
+				]
+			]
+		],
+		"german": [
+			"W als V, TH als S en Z, en harde einden.",
+			[
+				[
+					"W wordt V",
+					"“we will” als “ve vill”, “with” als “vith”, “Wednesday” als “Vednesday”."
+				],
+				[
+					"TH als S en Z",
+					"“things” als “sings”, “these” als “zeez”, “three” als “sree”."
+				],
+				[
+					"S richting Z en SH",
+					"Een S voor een klinker zoemt: “six” als “zix”, “also” als “alzo”. Sommigen zeggen “Shtella” en “shpoons”."
+				],
+				[
+					"Keel-R",
+					"De R wordt achter in de keel gemaakt en vervaagt na een klinker: “her” als “heah”."
+				]
+			]
+		],
+		"dutch": [
+			"Zachter dan Duits: TH als T en D, een slissende S en een W halverwege naar de V.",
+			[
+				[
+					"TH als T en D",
+					"“these things” als “dese tings”, “three” als “tree”. Duitsers zeggen hier S en Z."
+				],
+				[
+					"Een slissende S",
+					"De S wordt verder naar achteren gemaakt en klinkt een beetje als “sh”."
+				],
+				[
+					"W halverwege naar de V",
+					"De W wordt met lip en tanden gemaakt, zachter dan de Duitse V."
+				],
+				[
+					"Einden worden hard",
+					"“bags” als “backs”, “kids” als “kits”, “five” als “fife”."
+				]
+			]
+		],
+		"dutch-netherlands": [
+			"Een dikke, Amerikaans klinkende R aan het woordeinde, en glijdende lange klinkers.",
+			[
+				[
+					"Opgebolde R aan het eind",
+					"“her”, “store” en “brother” eindigen op een dikke, Amerikaans klinkende R."
+				],
+				[
+					"Glijdende lange klinkers",
+					"“snow”, “go” en “maybe” glijden duidelijk."
+				],
+				[
+					"De meest slissende S",
+					"De “sh”-achtige S is in Nederland het sterkst."
+				]
+			]
+		],
+		"dutch-belgium": [
+			"Een getikte R met de tongpunt, zuiverder klinkers en een schonere S.",
+			[
+				[
+					"Getikte R",
+					"De R is een tikje of korte rol van de tongpunt."
+				],
+				[
+					"Vastere lange klinkers",
+					"“snow”, “go” en “maybe” worden aangehouden met weinig glijden."
+				],
+				[
+					"Een zachtere uitspraak",
+					"Over het geheel milder, met een schonere S dan in Nederland."
+				]
+			]
+		],
+		"scandinavian": [
+			"Zweeds, Noors, Deens: een zangerige toonhoogte, geen Z en CH als SH.",
+			[
+				[
+					"Zangerige toonhoogte",
+					"De toonhoogte huppelt op en neer over elk beklemtoond woord, het meest in het Zweeds en Noors."
+				],
+				[
+					"Geen Z",
+					"“please”, “these”, “peas” en “cheese” eindigen op een sissende S."
+				],
+				[
+					"CH als SH",
+					"“cheese” neigt naar “sheese”."
+				],
+				[
+					"W richting V",
+					"“we”, “will” en “Wednesday” kunnen met een V beginnen."
+				],
+				[
+					"TH als T en D",
+					"“things” als “tings”, “these” als “dese”."
+				]
+			]
+		],
+		"slavic": [
+			"Russisch, Pools en hun buren: een gerolde R, W als V en harde einden.",
+			[
+				[
+					"W wordt V",
+					"“we will” als “ve vill”, “with” als “vit”."
+				],
+				[
+					"Gerolde R",
+					"De R wordt getikt of gerold, en klinkt na klinkers."
+				],
+				[
+					"Korte I wordt “ee”",
+					"“six” als “seeks”, “big” als “beeg”; en “snack” stijgt tot “snek”."
+				],
+				[
+					"Einden worden hard",
+					"“bags” als “backs”, “frog” als “frock”, “Bob” als “Bop”."
+				]
+			]
+		],
+		"russian": [
+			"H als een ruwe “kh”, zachte medeklinkers voor “ee”, en een zware, donkere L.",
+			[
+				[
+					"H als “kh”",
+					"“her” begint met een ruwe klank achter in de mond: “kher”."
+				],
+				[
+					"Er glipt een “y” in",
+					"Medeklinkers worden zacht voor “ee”: “need” als “nyeed”, “meet” als “myeet”, “peas” als “pyeez”."
+				],
+				[
+					"Zware, donkere L",
+					"De L is overal dik en donker: “please”, “blue”, “plastic”."
+				],
+				[
+					"NG eindigt op K",
+					"“things” als “sinks”, “bring” als “brink”."
+				],
+				[
+					"TH als S en Z, of T en D",
+					"“things” als “sings”, “these” als “zeez”."
+				],
+				[
+					"Zware, dalende melodie",
+					"Sterke klemtonen, met de toonhoogte die na elk ervan steil daalt."
+				]
+			]
+		],
+		"ukrainian": [
+			"Dicht bij het Russisch, maar met een echte, hijgende H en een zachtere klank in het geheel.",
+			[
+				[
+					"Een echte H",
+					"“her” heeft een zachte, stemhebbende H, niet de Russische “kh”."
+				],
+				[
+					"V richting W aan het eind",
+					"Een V aan het eind wordt zacht richting W: “five” als “fi-w”."
+				],
+				[
+					"Vollere onbeklemtoonde klinkers",
+					"Onbeklemtoonde klinkers houden hun kleur in plaats van te vervagen."
+				]
+			]
+		],
+		"polish": [
+			"Klemtoon op de voorlaatste lettergreep, een heldere L en een NG die op K of G eindigt.",
+			[
+				[
+					"NG eindigt op K of G",
+					"“bring” als “brink”, “things” als “tinks”."
+				],
+				[
+					"Heldere L",
+					"De L is licht, zonder de zware donkerte van het Russisch."
+				],
+				[
+					"TH als T, D of F",
+					"“things” als “tings” of “fings”, “these” als “dese”."
+				],
+				[
+					"Een doffe korte I",
+					"Na een harde medeklinker wordt de korte I dof en centraal: “six”, “with”."
+				],
+				[
+					"Vaste klemtoon op de voorlaatste",
+					"De klemtoon ligt op de voorlaatste lettergreep, wat een regelmatige maat geeft."
+				]
+			]
+		],
+		"czech-slovak": [
+			"Klemtoon altijd op de eerste lettergreep, en een echte H.",
+			[
+				[
+					"Klemtoon op de eerste lettergreep",
+					"Elk woord krijgt klemtoon op de eerste lettergreep, met duidelijk verschillende lange en korte klinkers."
+				],
+				[
+					"Een echte H",
+					"“her” heeft een stemhebbende H, geen “kh”."
+				],
+				[
+					"Einden worden hard",
+					"“bags” als “backs”, “kids” als “kits”."
+				]
+			]
+		],
+		"bulgarian": [
+			"Lichter dan Russisch, met een sterke “uh”-klinker en vervaagde onbeklemtoonde klinkers.",
+			[
+				[
+					"Een sterke “uh”",
+					"De neutrale klinker is vol en donker, en onbeklemtoonde klinkers vervagen ernaartoe."
+				],
+				[
+					"Einden worden hard",
+					"“bags” als “backs”, “frog” als “frock”."
+				],
+				[
+					"Weinig verzachting",
+					"Medeklinkers blijven hard voor “ee”: geen “nyeed”."
+				]
+			]
+		],
+		"macedonian": [
+			"Heldere, onverkorte klinkers, met de klemtoon naar het begin van het woord getrokken.",
+			[
+				[
+					"Klemtoon naar voren getrokken",
+					"In langere woorden valt de klemtoon vroeg, op de derde lettergreep van achteren."
+				],
+				[
+					"Heldere klinkers",
+					"Vijf schone klinkers, elk volledig uitgesproken, zonder vervaging."
+				],
+				[
+					"Einden worden hard",
+					"“bags” als “backs”, “kids” als “kits”."
+				]
+			]
+		],
+		"serbo-croatian": [
+			"Het Slavische accent waarvan de einden stemhebbend blijven, met een melodieuze toonhoogte.",
+			[
+				[
+					"Einden blijven stemhebbend",
+					"“bags”, “kids” en “frog” houden hun stemhebbende einden. Sprekers van het Russisch, Pools en Bulgaars maken ze hard."
+				],
+				[
+					"Melodieuze toonhoogte",
+					"De toonhoogte stijgt of daalt op elke beklemtoonde lettergreep."
+				],
+				[
+					"Vijf heldere klinkers",
+					"Geen vervaging van onbeklemtoonde klinkers."
+				]
+			]
+		],
+		"middle-eastern": [
+			"Arabisch, Perzisch, Turks, Hebreeuws: een gerolde of keel-R en klinkers die clusters opbreken.",
+			[
+				[
+					"Clusters worden opgebroken",
+					"Er glipt een klinker voor of in een groep medeklinkers: “Stella”, “spoons”, “plastic”, “three”."
+				],
+				[
+					"Een sterke R",
+					"De R wordt getikt, gerold of in de keel gemaakt, en klinkt overal."
+				]
+			]
+		],
+		"arabic": [
+			"P als B, V als F, een gerolde R, en korte I en E die van plaats wisselen.",
+			[
+				[
+					"P wordt B",
+					"“please” als “blease”, “peas” als “beas”, “plastic” als “blastic”, “scoop” als “scoob”."
+				],
+				[
+					"V wordt F",
+					"“five” als “fife”."
+				],
+				[
+					"I en E wisselen van plaats",
+					"“six” richting “sex”, “big” richting “beg”, “red” richting “rid”."
+				],
+				[
+					"Een klinker in clusters",
+					"“spoons” als “sipoons”, “plastic” als “bilastic”, “three” als “thiree”."
+				],
+				[
+					"Gerolde R, altijd uitgesproken",
+					"Een stevig tikje of rol, ook na klinkers."
+				],
+				[
+					"Een harde G na NG",
+					"“things” als “thing-gz”, “bring” als “bring-g”."
+				]
+			]
+		],
+		"arabic-gulf": [
+			"TH blijft intact, en de sterkste P als B.",
+			[
+				[
+					"Een goede TH",
+					"De Golfdialecten hebben TH, dus “these”, “things” en “three” zijn meestal goed."
+				],
+				[
+					"Sterke P als B",
+					"“blease”, “blastic”, “sboons”."
+				],
+				[
+					"Een zware, bedachtzame maat",
+					"Diepe, nadrukkelijke medeklinkers en een afgemeten tempo."
+				]
+			]
+		],
+		"arabic-levant": [
+			"Een lichter, melodieuzer accent. Stedelingen maken van TH een S en Z.",
+			[
+				[
+					"TH als S en Z",
+					"In Beiroet, Damascus en Amman is “things” “sings” en “these” “zeez”. Irakezen houden meestal de TH."
+				],
+				[
+					"P is minder een probleem",
+					"Iraaks Arabisch heeft een P, dus “please” en “peas” komen er vaak goed uit."
+				],
+				[
+					"Lichtere melodie",
+					"Zachtere medeklinkers en een muzikalere lijn dan in de Golf."
+				]
+			]
+		],
+		"arabic-north-africa": [
+			"Egyptenaren zeggen S en Z voor TH; Marokkanen korten hun klinkers in en kunnen makkelijk met clusters overweg.",
+			[
+				[
+					"Egypte: TH als S en Z",
+					"“things” als “sings”, “these” als “zeez”, “three” als “sree”."
+				],
+				[
+					"Marokko: schone clusters",
+					"Marokkaans Arabisch zit vol clusters, dus “spoons” en “plastic” krijgen geen extra klinker en korte klinkers worden ingekort."
+				],
+				[
+					"Marokko: soms een Franse R",
+					"Frans onderwijs kan een keel-R en de klemtoon op de laatste lettergreep meebrengen."
+				]
+			]
+		],
+		"persian": [
+			"Een klinker voor S-clusters zoals in het Spaans, W als V, en een goede P en V, anders dan in het Arabisch.",
+			[
+				[
+					"“eStella”, “pelastic”",
+					"Een “e” voor S-clusters (“espoons”, “estore”) en in de andere: “pelastic”, “bolu”, “teree”, “terain”."
+				],
+				[
+					"W wordt V",
+					"“we will” als “ve vill”, “Wednesday” als “Vednesday”."
+				],
+				[
+					"P en V gaan goed",
+					"“please” en “five” komen er goed uit. Een Arabischtalige zegt “blease” en “fife”."
+				],
+				[
+					"Een geronde “aw”",
+					"“call”, “small” en “also”, en vaak “Bob” en “frog”, krijgen een diepe, geronde klinker."
+				],
+				[
+					"TH als T en D",
+					"“things” als “tings”, “these” als “dese”."
+				],
+				[
+					"Klemtoon op de laatste lettergreep",
+					"Een zachte lijn die naar het eind van elk zinsdeel stijgt."
+				]
+			]
+		],
+		"turkish": [
+			"Een klinker in elk cluster geschoven (“sipoons”), W als V, en harde einden.",
+			[
+				[
+					"Een klinker in het cluster",
+					"“spoons” als “sipoons”, “snow” als “sinow”, “Stella” als “Sitella”, “plastic” als “pilastic”, “train” als “tiren”. Spaans en Perzisch zetten de klinker ervoor."
+				],
+				[
+					"W wordt V",
+					"“we will” als “ve vill”."
+				],
+				[
+					"Einden worden hard",
+					"“Bob” als “Bop”, “bags” als “backs”, “red” als “ret”."
+				],
+				[
+					"Een gefluisterde R aan het eind",
+					"De R wordt getikt, en aan het woordeinde wordt hij een hijgend gesis."
+				],
+				[
+					"Vlak en gelijkmatig",
+					"Gelijke toonhoogte met een lichte klemtoon op de laatste lettergreep."
+				]
+			]
+		],
+		"hebrew": [
+			"Een keel-R zoals in het Frans, vijf eenvoudige klinkers en een directe, dalende manier van spreken.",
+			[
+				[
+					"Keel-R",
+					"De R wordt achter in de keel gemaakt, en klinkt ook na klinkers."
+				],
+				[
+					"Vijf eenvoudige klinkers",
+					"“six” als “seeks”, “snack” als “snek”."
+				],
+				[
+					"Zwakke H",
+					"“her” heeft een zwakke H of helemaal geen."
+				],
+				[
+					"TH als T en D, of S en Z",
+					"“these things” als “dese tings” of “zeez sings”."
+				],
+				[
+					"Direct en dalend",
+					"Klemtoon laat in het woord en een vlakke lijn die aan het eind daalt."
+				]
+			]
+		],
+		"kurdish": [
+			"Dicht bij het Perzisch, maar met een eigen W.",
+			[
+				[
+					"Een goede W",
+					"“we will” houdt zijn W. Sprekers van het Perzisch en Turks zeggen V."
+				],
+				[
+					"Gerolde R",
+					"Een stevige rol."
+				],
+				[
+					"Een klinker in clusters",
+					"“spoons” en “plastic” krijgen een extra klinker."
+				]
+			]
+		],
+		"south-asian": [
+			"India, Pakistan, Bangladesh, Nepal: T en D met de tong teruggekruld, en V en W als één klank.",
+			[
+				[
+					"Teruggekrulde T en D",
+					"T en D worden gemaakt met de tongpunt teruggekruld tegen het gehemelte, wat een holle, harde klank geeft. Dit is het handelsmerk."
+				],
+				[
+					"V en W zijn één klank",
+					"“five”, “we”, “will” en “Wednesday” delen een klank halverwege tussen V en W."
+				],
+				[
+					"TH tegen de tanden",
+					"“things” en “three” beginnen met een geaspireerde T tegen de tanden; “these” en “brother” met een D."
+				],
+				[
+					"Lange, zuivere klinkers",
+					"“snake”, “maybe” en “train” zijn een vaste “eh”; “snow”, “go” en “also” een vaste “oh”."
+				],
+				[
+					"Getikte R, altijd uitgesproken",
+					"De R is een licht tikje en wordt na klinkers uitgesproken."
+				],
+				[
+					"Stijgende zangerigheid",
+					"Gelijke lettergrepen met een toonhoogte die stijgt op het beklemtoonde woord."
+				]
+			]
+		],
+		"hindi-urdu": [
+			"De Zuid-Aziatische klank bij uitstek, vaak met een klinker voor S-clusters.",
+			[
+				[
+					"“iStella”",
+					"Een korte “i” voor S plus medeklinker: “ispoons”, “ismall”, “istore”, “istation”."
+				],
+				[
+					"Z richting J",
+					"Sommige Hindisprekers zeggen “pleaj” en “cheej”. Urdusprekers houden de Z."
+				],
+				[
+					"A richting E",
+					"“snack” en “bags” stijgen richting “snek” en “begs”."
+				]
+			]
+		],
+		"bengali": [
+			"S richting SH, F en V als geaspireerde P en B, en rondere klinkers.",
+			[
+				[
+					"S wordt SH",
+					"“six” als “shix”, “Stella” als “Shtella”, “small” als “shmall”, “also” als “olsho”."
+				],
+				[
+					"F en V als PH en BH",
+					"“five” als “phibe”, “fresh” als “phresh”, “frog” als “phrog”."
+				],
+				[
+					"Z wordt J",
+					"“please” als “pleej”, “cheese” als “cheej”, “these” als “deej”."
+				],
+				[
+					"Rondere klinkers",
+					"De korte A rondt zich richting “aw”, en lange en korte klinkers klinken hetzelfde: “six” en “seeks”."
+				],
+				[
+					"Zachtere T en D",
+					"Minder teruggekruld dan in het Hindi."
+				]
+			]
+		],
+		"nepali": [
+			"SH wordt plat tot S, F en V worden PH en B, en de melodie is vlak.",
+			[
+				[
+					"SH wordt S",
+					"“she” als “see”, “fresh” als “fres”, “station” als “stesan”."
+				],
+				[
+					"F en V als PH en B",
+					"“five” als “phibe”."
+				],
+				[
+					"Z wordt J",
+					"“please” als “pleej”."
+				],
+				[
+					"Vlakke melodie",
+					"Gelijkmatig en vlak, met minder stijging dan het Hindi."
+				]
+			]
+		],
+		"punjabi": [
+			"Een huppelende toonhoogte uit een toontaal, en “sa-” voor S-clusters.",
+			[
+				[
+					"Huppelende toonhoogte",
+					"Punjabi is een toontaal: de toonhoogte zakt en klimt scherp op beklemtoonde lettergrepen."
+				],
+				[
+					"“sa-poons”",
+					"De extra klinker komt na de S: “sapoons”, “satore”. Hindisprekers zetten hem ervoor: “ispoons”."
+				],
+				[
+					"Zware medeklinkers",
+					"Sterk teruggekrulde T en D, en lang aangehouden medeklinkers."
+				]
+			]
+		],
+		"gujarati": [
+			"Een hese stem, Z richting J en F als een geaspireerde P.",
+			[
+				[
+					"Z wordt J",
+					"“please” als “pleej”, “cheese” als “cheej”."
+				],
+				[
+					"F als PH",
+					"“five” als “phive”, “fresh” als “phresh”."
+				],
+				[
+					"Hese stem",
+					"Een zachte, mompelende klank op veel klinkers."
+				]
+			]
+		],
+		"dravidian": [
+			"Tamil, Telugu, Malayalam, Kannada: zelfs L en N krullen terug, en het tempo is snel en gelijkmatig.",
+			[
+				[
+					"Teruggekrulde L en N",
+					"Ook L en N worden met teruggekrulde tong gemaakt."
+				],
+				[
+					"Een extra “u”",
+					"Een korte “u” volgt op een eindmedeklinker: “and-u”, “big-u”, “Bob-u”."
+				],
+				[
+					"Er glijdt een “y” of “w” in",
+					"Een woord dat met een klinker begint, kan een glijklank krijgen: “ask” en “and” met een lichte “y”, “also” met een lichte “w”."
+				],
+				[
+					"Snel en gelijkmatig",
+					"Snelle, staccato lettergrepen van gelijke lengte."
+				]
+			]
+		],
+		"pashto": [
+			"Afghanistan en noordwest-Pakistan: F als P, met teruggekrulde T en D.",
+			[
+				[
+					"F wordt P",
+					"“five” als “pive”, “fresh” als “presh”, “frog” als “prog”."
+				],
+				[
+					"Teruggekrulde T en D",
+					"T en D worden gemaakt met de tongpunt teruggekruld, zoals in het Hindi."
+				],
+				[
+					"TH als T en D",
+					"“things” als “tings”."
+				]
+			]
+		],
+		"east-asian": [
+			"Chinees, Japans, Koreaans: lettergrepen één voor één uitgesproken. L en R onderscheiden de drie.",
+			[
+				[
+					"Lettergreep voor lettergreep",
+					"Elke lettergreep is ongeveer even lang en heeft zijn eigen toonhoogte, en woorden lopen niet in elkaar over."
+				],
+				[
+					"L en R",
+					"Elke taal gaat anders met L en R om, dus “Stella”, “red”, “bring” en “call” zijn de woorden om te vergelijken."
+				],
+				[
+					"Zwakke einden",
+					"Medeklinkers aan het eind van een woord vallen weg, worden afgekapt of krijgen een klinker."
+				]
+			]
+		],
+		"chinese": [
+			"Tonale, hakkelige lettergrepen, met weggevallen einden en TH als S.",
+			[
+				[
+					"Einden vallen weg",
+					"Eindmedeklinkers verdwijnen of verzwakken: “big” als “bi”, “frog” als “fro”, “need” als “nee”, “and” als “an”."
+				],
+				[
+					"TH als S en Z",
+					"“things” als “sings”, “thick” als “sick”, “three” als “sree”, “these” als “zeez”."
+				],
+				[
+					"De eind-L wordt “o”",
+					"“call” als “caw”, “small” als “smaw”, “will” als “wiw”."
+				],
+				[
+					"Een toon op elke lettergreep",
+					"Elke lettergreep draagt zijn eigen toonhoogte, wat een hakkelige, getrapte lijn geeft."
+				]
+			]
+		],
+		"mandarin": [
+			"Weggevallen einden, TH als S, V als W, en in het noorden een sterk teruggekrulde R.",
+			[
+				[
+					"V wordt W",
+					"“five” eindigt op een W of op niets: “fi-w”."
+				],
+				[
+					"Een teruggekrulde R na klinkers",
+					"Sprekers uit het noorden hebben hun eigen R, dus “her”, “store” en “brother” zijn sterk teruggekruld."
+				],
+				[
+					"N en NG wisselen",
+					"“things” als “thins”, “bring” als “brin”."
+				],
+				[
+					"N en L wisselen",
+					"Sprekers uit het zuiden en het midden zeggen “need” als “leed” en “snow” als “slow”."
+				],
+				[
+					"A richting E",
+					"“snack” als “snek”, “bags” als “begs”."
+				]
+			]
+		],
+		"mandarin-mainland": [
+			"Een teruggekrulde R en heldere SH, CH en S.",
+			[
+				[
+					"Teruggekrulde R",
+					"“her”, “store” en “brother” eindigen op een zware R, het meest in Peking en het noorden."
+				],
+				[
+					"SH en S blijven gescheiden",
+					"“she” en “fresh” hebben een heldere SH; “six” en “snow” een heldere S."
+				]
+			]
+		],
+		"mandarin-taiwan": [
+			"Geen teruggekrulde R, SH plat tot S, en een lichtere, zachtere lijn.",
+			[
+				[
+					"Geen R na klinkers",
+					"“her”, “store” en “brother” eindigen zonder R."
+				],
+				[
+					"SH wordt S",
+					"“she” als “see”, “fresh” als “fres”, “station” als “stasion”."
+				],
+				[
+					"F richting HW",
+					"Wie thuis Taiwanees (Hokkien) spreekt, zegt “five” misschien als “hwive”."
+				],
+				[
+					"Een zachtere melodie",
+					"Lichter en zachter dan in het noorden van het vasteland."
+				]
+			]
+		],
+		"cantonese": [
+			"Kort afgekapte einden, R als L of W, N als L, en Brits gekleurde klinkers.",
+			[
+				[
+					"Afgekapte einden",
+					"Een P, T of K aan het eind wordt zonder loslaten afgekapt: “thick”, “snack”, “big”, “meet” en “red” stoppen abrupt."
+				],
+				[
+					"R wordt L of W",
+					"“red” als “wed”, “bring” als “bling”, “fresh” als “flesh”, “frog” als “fog”, “train” als “chain”."
+				],
+				[
+					"N wordt L",
+					"“need” als “leed”, “snow” als “slow”, “snake” als “slake”."
+				],
+				[
+					"TH als F en D",
+					"“things” als “fings”, “three” als “free”, “thick” als “fick”."
+				],
+				[
+					"Z als S, SH als S",
+					"“please” en “cheese” eindigen op S; “she” als “see”."
+				],
+				[
+					"Geen R na klinkers",
+					"Het Engels van Hongkong volgt het Brits-Engels: “her” en “store” hebben geen R, en “ask” is “ahsk”."
+				]
+			]
+		],
+		"japanese": [
+			"L en R samengesmolten tot één tikje, een klinker na elke medeklinker, en een vlakke, gelijkmatige lijn.",
+			[
+				[
+					"L en R zijn één tikje",
+					"“Stella” als “Sutera”, “please” als “purizu”, “blue” als “buru”, “call” als “koru”."
+				],
+				[
+					"Een klinker na elke medeklinker",
+					"“snack” als “su-na-kku”, “big” als “bi-ggu”, “frog” als “fu-ro-ggu”, “and” als “an-do”."
+				],
+				[
+					"TH als S en Z",
+					"“things” als “sings”, “thick” als “sick”, “these” als “zeez”, “brother” als “buraza”."
+				],
+				[
+					"V wordt B, F wordt geblazen",
+					"“five” als “faibu”, met een zachte F die door beide lippen wordt geblazen."
+				],
+				[
+					"“si” wordt “shi”",
+					"“six” als “shikkusu”."
+				],
+				[
+					"Vlak en gelijkmatig",
+					"Gelijke tellen met kleine trapjes in toonhoogte en bijna geen klemtoon."
+				]
+			]
+		],
+		"korean": [
+			"F als P, V als B, Z als J, en een B die aan het woordbegin hard wordt tot P.",
+			[
+				[
+					"F wordt P, V wordt B",
+					"“five” als “pibe”, “fresh” als “presh”, “frog” als “prog”, “for” als “por”."
+				],
+				[
+					"Z wordt J",
+					"“please” als “pleej”, “cheese” als “cheej”, “these” als “deej”."
+				],
+				[
+					"B wordt hard tot P",
+					"B, D en G aan het begin van een woord verliezen hun stem: “Bob” richting “Pop”, “big” richting “pig”, “bags” richting “pags”."
+				],
+				[
+					"Een extra “uh”",
+					"Een korte “uh” volgt op sommige einden: “cheese-uh”, “snake-uh”, “fresh-ee”."
+				],
+				[
+					"Een heldere eind-L",
+					"De L aan het eind is sterk en licht: “call”, “small”, “will”. Tussen klinkers smelten L en R samen tot een tikje."
+				],
+				[
+					"Vlak, met een lange laatste lettergreep",
+					"Gelijke lettergrepen en een uitgerekte stijging of daling aan het eind van elk zinsdeel."
+				]
+			]
+		],
+		"mongolian": [
+			"Een gerolde R, een hijgende, sissende L, en klemtoon op de eerste lettergreep.",
+			[
+				[
+					"Een sissende L",
+					"De L wordt gemaakt met lucht die langs de tong ontsnapt, dicht bij “hl” of “shl”."
+				],
+				[
+					"Gerolde R",
+					"Een stevige rol, uitgesproken na klinkers."
+				],
+				[
+					"Klemtoon op de eerste lettergreep",
+					"Klemtoon op de eerste lettergreep, met latere klinkers kort afgekapt."
+				]
+			]
+		],
+		"southeast-asian": [
+			"Vietnamees, Thai, Filipijns, Indonesisch: woordeinden raken zoek en elke lettergreep is kort.",
+			[
+				[
+					"Ontbrekende einden",
+					"Eindmedeklinkers, en vooral clusters aan het eind, vallen weg of worden afgekapt: “six” als “sik”, “kids” als “kit”, “things” als “ting”."
+				],
+				[
+					"TH als T en D",
+					"“things” als “tings”, “these” als “dese”, “three” als “tree”."
+				],
+				[
+					"Korte, losse lettergrepen",
+					"Elke lettergreep is kort en staat op zichzelf."
+				]
+			]
+		],
+		"vietnamese": [
+			"De woordeinden verdwijnen, de eind-L wordt N, en elke lettergreep heeft zijn eigen toon.",
+			[
+				[
+					"Woordeinden verdwijnen",
+					"“six” als “sik”, “five” als “fi”, “please” als “plea”, “kids” als “kit”, “snake” als “sney”."
+				],
+				[
+					"De eind-L wordt N",
+					"“call” als “cawn”, “small” als “smawn”, “will” als “win”."
+				],
+				[
+					"P aan het begin richting B",
+					"Het Vietnamees heeft geen P aan het woordbegin: “please” als “blease”, “peas” als “bea”."
+				],
+				[
+					"TR als CH",
+					"“train” als “chain”, “three” als “chee”."
+				],
+				[
+					"Een toon op elke lettergreep",
+					"Korte, afgebeten lettergrepen, elk met zijn eigen toonhoogte, en geen verbinding tussen woorden."
+				]
+			]
+		],
+		"thai": [
+			"R als L, einden teruggebracht tot P, T, K of N, “sa-” voor S-clusters, en klemtoon op de laatste lettergreep.",
+			[
+				[
+					"R wordt L, of valt weg",
+					"“red” als “led”, “bring” als “bing”, “fresh” als “fet”, “three” als “tee”, “frog” als “fog”, “blue” als “boo”."
+				],
+				[
+					"Teruggebrachte einden",
+					"Maar een paar klanken kunnen een Thais woord afsluiten: “call” als “cawn”, “fresh” als “fret”, “cheese” als “cheet”, “bags” als “bak”."
+				],
+				[
+					"“sa-poon”",
+					"Een klinker na de S: “sa-poon”, “sa-now”, “sa-tella”, “sa-nack”, “sa-mall”."
+				],
+				[
+					"SH wordt CH",
+					"“she” als “chee”, “station” als “stay-chan”."
+				],
+				[
+					"Klemtoon op de laatste lettergreep",
+					"De laatste lettergreep van elk woord is lang en draagt een stijging of daling: “Stel-LA”, “plas-TIC”."
+				]
+			]
+		],
+		"filipino": [
+			"Een R zoals in het Amerikaans, maar getikt; F als P, V als B, en open “ah”-klinkers.",
+			[
+				[
+					"F als P, V als B",
+					"“five” als “pibe”, “fresh” als “presh”, “frog” als “prog”. Jongere sprekers vermijden dat vaak."
+				],
+				[
+					"Getikte R, altijd uitgesproken",
+					"De R wordt overal uitgesproken zoals in het Amerikaans-Engels, maar met een tikje of korte rol."
+				],
+				[
+					"Open “ah”",
+					"“snack”, “bags”, “plastic” en “ask” hebben een wijde “ah”: “snahk”, “bahgs”."
+				],
+				[
+					"TH als T en D",
+					"“things” als “tings”, “these” als “dese”, “brother” als “brader”."
+				],
+				[
+					"Z wordt S",
+					"“please” als “pleass”, “cheese” als “chiss”."
+				],
+				[
+					"Strak en gelijkmatig",
+					"Schone, gelijkmatig getimede lettergrepen, zonder luchtstootje bij P, T en K."
+				]
+			]
+		],
+		"indonesian-malay": [
+			"Eindplofklanken afgekapt in de keel, F en V richting P, en een gerolde R.",
+			[
+				[
+					"Einden afgekapt in de keel",
+					"Een P, T, K, B, D of G aan het eind wordt een stop in de keel: “big”, “snack”, “frog”, “Bob”, “red”."
+				],
+				[
+					"F en V richting P",
+					"“five” als “pife” of “faif”."
+				],
+				[
+					"Gerolde R",
+					"Indonesiërs rollen elke R. Maleisiërs volgen vaak het Brits-Engels en laten hem na klinkers vallen."
+				],
+				[
+					"SH als S, Z als S of J",
+					"“she” als “see”, “please” als “pleass”."
+				],
+				[
+					"Gelijkmatig, met een lange laatste lettergreep",
+					"Vlakke klemtoon en een uitgerekte laatste lettergreep."
+				]
+			]
+		],
+		"african": [
+			"West- en Oost-Afrika: weinig zuivere klinkers, TH als T en D, en elke lettergreep met vol gewicht.",
+			[
+				[
+					"Weinig zuivere klinkers",
+					"“her” als “heh” of “ha”, “brother” als “broda”, “snake” met een vaste “eh”, “snow” met een vaste “oh”."
+				],
+				[
+					"TH als T en D",
+					"“things” als “tings”, “these” als “dese”, “three” als “tree”."
+				],
+				[
+					"Overal vol gewicht",
+					"Geen lettergreep wordt geplet, en de toonhoogte beweegt in trapjes zoals in een toontaal."
+				]
+			]
+		],
+		"west-african": [
+			"Nigeria, Ghana, Sierra Leone: geen R na klinkers, open “ah”-klinkers en een getrapte, tonale toonhoogte.",
+			[
+				[
+					"Geen R na een klinker",
+					"“store” als “sto”, “for” als “fo”, “brother” als “broda”."
+				],
+				[
+					"Open “ah”",
+					"“snack”, “bags”, “ask” en “plastic” hebben allemaal een wijde “ah”, en “six” klinkt als “seeks”."
+				],
+				[
+					"Ingekorte clusters aan het eind",
+					"“kids” als “kid”, “things” als “ting”, “slabs” als “slab”."
+				],
+				[
+					"Getrapte, tonale toonhoogte",
+					"Hoge en lage tonen wisselen elkaar per lettergreep af."
+				]
+			]
+		],
+		"ethiopian-eritrean": [
+			"Amhaars en Tigrinya: een gerolde R, een klinker in clusters geschoven en dubbele medeklinkers.",
+			[
+				[
+					"Gerolde R, altijd uitgesproken",
+					"Een heldere rol, ook na klinkers. Sprekers uit West- en Oost-Afrika laten die R meestal vallen."
+				],
+				[
+					"Een klinker in clusters",
+					"“spoons” als “sipoons” of “ispoons”, “plastic” als “pilastic”, “three” als “tiree”."
+				],
+				[
+					"TH als S en Z, of T en D",
+					"“these” als “zeez”, “things” als “sings”."
+				],
+				[
+					"Scherpe, ploppende medeklinkers",
+					"P, T en K kunnen eruit komen met een harde plop, en medeklinkers in het midden worden lang aangehouden."
+				]
+			]
+		],
+		"east-african": [
+			"Kenia, Oeganda, Tanzania: vijf zuivere klinkers, L en R die wisselen, en een kalm, gelijkmatig tempo.",
+			[
+				[
+					"Vijf zuivere klinkers",
+					"“her” als “ha”, “brother” als “bratha”, “six” als “seeks”, “call” als “col”."
+				],
+				[
+					"L en R wisselen",
+					"Sprekers van het Kikuyu en andere Bantoetalen zeggen misschien “red” als “led”, “please” als “prease”, “frog” als “flog”."
+				],
+				[
+					"Een extra klinker",
+					"Een kleine klinker na een eindmedeklinker: “big-i”, “and-i”."
+				],
+				[
+					"SH en S wisselen",
+					"“she” als “see”, “fresh” als “fres”, of “cheese” als “sheese”."
+				],
+				[
+					"Kalm en gelijkmatig",
+					"Een afgemeten tempo met de klemtoon op de voorlaatste lettergreep."
+				]
+			]
+		]
+	},
+	"tips": {
+		"australian|new-zealand": "Luister naar “six” en “kids”. Een gespannen “seex” is Australisch; “sux” en “kuds” zijn Nieuw-Zeelands. Dan “red”: “rid” is Nieuw-Zeeland.",
+		"american|canadian": "Ga naar de A. Canadese “plastic” en “ask” gaan open richting “ah”, en “bags” stijgt tot “baygs”. Deze alinea heeft geen “about”, dus je hebt alleen de klinkers.",
+		"north-american|irish": "Beide spreken elke R uit. Ierse “things” en “three” beginnen met een T tegen de tanden, en “snow” en “snake” glijden niet.",
+		"north-american|scottish": "Beide spreken elke R uit, maar de Schotse R is getikt of gerold, en “snow” en “go” zijn een korte “oh”.",
+		"english-england|australian": "Geen van beide heeft een R na klinkers. Australische “snake” gaat open tot “snike” en “five” tot “foive”, en mededelingen stijgen aan het eind.",
+		"scottish|irish": "De Schotse R is getikt en hard, en de klinkers zijn kort en kortaf. De Ierse R is glad, en TH wordt T: “tings”, “tree”.",
+		"scottish|northern-irish": "Noord-Ierse mededelingen stijgen aan het eind en de R is teruggekruld, niet getikt. “snake” breekt tot “snee-uk”.",
+		"irish|northern-irish": "Noord-Iers stijgt aan het eind van mededelingen en houdt een echte TH. In de Republiek wordt TH een T en D.",
+		"england-south|england-north": "Twee woorden beslissen. “ask”: een lange “ahsk” is het zuiden, een korte, platte “ask” het noorden. “brother”: een open “uh” is het zuiden, de klinker van “put” het noorden.",
+		"english-england|south-african": "Zuid-Afrikaanse “with” en “will” zakken richting “wuth” en “wull”, “red” stijgt richting “rid”, en “ask” heeft een heel diepe “ah”.",
+		"us-south|us-midwest": "“five” is de test: “fahv” is het Zuiden. Een opgetilde “snee-ack” voor “snack” wijst naar de Grote Meren.",
+		"us-new-england|us-new-york": "Beide laten misschien de R vallen. New York tilt “call” en “small” op tot een strakke “caw-ul”; Boston opent “Bob” richting “Bawb” en houdt “call” lager.",
+		"us-west|us-midwest": "Luister naar een opgetilde A in “snack” en “ask” (Grote Meren) of een lange, vaste “oh” in “snow” (noordelijk Midwesten). Is geen van beide er, denk dan aan het Westen.",
+		"spanish|portuguese": "Spaans zet een klinker ervoor: “eStella”, “espoons”. Portugees zet er een achter: “biggy”, “froggy”, en maakt van de eind-L een W: “caw” voor “call”.",
+		"spanish|italian": "Spaans zet een klinker voor S-clusters (“eStella”) en heeft geen Z. Italiaans zet er een achter eindmedeklinkers (“big-a”) en laat de H vallen.",
+		"spanish|french": "De R beslist: getikt met de tongpunt is Spaans, gegorgeld in de keel is Frans. Frans laat ook de H vallen en zegt “ze” voor “the”.",
+		"french|italian": "Beide laten de H vallen. De Franse R zit in de keel en TH wordt Z en S; de Italiaanse R is gerold, TH wordt T en D, en na “big” en “frog” sleept een klinker mee.",
+		"italian|portuguese": "Beide zetten een klinker aan het eind. Portugees maakt van “meet” “meechy” en van “call” “caw”, en neuriet zijn klinkers door de neus.",
+		"italian|romanian": "Roemeens houdt een sterke H in “her” en zet geen klinker achter “big” of “frog”.",
+		"spanish|romanian": "Geen “eStella” in het Roemeens, en de Z lukt: “please” en “cheese” zoemen aan het eind.",
+		"german|dutch": "TH: Duits zegt S en Z (“sings”, “zeez”), Nederlands T en D (“tings”, “dese”). W: een harde V in het Duits, zachter in het Nederlands. De Nederlandse S slist.",
+		"german|scandinavian": "De Scandinavische toonhoogte huppelt op en neer en “cheese” neigt naar “sheese”. Duits is vlakker, met “ve vill” en een keel-R.",
+		"dutch|scandinavian": "Nederlands heeft de slissende S en harde einden (“backs” voor “bags”). Scandinavisch heeft de zangerige toonhoogte.",
+		"dutch-netherlands|dutch-belgium": "De R aan het eind van “her” en “store”: dik en Amerikaans klinkend in Nederland, getikt in Vlaanderen.",
+		"russian|polish": "De Russische H is “kh” (“kher”), de L zwaar en donker, en er glipt een “y” in “need”. Pools heeft een heldere L en een vaste klemtoon op de voorlaatste.",
+		"russian|serbo-croatian": "Russisch maakt einden hard (“backs” voor “bags”) en medeklinkers zacht (“nyeed”). Servisch en Kroatisch houden einden stemhebbend en medeklinkers hard.",
+		"russian|bulgarian": "Bulgaars heeft weinig van de Russische “y” in “need” en “meet”, en een volle, donkere “uh” in de kleine woorden.",
+		"bulgarian|macedonian": "Bulgaars laat onbeklemtoonde klinkers vervagen tot “uh”. Macedonisch houdt elke klinker helder en trekt de klemtoon naar het begin van het woord.",
+		"arabic|persian": "P en V. Arabisch: “blease”, “fife”. Perzisch heeft beide klanken, maar maakt van W een V (“ve vill”) en zegt “eStella”.",
+		"arabic|turkish": "Arabisch maakt van P een B en van V een F. Turks houdt ze, maakt van W een V en maakt einden hard: “Bop” voor “Bob”.",
+		"persian|turkish": "Waar de extra klinker komt. Perzisch zet hem ervoor (“eStella”, “espoons”); Turks schuift hem erin (“Sitella”, “sipoons”). Turks maakt bovendien einden hard.",
+		"arabic|hebrew": "De R: in het Arabisch gerold met de tongpunt, in het Hebreeuws in de keel. Hebreeuws heeft geen moeite met P.",
+		"hindi-urdu|bengali": "In het Bengaals wordt S een SH (“shix”) en F een geaspireerde P (“phibe”). Hindi houdt S en F en krult T en D sterker terug.",
+		"hindi-urdu|dravidian": "Zuid-Indiaas is sneller en krult ook L en N terug. Luister naar een “u” na “and” en “big”.",
+		"hindi-urdu|punjabi": "De Punjabi-toonhoogte huppelt scherp, en de extra klinker komt na de S: “sapoons” tegenover Hindi “ispoons”.",
+		"hindi-urdu|nepali": "Nepali maakt SH plat tot S (“see” voor “she”, “fres” voor “fresh”) en is vlakker in toonhoogte.",
+		"south-asian|middle-eastern": "T en D. Teruggekruld en hol is Zuid-Aziatisch. Zijn T en D gewoon maar is de R hard gerold of wordt P een B, denk dan aan het Midden-Oosten.",
+		"mandarin|cantonese": "Kantonees kapt einden abrupt af (“thick”, “snack”), maakt van R een L of W en van N een L, en heeft geen R na klinkers. Noordelijk Mandarijn krult een zware R in “her”.",
+		"mandarin|japanese": "Japans zet een klinker na elke medeklinker (“su-na-kku”) en smelt L en R samen tot een tikje. Mandarijn laat einden vallen in plaats van er iets aan toe te voegen.",
+		"mandarin|korean": "F en Z. Koreaans: “pibe” voor “five”, “cheej” voor “cheese”, en “Bob” begint als “Pop”. Mandarijn houdt de F en maakt van TH een S.",
+		"japanese|korean": "Japans: L en R zijn één tikje, en overal komen klinkers bij (“fu-ro-ggu”). Koreaans: F wordt P, Z wordt J, en de eind-L is helder.",
+		"chinese|vietnamese": "Vietnamees verliest nog meer einden (“fi” voor “five”, “plea” voor “please”) en maakt van de eind-L een N: “cawn” voor “call”.",
+		"mandarin-mainland|mandarin-taiwan": "De R na klinkers: zwaar en teruggekruld op het vasteland, afwezig in Taiwan. Taiwan maakt bovendien SH plat tot S: “see” voor “she”.",
+		"vietnamese|thai": "Thai maakt van R een L (“led” voor “red”), zet “sa-” voor S-clusters en legt de klemtoon op de laatste lettergreep. Vietnamees laat gewoon de einden vallen.",
+		"filipino|vietnamese": "Filipijns houdt zijn einden, spreekt elke R getikt uit en zegt misschien “pibe” voor “five”. In het Vietnamees raken de einden zoek.",
+		"filipino|indonesian-malay": "Filipijns heeft een open “ah” in “snack” en “bags”. Indonesisch kapt “big” en “frog” af met een stop in de keel.",
+		"thai|indonesian-malay": "De Thaise R wordt L, en de laatste lettergreep is lang en beklemtoond. De Indonesische R is gerold.",
+		"west-african|east-african": "Oost-Afrikaans is kalmer, wisselt misschien L en R (“led” voor “red”) en zet een klinker na “big”. West-Afrikaans heeft een getrapte, tonale toonhoogte.",
+		"west-african|ethiopian-eritrean": "De R na klinkers: afwezig in West-Afrika (“sto” voor “store”), gerold in Ethiopië. Ethiopische sprekers breken ook clusters op: “sipoons”.",
+		"arabic-gulf|arabic-levant": "TH: sprekers uit de Golf houden hem. Stedelingen uit Libanon, Syrië en Jordanië zeggen “sings” en “zeez”.",
+		"spanish-spain|spanish-latam": "TH en S. Spanje: een goede TH in “things” en een dikke, slissende S. Latijns-Amerika: “tings” of “sings”, en een lichte S.",
+		"french-france|french-canada": "TH: “ze” en “sings” in Frankrijk, “de” en “tings” in Quebec.",
+		"romance|slavic": "W en H. Slavische sprekers zeggen “ve vill” en een ruwe H; Romaanse sprekers houden de W en verzwakken de H. Slavische einden worden hard: “backs” voor “bags”.",
+		"germanic|slavic": "Beide maken einden hard en zeggen V voor W. De Slavische R is gerold en de korte I wordt “ee” (“seeks”). Het Germaanse ritme ligt dichter bij het Engels.",
+		"romance|middle-eastern": "Luister naar keelklanken en een hard gerolde R (Midden-Oosten) tegenover heldere klinkers en zachte P, T, K (Romaans). “blease” voor “please” is Arabisch.",
+		"east-asian|southeast-asian": "Beide verliezen einden. Zuidoost-Aziatisch verliest er meer en kapt elke lettergreep korter af; Japans en Koreaans voegen juist klinkers toe.",
+		"east-asian|south-asian": "Zuid-Aziatisch houdt zijn einden, krult T en D terug en rolt door in een zangerige toon. Oost-Aziatisch is hakkeliger en laat de einden vallen of verandert ze."
+	}
+}

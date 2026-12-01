@@ -1,0 +1,2186 @@
+{
+	"ui": {
+		"home_aria": "SampleSize_1 홈페이지",
+		"sub": "억양을 구별하는 귀를 길러요",
+		"modes_aria": "모드",
+		"mode.progress": "진행 상황",
+		"stat_acc": "정확도",
+		"stat_streak": "연속",
+		"stat_heard": "들은 목소리",
+		"course": "코스",
+		"settings": "설정",
+		"clean_exit": "깔끔한 보기 끝내기",
+		"done": "완료",
+		"level_n": "레벨 {n}",
+		"level_yours": "내 레벨",
+		"your_own": "직접 고르기",
+		"change_set": "세트 바꾸기",
+		"pick_yourself": "억양 직접 고르기",
+		"clip_length": "녹음 길이",
+		"help.learn": "각 억양을 듣고 무엇으로 알아볼 수 있는지 확인하세요. 두 개를 나란히 놓고 차이를 들어 보세요.",
+		"help.practice": "목소리를 듣고 억양을 고르세요. 매번 정답을 보여 주고, 틀린 억양은 더 자주 나옵니다.",
+		"clip.short": "짧게",
+		"clip.medium": "중간",
+		"clip.full": "전체",
+		"clip_note.short": "짧은 녹음",
+		"clip_note.medium": "중간 녹음",
+		"clip_note.full": "전체 녹음",
+		"clips.short": "짧은 녹음",
+		"clips.medium": "중간 녹음",
+		"clips.full": "전체 녹음",
+		"length_hint_phrase": "짧을수록 어려워요. 짧은 녹음은 낭독 중 아무 곳에서 가져온 한 구절이에요.",
+		"length_hint_start": "짧을수록 어려워요. 짧은 녹음은 낭독의 처음 6초예요.",
+		"hints_label": "답의 힌트",
+		"hints_title": "각 억양 이름 아래에 한 줄 설명 보이기 (H)",
+		"autoplay_label": "자동 재생",
+		"autoplay_title": "문제가 나타나자마자 녹음 재생",
+		"this_set": "이 세트",
+		"open_in_learn": "탐색에서 열기: {name}",
+		"dropped": {
+			"other": "지금은 빼 두었어요: {names}. 아카이브에 목소리가 {min}개보다 적어요 ({counts})."
+		},
+		"best_at": "최고 테스트 ({clips}): {score}/{total}",
+		"no_best": "이 길이로는 아직 테스트하지 않았어요",
+		"clean_view": "깔끔한 보기",
+		"keys_hint": "<kbd>Space</kbd> 재생 · <kbd>1</kbd>–<kbd>9</kbd> 답하기 · <kbd>Enter</kbd> 다음 · <kbd>H</kbd> 힌트 · <kbd>C</kbd> 깔끔한 보기",
+		"credit": "녹음: {archive}, Steven H. Weinberger, George Mason University, {licence}. 모두 같은 문단을 읽어요. 제작: @samplesize_1.",
+		"mastery.mastered": "숙달",
+		"mastery.strong": "능숙",
+		"mastery.learning": "배우는 중",
+		"mastery.started": "시작함",
+		"mastery.new": "새로움",
+		"play_recording": "녹음 재생",
+		"passage_aria": "모든 화자가 읽는 문단",
+		"shared_by": "공통된 억양: {name}",
+		"sex_f": "여성",
+		"sex_m": "남성",
+		"born_in": "출신: {place}",
+		"speaker_native": "{who}.",
+		"speaker_l2": "{who}. 모국어: {l1}{onset}.",
+		"onset_birth": ", 영어는 태어날 때부터",
+		"onset_age": ", 영어는 {n}살부터",
+		"l2_english": "제2언어로서의 영어",
+		"pair_name": "{a} 아니면 {b}?",
+		"your_own_set": "나만의 세트",
+		"custom_blurb": "직접 고른 억양.",
+		"cancel": "취소",
+		"compare": "비교",
+		"full_reading": "전체 낭독",
+		"varieties": "종류",
+		"any_accent": "아무 억양",
+		"compare_with": "비교 대상",
+		"nothing": "없음",
+		"accents_group": "억양",
+		"languages_group": "다른 언어 (듣기만)",
+		"no_recordings": "이 억양의 녹음은 아직 없어요.",
+		"play_opening": "첫 부분 재생: {name}",
+		"play_voice": "이 목소리 재생: {name}",
+		"voice_n": "목소리 {i} / {n}",
+		"next_voice": "다음 목소리",
+		"previous": "이전",
+		"listen_for": "들어 볼 부분",
+		"no_notes_language": "이 언어에는 아직 듣기 메모가 없어요. 여러 목소리를 듣고 공통점을 찾아보세요.",
+		"cue_hint": "특징을 고르면 그 특징이 들리는 단어가 빛나요. 경향일 뿐이에요: 유창한 화자는 한두 가지만 보일 수도 있어요. (메모는 영어예요.)",
+		"keys_learn": "<kbd>Space</kbd>로 재생, <kbd>N</kbd>으로 다음 목소리.",
+		"compare_hint": "둥근 버튼은 모두 같은 첫 부분을 재생하니, 같은 단어로 오갈 수 있어요. <kbd>←</kbd>는 첫 번째, <kbd>→</kbd>는 두 번째를 재생해요.",
+		"quickest_test": "가장 빠른 구별법",
+		"side_by_side": "나란히 비교",
+		"no_notes_pair": "둘 중 하나에 듣기 메모가 없어서 나란히 놓을 게 없어요. 귀로 비교해 보세요.",
+		"answers_aria": "답",
+		"need_two": "구별 연습을 하려면 억양을 두 개 이상 고르세요.",
+		"need_voices": "이 세트에는 각각 목소리가 {min}개 이상인 억양 두 개가 필요한데, 지금 있는 녹음으로는 아직 부족해요.",
+		"pick_accents": "억양 고르기",
+		"which_accent": "어느 억양일까요?",
+		"play_space": "녹음 재생 (Space)",
+		"listen_choose": "듣고 나서 고르세요.",
+		"question_n": "문제 {n}",
+		"second_try": "두 번째 도전",
+		"practice_intro": "녹음을 듣고 다음 중에서 골라요: {names}. 답할 때마다 누가 말했는지, 무엇이 억양을 드러내는지 알 수 있어요. 틀린 억양은 더 자주 나오고, 틀린 녹음은 몇 문제 뒤에 다시 나와요.",
+		"fact.accents": "억양",
+		"fact.practice_voices": "연습용 목소리",
+		"fact.recent": "최근 정확도",
+		"fact.level": "내 레벨",
+		"carry_on": "연습 계속하기",
+		"start_practising": "연습 시작",
+		"learn_first": "먼저 이 억양 탐색",
+		"right_name": "정답: {name}",
+		"it_was": "정답은 {name}",
+		"hear_again": "다시 듣기 (Space)",
+		"you_chose": "내 답: {name}",
+		"tell_apart": "구별하는 법",
+		"next": "다음",
+		"hear_voice": "목소리 듣기: {name}",
+		"compare_two": "둘 비교하기",
+		"flag_aria": "이 녹음 신고",
+		"flag_title": "이제부터 이 녹음 빼기",
+		"flag_pick": "신고…",
+		"flag.unclear": "억양이 잘 안 들려요",
+		"flag.mislabelled": "다른 억양처럼 들려요",
+		"flag.bad audio": "음질이 나빠요",
+		"gives_away": "{name}의 단서",
+		"trouble_title": "녹음을 불러오지 못하고 있어요",
+		"trouble_text": "녹음 여러 개를 연달아 재생하지 못했어요. 연결을 확인하세요. 온라인 상태라면 Speech Accent Archive 사이트가 잠시 멈춘 걸 수도 있어요.",
+		"try_again": "다시 하기",
+		"test_lede": "연습에서 한 번도 들어 본 적 없는 목소리, 그리고 끝날 때까지 채점 없음.",
+		"test_intro": "각 억양({names})마다 {n}문제. 이를 위해 목소리 네 개 중 하나는 학습에서 빼 두었으니, 점수는 사람이 아니라 억양을 아는지를 보여 줘요.",
+		"fact.questions": "문제",
+		"fact.clip_length": "녹음 길이",
+		"fact.best": "지금까지 최고",
+		"fact.best_time": "최고 기록 시간",
+		"start_test": "테스트 시작",
+		"question_of": "문제 {i} / {n}",
+		"end_test": "테스트 끝내기",
+		"result_eyebrow": "테스트 결과 · {set}",
+		"fact.guessing": "찍었을 때",
+		"borrowed": "학습에도 나오는 목소리: {n}개. 이 억양 중 하나는 녹음이 적기 때문이에요.",
+		"th_accent": "억양",
+		"th_right": "정답",
+		"practise_set": "이 세트 연습",
+		"missed": {
+			"=1": "틀린 1문제",
+			"other": "틀린 {n}문제"
+		},
+		"play": "재생",
+		"chose": "내 답: {name}",
+		"not_answered": "답하지 않음",
+		"end_title": "이 테스트를 끝낼까요?",
+		"end_yes": "테스트 끝내기",
+		"end_no": "계속하기",
+		"end_message": "{total}문제 중 {n}문제에 답했어요. 중간에 끝낸 테스트는 채점되지 않아요.",
+		"how_doing": "내 귀의 상태",
+		"nothing_yet": "아직 보여 줄 게 없어요",
+		"nothing_text": "세트를 연습하면 정확도, 약점, 테스트 점수가 여기에 모여요. 모두 이 브라우저에만 저장돼요: 계정 없음, 아무 데도 보내지 않아요.",
+		"fact.answers": "연습 답변",
+		"fact.right": "전체 정답",
+		"heard_of": "{n} / {total}",
+		"fact.heard": "들은 목소리",
+		"fact.sets": "시작한 세트",
+		"sets": "세트",
+		"th_set": "세트",
+		"th_mastery": "숙달도",
+		"th_recent": "최근",
+		"th_best": "최고 테스트",
+		"mixups": "헷갈리는 억양",
+		"mixups_text": "한 쌍만 따로 연습해요: 답은 두 개, 목소리는 많이. 차이가 분명해질 때까지.",
+		"heard_as": "{truth} → {guess}(으)로 들음",
+		"mix_count": {
+			"other": "{n}번, 물어본 {name} 녹음의 {pct}"
+		},
+		"drill_pair": "이 쌍 연습하기",
+		"flagged": "신고한 녹음",
+		"flagged_text": "이 녹음들은 탐색, 학습, 테스트에서 빠져요. 모두의 도구에서 빼려면 목록을 복사하세요 (빌드 폴더의 제외 파일에 들어가요).",
+		"put_back": "되돌리기",
+		"copy_list": "목록 복사",
+		"start_over": "처음부터 다시",
+		"start_over_text": "내 답, 테스트 점수, 들은 목소리 기록을 지워요. 설정과 신고한 녹음은 남아요.",
+		"clear_mine": "내 진행 상황 지우기",
+		"reset_title": "진행 상황을 지울까요?",
+		"reset_yes": "지우기",
+		"reset_no": "그대로 두기",
+		"reset_message": "내 답, 테스트 점수, 들은 목소리 기록이 이 브라우저에서 지워져요. 되돌릴 수 없어요.",
+		"custom_intro": "구별하고 싶은 억양에 체크하세요: 두 개면 집중 연습, 더 많으면 도전이에요. 목소리가 {min}개 이상 있는 억양만 쓸 수 있고, 옆의 숫자가 그 개수예요.",
+		"tick_two": "두 개 이상 고르세요.",
+		"n_accents": {
+			"other": "억양 {n}개"
+		},
+		"use_these": "이것으로 하기",
+		"toast_replaced": "그 녹음을 불러오지 못해서 다른 목소리로 바꿨어요.",
+		"toast_dropped": "그 녹음을 불러오지 못해서 그 문제는 뺐어요.",
+		"toast_failed": "그 녹음을 불러오지 못했어요.",
+		"toast_flagged": "신고했어요. 이 녹음은 이제부터 빠져요.",
+		"toast_clip_locked": "테스트가 끝날 때까지 녹음 길이는 그대로예요.",
+		"toast_copied": "복사했어요. source/exclude.json의 \"speakers\" 아래에 붙여 넣으세요.",
+		"toast_copy_failed": "복사하지 못했어요. 목록을 선택해서 직접 복사하세요.",
+		"toast_no_copy": "이 브라우저에서는 복사할 수 없어요."
+	},
+	"levels": {
+		"1": [
+			"세계의 지역",
+			"가장 큰 구분. 여기서 시작하세요."
+		],
+		"2": [
+			"나라와 언어",
+			"한 단계 더 세밀하게: 어느 언어, 어느 나라."
+		],
+		"3": [
+			"가까운 이웃",
+			"소리 대부분을 공유하는 억양."
+		],
+		"4": [
+			"지방",
+			"한 나라나 한 언어 안의 변종."
+		]
+	},
+	"decks": {
+		"world-english": [
+			"세계의 영어",
+			"영어를 쓰며 자란 사람들. 어디 출신일까요?"
+		],
+		"world-regions": [
+			"세계 어느 지역?",
+			"영어를 제2언어로 배운 사람들. 어느 지역 출신일까요?"
+		],
+		"europe-west": [
+			"서유럽",
+			"서유럽의 큰 언어 여섯 개."
+		],
+		"asia": [
+			"아시아 횡단",
+			"걸프에서 일본까지."
+		],
+		"world-regions-all": [
+			"여덟 지역 전체",
+			"동남아시아와 아프리카를 더한 전체 지도."
+		],
+		"famous-ten": [
+			"유명한 억양 열 가지",
+			"사람들이 가장 자주 맞혀 보려는 제2언어 억양."
+		],
+		"east-asia": [
+			"동아시아",
+			"중국어, 일본어, 한국어, 그리고 어떤 중국어인지."
+		],
+		"southeast-asia": [
+			"동남아시아",
+			"모두 단어 끝을 흘리는 네 억양, 저마다 다른 방식으로."
+		],
+		"romance": [
+			"로망스어",
+			"똑같이 고른 리듬을 가진 다섯 억양."
+		],
+		"germanic": [
+			"게르만어",
+			"하나하나의 소리에 숨은 가벼운 억양."
+		],
+		"slavic": [
+			"슬라브어",
+			"러시아어와 그 이웃."
+		],
+		"middle-east": [
+			"중동",
+			"자주 한데 묶이는, 서로 관계없는 네 언어."
+		],
+		"south-asia": [
+			"남아시아",
+			"가장 어려운 이웃: 거의 모든 것을 공유해요."
+		],
+		"africa": [
+			"아프리카",
+			"서부, 동부, 그리고 아프리카의 뿔."
+		],
+		"britain-ireland": [
+			"영국과 아일랜드",
+			"잉글랜드 북부나 남부, 스코틀랜드, 웨일스, 또는 아일랜드 국경의 어느 쪽."
+		],
+		"north-america": [
+			"미국일까 캐나다일까?",
+			"어렵기로 유명한 짝."
+		],
+		"down-under": [
+			"호주일까 뉴질랜드일까?",
+			"모음 하나로 갈려요."
+		],
+		"us-regions": [
+			"미국의 지방",
+			"다섯 지방. 젊은 화자들 사이에서는 차이가 작아요."
+		],
+		"spanish-varieties": [
+			"스페인일까 중남미일까?",
+			"대서양 양쪽의 스페인어 화자."
+		],
+		"arabic-varieties": [
+			"아랍어: 세 지역",
+			"걸프, 레반트와 이라크, 또는 북아프리카."
+		],
+		"dutch-varieties": [
+			"네덜란드일까 플란데런일까?",
+			"국경 양쪽의 네덜란드어 화자."
+		],
+		"french-varieties": [
+			"프랑스일까 퀘벡일까?",
+			"유럽이나 캐나다의 프랑스어 화자."
+		],
+		"mandarin-varieties": [
+			"중국 본토일까 대만일까?",
+			"본토나 대만의 표준 중국어 화자."
+		]
+	},
+	"accents": {
+		"native": "영어가 모국어",
+		"north-american": "북미",
+		"american": "미국",
+		"us-south": "미국 남부",
+		"us-new-england": "뉴잉글랜드",
+		"us-new-york": "뉴욕시",
+		"us-midwest": "중서부와 오대호",
+		"us-west": "미국 서부",
+		"canadian": "캐나다",
+		"british-irish": "영국과 아일랜드",
+		"scottish": "스코틀랜드",
+		"welsh": "웨일스",
+		"northern-irish": "북아일랜드",
+		"english-england": "잉글랜드",
+		"england-south": "잉글랜드 남부",
+		"england-north": "잉글랜드 북부와 미들랜즈",
+		"irish": "아일랜드",
+		"australasian": "호주와 뉴질랜드",
+		"australian": "호주",
+		"new-zealand": "뉴질랜드",
+		"caribbean": "카리브",
+		"south-african": "남아프리카",
+		"l2": "영어가 제2언어",
+		"romance": "로망스어",
+		"spanish": "스페인어",
+		"spanish-spain": "스페인어(스페인)",
+		"spanish-latam": "스페인어(중남미)",
+		"portuguese": "포르투갈어",
+		"french": "프랑스어",
+		"french-france": "프랑스어(유럽)",
+		"french-canada": "프랑스어(캐나다)",
+		"italian": "이탈리아어",
+		"romanian": "루마니아어",
+		"germanic": "게르만어",
+		"german": "독일어",
+		"dutch": "네덜란드어",
+		"dutch-netherlands": "네덜란드어(네덜란드)",
+		"dutch-belgium": "네덜란드어(플란데런)",
+		"scandinavian": "스칸디나비아어",
+		"slavic": "슬라브어",
+		"russian": "러시아어",
+		"ukrainian": "우크라이나어",
+		"polish": "폴란드어",
+		"czech-slovak": "체코어와 슬로바키아어",
+		"bulgarian": "불가리아어",
+		"macedonian": "마케도니아어",
+		"serbo-croatian": "세르비아어·크로아티아어·보스니아어",
+		"middle-eastern": "중동",
+		"arabic": "아랍어",
+		"arabic-gulf": "걸프 아랍어",
+		"arabic-levant": "레반트와 이라크",
+		"arabic-north-africa": "북아프리카 아랍어",
+		"persian": "페르시아어",
+		"turkish": "튀르키예어",
+		"hebrew": "히브리어",
+		"kurdish": "쿠르드어",
+		"south-asian": "남아시아",
+		"hindi-urdu": "힌디어와 우르두어",
+		"bengali": "벵골어",
+		"nepali": "네팔어",
+		"punjabi": "펀자브어",
+		"gujarati": "구자라트어",
+		"dravidian": "남인도",
+		"pashto": "파슈토어",
+		"east-asian": "동아시아",
+		"chinese": "중국어",
+		"mandarin": "표준 중국어",
+		"mandarin-mainland": "표준 중국어(중국 본토)",
+		"mandarin-taiwan": "표준 중국어(대만)",
+		"cantonese": "광둥어",
+		"japanese": "일본어",
+		"korean": "한국어",
+		"mongolian": "몽골어",
+		"southeast-asian": "동남아시아",
+		"vietnamese": "베트남어",
+		"thai": "태국어",
+		"filipino": "필리핀",
+		"indonesian-malay": "인도네시아어와 말레이어",
+		"african": "아프리카",
+		"west-african": "서아프리카",
+		"ethiopian-eritrean": "에티오피아와 에리트레아",
+		"east-african": "동아프리카"
+	},
+	"kinds": {
+		"r": "R 소리",
+		"th": "TH 소리",
+		"vowel": "모음",
+		"l": "L 소리",
+		"t": "T 소리",
+		"final": "단어 끝",
+		"cluster": "자음 연속",
+		"vw": "V와 W",
+		"stops": "P, T, K, B, D, G",
+		"sib": "S, Z, SH, CH",
+		"h": "H",
+		"ng": "NG",
+		"rhythm": "리듬과 억양"
+	},
+	"notes": {
+		"native": [
+			"태어날 때부터 영어. 작은 단어는 줄어들고 강세 있는 단어가 리듬을 이끌어요.",
+			[
+				[
+					"작은 단어가 거의 사라져요",
+					"원어민은 작은 단어를 뭉개요. “to”, “of”, “and”, “a”, “for”, “at”이 빠르고 중립적인 “uh”가 돼요. 영어가 제2언어인 사람은 보통 제대로 다 발음해요."
+				]
+			]
+		],
+		"north-american": [
+			"모든 R을 발음하고, 모음 사이의 T는 빠른 D가 돼요.",
+			[
+				[
+					"모든 R을 발음해요",
+					"모음 뒤의 R도 혀를 말거나 뒤로 젖혀 끝까지 발음해요."
+				],
+				[
+					"T가 빠른 D가 돼요",
+					"“meet her”가 “meeder”처럼 이어져요. T는 또렷한 T가 아니라 가볍게 튕기는 소리예요."
+				],
+				[
+					"납작한 A 하나",
+					"“ask”, “plastic”, “snack”, “bags”가 모두 “cat”의 납작한 A예요. “ask”에 긴 “ah”는 없어요."
+				],
+				[
+					"짧은 O가 열린 “ah”로",
+					"“Bob”은 “Bahb”처럼 들리고, “frog”도 입술을 둥글리지 않고 열려 있어요."
+				]
+			]
+		],
+		"american": [
+			"북미 영어의 기본형. 지역 차이는 주로 모음에서 나타나요.",
+			[
+				[
+					"G 앞에서도 A가 낮게",
+					"북부 중서부를 빼면 “bags”는 “snack”과 같은 A를 유지해요. 캐나다의 “bags”는 자주 “baygs” 쪽으로 가요."
+				],
+				[
+					"지역은 모음에 있어요",
+					"자음은 미국 전역에서 거의 같아요. 어디 사람인지 알려면 “five”, “call”, “Bob”, “bags”, “spoons”를 들어 보세요."
+				]
+			]
+		],
+		"us-south": [
+			"느릿한 늘임. “five”가 납작한 “fahv”가 되고 짧은 모음이 둘로 늘어나요.",
+			[
+				[
+					"“five”가 납작해져요",
+					"“five”의 이중모음이 사라져 “fahv”가 돼요. 남부를 가장 확실하게 알려 주는 단서예요."
+				],
+				[
+					"늘어지는 말투",
+					"짧은 모음이 늘어나 둘로 갈라져요. “red”는 “ray-ud”, “kids”는 “kee-uds”, “bags”는 “bay-ugs” 쪽으로요."
+				],
+				[
+					"N 앞에서 E가 I로",
+					"“Wednesday”가 “Win-”처럼 시작하고, “things”와 “bring”은 “thangs”, “brang”에 가까워져요."
+				],
+				[
+					"앞쪽의 OO와 OH",
+					"“spoons”, “blue”, “scoop”이 입 훨씬 앞쪽에서 시작하고, “snow”와 “go”는 “eh” 빛깔로 시작해요."
+				],
+				[
+					"여유로운 억양",
+					"느린 속도에 강세 음절이 길고, 오르내림이 커요."
+				]
+			]
+		],
+		"us-new-england": [
+			"뉴잉글랜드 동부는 R을 빼고 “Bob”의 모음을 둥글게 할 수 있어요.",
+			[
+				[
+					"R이 사라질 수 있어요",
+					"보스턴과 그 위 해안에서는 “store”가 “stoah”가 되고 “her”의 R이 빠져요. 젊은 사람은 R을 많이 살리니까, R이 없는 쪽이 더 큰 단서예요."
+				],
+				[
+					"“Bob”과 “call”이 같아요",
+					"“Bob”, “frog”, “call”, “small”이 같은 둥근 모음이라 “Bob”이 “Bawb” 쪽으로 가요."
+				],
+				[
+					"“ask”의 넓은 A",
+					"전통적인 말투에서는 “ask”가 더 길고 열린 “ah”예요."
+				]
+			]
+		],
+		"us-new-york": [
+			"“call”과 “small”의 높고 둥근 “aw”, 그리고 둘로 갈라지는 짧은 A.",
+			[
+				[
+					"높은 “aw”",
+					"“call”, “small”, “also”, “store”가 높고 둥근 모음이 되어 안쪽으로 미끄러져요. “caw-ul”, “smaw-ul”."
+				],
+				[
+					"서로 다른 짧은 A 두 개",
+					"“ask”, “bags”, “slabs”는 긴장되고 높은 소리(“eh-uhsk”)인데 “snack”은 납작한 그대로예요. 한 사람에게서 둘 다 들리면 뉴욕의 지문이에요."
+				],
+				[
+					"R이 사라질 수 있어요",
+					"전통적인 뉴욕 말은 모음 뒤 R을 빼요. “brother”가 “bruthuh”로요. 같은 사람에게서도 나왔다 안 나왔다 해요."
+				],
+				[
+					"TH가 D와 T 쪽으로",
+					"“these”와 “the”는 D 같은 소리로, “things”는 T 같은 소리로 시작할 수 있어요."
+				]
+			]
+		],
+		"us-midwest": [
+			"오대호 도시들은 “snack”의 A를 높이고, 북부 중서부는 길고 순수한 O를 유지해요.",
+			[
+				[
+					"높아진 A",
+					"시카고, 디트로이트, 클리블랜드에서는 “snack”, “ask”, “plastic”의 A가 “ee-ah” 쪽으로 올라가요. “snee-ack”."
+				],
+				[
+					"“Bob”이 앞으로",
+					"같은 도시들에서 “Bob”이 “Bab” 쪽으로 가요."
+				],
+				[
+					"길고 순수한 O",
+					"미네소타와 위스콘신은 “snow”, “go”, “also”를 길고 고른 “oh” 하나로 끌고, “bags”는 “baygs”로 올라가요."
+				],
+				[
+					"강한 R",
+					"끝까지 발음하고, 해안 지역보다 조금 더 단단한 경우가 많아요."
+				]
+			]
+		],
+		"us-west": [
+			"가장 특징이 적은 미국 억양. “Bob”과 “call”이 같은 모음이고 OO는 앞에서 시작해요.",
+			[
+				[
+					"“Bob”과 “call”이 같아요",
+					"“call”, “small”, “Bob”, “frog”가 모두 둥글리지 않은 열린 “ah”예요."
+				],
+				[
+					"앞쪽의 OO",
+					"특히 캘리포니아에서 “spoons”, “blue”, “scoop”이 앞에서 시작해 “spewns”에 가까워요."
+				],
+				[
+					"A가 낮아져요(N 앞은 빼고)",
+					"“ask”와 “snack”은 “ahsk” 쪽으로 열리고, “and”와 “can”은 긴장된 그대로예요."
+				],
+				[
+					"눈에 띄는 게 없어요",
+					"R도 안 빠지고, 늘이지도 않고, 모음도 안 올라가요. 다른 단서가 없다는 게 단서예요."
+				]
+			]
+		],
+		"canadian": [
+			"미국 서부와 비슷하지만 A가 더 낮고 뒤쪽이며, “bags”가 “baygs”로 올라가요.",
+			[
+				[
+					"“bags”가 올라가요",
+					"G 앞에서 A가 올라가요. “bags”가 “baygs” 쪽으로요."
+				],
+				[
+					"뒤로 당긴 A",
+					"“ask”, “snack”, “plastic”이 “ah” 쪽으로 열려요. “plahstic”. 이게 캐나다 모음 이동(Canadian Shift)이에요."
+				],
+				[
+					"“Bob”과 “call”이 같아요",
+					"“Bob”, “frog”, “call”, “small”, “also”가 살짝 둥근 모음 하나를 써요."
+				],
+				[
+					"더 고른 장모음",
+					"대평원 지역에서는 “snow”, “go”, “maybe”가 미국 대부분보다 덜 미끄러져요."
+				],
+				[
+					"유명한 단서가 없어요",
+					"이 문단에는 “about”도 “house”도 없어서, 캐나다 사람을 드러내는 높은 OU가 안 나와요. A 모음으로 판단해야 해요."
+				]
+			]
+		],
+		"british-irish": [
+			"“meet her”의 또렷한 T. R, “ask”의 A, “brother”의 모음으로 지역이 갈려요.",
+			[
+				[
+					"T는 T 그대로",
+					"“meet her”는 진짜 T나 성문 폐쇄음을 쓰고, 미국식 D는 절대 안 써요."
+				],
+				[
+					"짧고 둥근 O",
+					"“Bob”과 “frog”는 입술을 내민 짧고 둥근 O예요."
+				]
+			]
+		],
+		"scottish": [
+			"모든 R을 튕기고, 모음은 짧고 순수하며 미끄러지지 않아요.",
+			[
+				[
+					"어디서나 튕기는 R",
+					"R을 모두 빠르게 튕기거나 짧게 떨어서 발음해요. 모음 뒤에서도요."
+				],
+				[
+					"순수하고 짧게 끊는 모음",
+					"“snow”와 “go”는 그냥 “oh”, “snake”와 “train”은 그냥 “eh”예요. 끝에서 미끄러지지 않아요."
+				],
+				[
+					"앞쪽의 OO",
+					"“spoons”, “blue”, “scoop”이 훨씬 앞에서 만들어져 프랑스어 “u” 같아요."
+				],
+				[
+					"짧은 A 하나",
+					"“ask”, “plastic”, “snack”, “bags”가 짧고 열린 A 하나를 써요."
+				],
+				[
+					"어디서나 어두운 L",
+					"음절 처음에서도 L이 두껍고 어두워요."
+				]
+			]
+		],
+		"welsh": [
+			"강세 음절에서 올라가는 노래 같은 억양과 길고 순수한 모음.",
+			[
+				[
+					"노래 같은 억양",
+					"강세 음절에서 음이 뛰어올라 거기 머물러서 노래하는 듯한 선이 돼요."
+				],
+				[
+					"길고 순수한 모음",
+					"“snow”, “go”, “snake”, “train”을 미끄러지지 않고 고르게 끌어요."
+				],
+				[
+					"가운데 자음이 길어요",
+					"단어 가운데 자음을 붙잡아요. “Stel-la”."
+				],
+				[
+					"모음 뒤 R은 없고, 나머지는 튕겨요",
+					"“her”와 “store”는 R이 빠지고, “three”와 “red”는 가볍게 튕겨요."
+				]
+			]
+		],
+		"northern-irish": [
+			"단단한 R, 입 앞쪽에서 만드는 OO, 끝이 올라가는 평서문.",
+			[
+				[
+					"올라가는 평서문",
+					"대부분의 억양이 내려가는 곳에서 평서문이 올라가며 끝나요."
+				],
+				[
+					"아주 앞쪽의 OO",
+					"“spoons”, “blue”, “scoop”이 거의 “spyoons”처럼 들려요."
+				],
+				[
+					"“snake”가 둘로 갈라져요",
+					"“snake”, “train”, “station”이 “snee-uk”, “tree-un” 쪽으로 가요."
+				],
+				[
+					"단단한 R",
+					"R을 모두 강하게 말아서 발음하고, 스코틀랜드보다 미국에 가까워요."
+				],
+				[
+					"낮아진 짧은 I",
+					"“six”, “big”, “kids”가 “sex”, “beg”, “keds” 쪽으로 내려가요."
+				]
+			]
+		],
+		"english-england": [
+			"모음 뒤 R이 사라지고, “snow”는 중립적인 “uh”에서 시작해요.",
+			[
+				[
+					"모음 뒤에 R이 없어요",
+					"“her”는 “huh”, “store”는 “staw”, “brother”는 “-uh”로 끝나요."
+				],
+				[
+					"“snow”가 가운데에서 시작해요",
+					"“snow”, “go”, “also”가 중립적인 “uh”에서 시작해 위로 미끄러져요."
+				],
+				[
+					"또렷하거나 삼킨 T",
+					"“meet her”의 T는 또렷하게 터뜨리거나 성문 폐쇄음으로 바꿔요."
+				]
+			]
+		],
+		"england-south": [
+			"“ask”는 긴 “ah”, “brother”는 열린 “uh”.",
+			[
+				[
+					"“ask”의 긴 “ah”",
+					"“ask”는 “father”의 모음으로 “ahsk”예요."
+				],
+				[
+					"“brother”의 열린 “uh”",
+					"“brother”에는 또렷하고 열린 “uh”가 있고, “put”의 모음과 달라요."
+				],
+				[
+					"런던: 삼킨 T",
+					"런던과 그 주변에서는 “meet her”와 “at”의 T가 성문 폐쇄음이 돼요."
+				],
+				[
+					"런던: TH가 F와 V로",
+					"“things”가 “fings”, “three”가 “free”, “brother”가 “bruvver”, “with”가 “wiv”로요."
+				],
+				[
+					"런던: L이 W로",
+					"음절 끝의 L이 “w”가 돼요. “call”이 “caw-w”로, “small”, “will”도요."
+				],
+				[
+					"런던: 넓은 “ay”",
+					"“snake”, “train”, “station”이 “snike”, “trine” 쪽으로 열려요."
+				]
+			]
+		],
+		"england-north": [
+			"“ask”는 “cat”의 짧은 A, “brother”는 “put”의 모음.",
+			[
+				[
+					"“ask”의 짧은 A",
+					"“ask”는 “cat”의 짧고 납작한 A이고, 절대 “ahsk”가 아니에요."
+				],
+				[
+					"“brother”가 “put”처럼",
+					"“brother”가 “broother”에 가까워요. 따로 열린 “uh”가 없어요."
+				],
+				[
+					"순수한 장모음",
+					"요크셔와 랭커셔에서는 “snow”와 “go”가 고른 “oh”, “snake”와 “train”이 고른 “eh”예요."
+				],
+				[
+					"리버풀: 바람 섞인 K와 T",
+					"머지사이드에서는 단어 끝 K와 T가 쉭 소리를 내요. “snack”이 “snakh”, “thick”이 “thikh”로요."
+				],
+				[
+					"버밍엄: “five”가 “foive”로",
+					"웨스트미들랜즈에서는 “five”가 둥근 소리로 시작하고, “please”는 “pleyz” 쪽으로 가요."
+				]
+			]
+		],
+		"irish": [
+			"모든 R이 부드럽고, TH는 이에 대고 내는 T나 D예요.",
+			[
+				[
+					"TH가 T와 D로",
+					"“things”가 “tings”, “three”가 “tree”, “thick”이 “tick”, “these”가 “dese”로요."
+				],
+				[
+					"어디서나 부드러운 R",
+					"R을 모두 매끄럽고 부드럽게 발음해요."
+				],
+				[
+					"끝의 바람 섞인 T",
+					"“meet”이나 “at” 끝의 T는 “sh”에 가까운 부드러운 마찰음이에요."
+				],
+				[
+					"순수한 장모음",
+					"“snow”, “go”, “snake”, “train”이 미끄러지지 않고 고르게 나와요."
+				],
+				[
+					"어디서나 밝은 L",
+					"끝에서도 L이 가벼워요. “call”, “small”, “will”."
+				],
+				[
+					"더블린: “five”가 “foive”로",
+					"더블린 토박이 말투는 “five”의 시작을 둥글게 하고, “brother”에 “put”의 모음을 써요."
+				]
+			]
+		],
+		"australasian": [
+			"모음 뒤에 R이 없고, “snake”가 “snike” 쪽으로 크게 열려요.",
+			[
+				[
+					"“snake”가 크게 열려요",
+					"“snake”, “maybe”, “train”, “station”이 낮고 열린 소리로 시작해요. “snike”, “mybe”."
+				],
+				[
+					"“five”가 뒤에서 시작해요",
+					"“five”가 “foive” 쪽으로 가요."
+				],
+				[
+					"모음 뒤에 R이 없어요",
+					"잉글랜드처럼 “her”는 “huh”, “store”는 “staw”예요."
+				],
+				[
+					"T가 빠른 D가 돼요",
+					"북미처럼 “meet her”가 “meeder”로 이어질 수 있어요."
+				],
+				[
+					"올라가는 문장 끝",
+					"평서문이 자주 올라가며 끝나요."
+				]
+			]
+		],
+		"australian": [
+			"짧은 I가 “ee” 쪽으로 긴장돼요. “six”가 “seex”에 가까워요.",
+			[
+				[
+					"긴장된 짧은 I",
+					"“six”, “thick”, “big”, “kids”가 긴장되고 높아서 “seex”, “keeds”에 가까워요."
+				],
+				[
+					"“ask”의 긴 “ah”",
+					"“ask”는 “ahsk”예요. “plastic”은 보통 짧은 A를 유지해요."
+				],
+				[
+					"A가 E 쪽으로",
+					"“snack”과 “bags”가 “sneck”, “begs” 쪽으로 가지만 뉴질랜드보다는 덜해요."
+				],
+				[
+					"앞쪽의 OO",
+					"“spoons”, “blue”, “scoop”이 앞에서 시작해 미끄러져요."
+				]
+			]
+		],
+		"new-zealand": [
+			"짧은 I가 “uh”로 무너지고 짧은 E가 “i”로 올라가요. “six red kids”가 “sux rid kuds”로요.",
+			[
+				[
+					"“six”가 “sux”로",
+					"“six”, “thick”, “big”, “kids”가 중립적인 “uh”로 떨어져요. “sux”, “thuck”, “bug”, “kuds”. 호주는 반대로 “seex” 쪽으로 가요."
+				],
+				[
+					"“red”가 “rid”로",
+					"“red”, “fresh”, “Stella”, “Wednesday”가 “rid”, “frish”, “Stilla”, “Widnesday” 쪽으로 올라가요."
+				],
+				[
+					"“snack”이 “sneck”으로",
+					"“snack”, “bags”, “plastic”이 “sneck”, “begs”, “plestic” 쪽으로 올라가요."
+				]
+			]
+		],
+		"caribbean": [
+			"TH가 T와 D로, 순수한 모음, 모든 음절을 온전히 발음해요.",
+			[
+				[
+					"TH가 T와 D로",
+					"“these”가 “dese”, “things”가 “tings”, “three”가 “tree”, “brother”가 “brudda”로요."
+				],
+				[
+					"순수한 모음",
+					"“snake”, “maybe”, “train”은 고른 “eh”나 “ie”, “snow”와 “go”는 고른 “oh”예요."
+				],
+				[
+					"“Bob”이 “Bab”으로",
+					"짧은 O가 둥글리지 않고 열려요. “Bab”, “frag”."
+				],
+				[
+					"고른 무게, 넓은 음역",
+					"음절이 일정한 속도로 나오고 작은 단어도 뭉개지지 않으며, 음높이가 크게 흔들려요."
+				]
+			]
+		],
+		"south-african": [
+			"모음 뒤에 R이 없고, “ask”는 깊고 뒤쪽의 “ah”, 짧은 E는 “i” 쪽으로 올라가요.",
+			[
+				[
+					"짧은 I가 갈라져요",
+					"“with”와 “will”은 “wuth”, “wull” 쪽으로 내려가지만, K나 G 옆에서는 I가 날카롭게 남아요. “six”, “kids”, “big”, “thick”."
+				],
+				[
+					"“ask”의 깊은 “ah”",
+					"“ask”는 길고 아주 뒤쪽의 “ah”라서 “awsk”에 가까워요."
+				],
+				[
+					"“red”가 “rid” 쪽으로",
+					"“red”, “fresh”, “Stella”가 올라가고, “snack”과 “bags”는 “sneck”, “begs”에 가까워져요."
+				],
+				[
+					"“five”가 납작해져요",
+					"억양이 강한 말투에서는 “five”의 이중모음이 사라져요. “fahv”."
+				],
+				[
+					"모음 뒤에 R이 없어요",
+					"잉글랜드처럼요. 모음 앞의 R은 튕길 수 있어요."
+				]
+			]
+		],
+		"l2": [
+			"모국어의 소리와 리듬을 영어로 가져온 말투.",
+			[
+				[
+					"모든 음절이 같은 무게",
+					"대부분의 언어는 음절마다 비슷한 시간을 줘요. 원어민이 뭉개는 “to”, “of”, “and”, “for”를 다 발음하는지 들어 보세요."
+				]
+			]
+		],
+		"romance": [
+			"스페인어, 포르투갈어, 프랑스어, 이탈리아어, 루마니아어. 또렷한 모음 다섯 개와 일정한 속도의 음절.",
+			[
+				[
+					"짧은 I가 “ee”로",
+					"“six”, “thick”, “big”, “kids”가 “seeks”, “theek”, “beeg”, “keeds” 쪽으로 길어져요."
+				],
+				[
+					"숨이 터지지 않아요",
+					"P, T, K가 작은 숨 터짐 없이 시작해요. “please”, “call”, “toy”가 더 부드럽게, B, D, G에 가깝게 들려요."
+				],
+				[
+					"기관총 리듬",
+					"음절이 일정한 속도로 나오고 작은 단어도 다 발음해요."
+				]
+			]
+		],
+		"spanish": [
+			"S 자음 연속 앞의 모음(“eStella”), Z 소리 없음, 튕기는 R.",
+			[
+				[
+					"“eStella”",
+					"S와 자음 앞에 짧은 “e”가 붙어요. “eStella”, “espoons”, “esnow”, “esmall”, “estore”, “estation”."
+				],
+				[
+					"Z가 없어요",
+					"Z가 날카로운 S로 나와요. “please”, “these”, “peas”, “cheese”, “bags”가 모두 “ss”로 끝나요."
+				],
+				[
+					"튕기거나 굴리는 R",
+					"R은 혀끝으로 빠르게 튕기고, 단어 처음에서는 굴려요."
+				],
+				[
+					"V가 B 쪽으로",
+					"“five”가 “fibe”에 가까워요. 스페인어에서는 V와 B가 같은 소리예요."
+				],
+				[
+					"SH와 CH가 바뀌어요",
+					"“she”가 “chee”로, “cheese”가 “sheese”로 나올 수 있어요."
+				],
+				[
+					"끝 자음이 흐려져요",
+					"끝의 자음 연속이 잘려요. “and”가 “an”, “kids”가 “kis”로요."
+				]
+			]
+		],
+		"spanish-spain": [
+			"스페인에는 TH가 있고, S는 두껍고 질척하며, H는 거칠어요.",
+			[
+				[
+					"좋은 TH",
+					"카스티야어에는 자체 TH가 있어서 “things”, “thick”, “three”가 보통 맞게 나와요."
+				],
+				[
+					"두꺼운 S",
+					"S를 혀끝으로 만들어서 조금 “sh”처럼 들려요."
+				],
+				[
+					"거친 H",
+					"“her”가 입 안쪽의 거친 소리로 시작해요."
+				]
+			]
+		],
+		"spanish-latam": [
+			"TH는 T나 S가 되고, S는 가볍고 단어 끝에서 빠지기도 해요.",
+			[
+				[
+					"TH가 T나 S로",
+					"“things”가 “tings”나 “sings”, “three”가 “tree”, “these”가 “dese”로요."
+				],
+				[
+					"가벼운 S",
+					"S가 가늘고 깔끔해요. 카리브 사람들은 끝에서 자주 빼요. “peas”, “kids”, “slabs”."
+				],
+				[
+					"부드러운 H",
+					"“her”가 가벼운 숨으로 시작하고, 스페인보다 부드러워요."
+				]
+			]
+		],
+		"portuguese": [
+			"끝 자음 뒤에 붙는 “ee”, W가 되는 L, 비모음.",
+			[
+				[
+					"덧붙는 “ee”",
+					"끝 자음 뒤에 작은 “ee”가 붙어요. “big”이 “biggy”, “Bob”이 “Bobby”, “frog”가 “froggy”, “snack”이 “snacky”로요."
+				],
+				[
+					"T와 D가 CH와 J로",
+					"그 “ee”가 뒤따르면 T는 “ch”, D는 “j”가 돼요. “meet”이 “meechy”, “red”가 “hedgy”, “plastic”이 “plaschic”으로요."
+				],
+				[
+					"끝 L이 W로",
+					"“call”이 “caw”, “small”이 “smaw”, “will”이 “wiw”로요."
+				],
+				[
+					"처음 R이 H처럼",
+					"브라질 사람은 단어 처음의 R을 H처럼 발음해요. “red”가 “hed”로요."
+				],
+				[
+					"비모음",
+					"N이나 M 앞의 모음이 코로 울리고 N 자체는 흐려져요. “and”, “can”, “train”, “station”, “from”."
+				]
+			]
+		],
+		"french": [
+			"H가 빠지고, TH는 Z와 S로, 목구멍 R, 강세는 마지막 음절로.",
+			[
+				[
+					"TH가 Z와 S로",
+					"“these”가 “zeez”, “the”가 “ze”, “things”가 “sings”, “three”가 “sree”, “brother”가 “brozzer”로요."
+				],
+				[
+					"빠지는 H",
+					"“her”의 H가 빠져요. “’er”."
+				],
+				[
+					"목구멍 R",
+					"R을 목 안쪽에서 만들어서 가벼운 가글 같아요."
+				],
+				[
+					"마지막 음절에 강세",
+					"“StelLA”, “plasTIC”, “WednesDAY”, “staTION”. 단어와 구의 끝이 무거워요."
+				],
+				[
+					"짧은 I가 “ee”로",
+					"“six”가 “seeks”, “big”이 “beeg”로요."
+				]
+			]
+		],
+		"french-france": [
+			"프랑스, 벨기에, 스위스. 교과서 같은 프랑스 억양: TH가 Z와 S로.",
+			[
+				[
+					"TH 대신 Z와 S",
+					"“the”가 “ze”, “things”가 “sings”로요."
+				]
+			]
+		],
+		"french-canada": [
+			"TH가 Z와 S 대신 D와 T로, 모음은 더 북미식이에요.",
+			[
+				[
+					"TH 대신 D와 T",
+					"퀘벡 사람은 “dese tings”, “tree”라고 해요. 프랑스라면 “zeez sings”예요."
+				],
+				[
+					"쉭 소리가 섞인 T와 D",
+					"“ee” 앞의 T와 D에 S나 Z가 섞여요. “plastic”에 살짝 “ts”가 들려요."
+				],
+				[
+					"북미식 모음",
+					"“snack”, “Bob”, “call”의 모음이 캐나다 영어에 더 가까워요."
+				]
+			]
+		],
+		"italian": [
+			"끝 자음 뒤에 붙는 모음(“big-a”), 겹자음, 굴리는 R.",
+			[
+				[
+					"덧붙는 “uh”",
+					"끝 자음 뒤에 작은 모음이 붙어요. “big-a”, “frog-a”, “Bob-a”, “and-a”, “red-a”."
+				],
+				[
+					"겹자음",
+					"단어 가운데 자음을 붙잡아요. “Stel-la”."
+				],
+				[
+					"굴리는 R",
+					"혀끝으로 R을 떨어요."
+				],
+				[
+					"빠지는 H",
+					"“her”가 “’er”로요."
+				],
+				[
+					"TH가 T와 D로",
+					"“things”가 “tings”, “three”가 “tree”, “these”가 “dese”로요."
+				],
+				[
+					"통통 튀는 억양",
+					"강세 모음이 늘어나고, 하나하나에서 음이 올라갔다 내려와요."
+				]
+			]
+		],
+		"romanian": [
+			"H를 지키는 로망스어 억양. 굴리는 R, 또렷한 모음, 덧붙는 모음 없음.",
+			[
+				[
+					"H가 남아요, 그것도 세게",
+					"“her”의 H가 또렷하고 약간 거칠어요. 프랑스어, 이탈리아어, 스페인어 화자는 약하게 하거나 빼요."
+				],
+				[
+					"굴리는 R",
+					"모음 뒤에서도 단단하게 떨어요."
+				],
+				[
+					"깔끔한 끝",
+					"“big”이나 “frog” 뒤에 모음을 붙이지 않아서 이탈리아어, 포르투갈어와 구별돼요."
+				],
+				[
+					"TH가 T, D, S, Z로",
+					"“things”가 “tings”나 “sings”로요."
+				]
+			]
+		],
+		"germanic": [
+			"독일어, 네덜란드어, 스칸디나비아어. 영어와 비슷한 리듬에, 끝의 유성음이 무성음이 돼요.",
+			[
+				[
+					"끝소리가 무성음이 돼요",
+					"끝의 유성 자음이 목소리를 잃어요. “bags”가 “backs”, “kids”가 “kits”, “frog”가 “frock”, “Bob”이 “Bop”, “red”가 “ret”, “five”가 “fife”로요."
+				],
+				[
+					"A가 E 쪽으로",
+					"“snack”과 “bags”가 “sneck”, “begs” 쪽으로 올라가요."
+				],
+				[
+					"원어민에 가까운 리듬",
+					"강세와 박자가 영어와 비슷해서, 억양이 개별 소리에 숨어 있어요."
+				]
+			]
+		],
+		"german": [
+			"W가 V로, TH가 S와 Z로, 끝소리가 무성음이 돼요.",
+			[
+				[
+					"W가 V로",
+					"“we will”이 “ve vill”, “with”가 “vith”, “Wednesday”가 “Vednesday”로요."
+				],
+				[
+					"TH가 S와 Z로",
+					"“things”가 “sings”, “these”가 “zeez”, “three”가 “sree”로요."
+				],
+				[
+					"S가 Z와 SH 쪽으로",
+					"모음 앞의 S가 울려요. “six”가 “zix”, “also”가 “alzo”로요. “Shtella”, “shpoons”라고 하는 사람도 있어요."
+				],
+				[
+					"목구멍 R",
+					"R을 목 안쪽에서 만들고, 모음 뒤에서는 흐려져요. “her”가 “heah”로요."
+				]
+			]
+		],
+		"dutch": [
+			"독일어보다 부드러워요. TH가 T와 D로, 질척한 S, V와 W 중간의 W.",
+			[
+				[
+					"TH가 T와 D로",
+					"“these things”가 “dese tings”, “three”가 “tree”로요. 독일 사람은 여기서 S와 Z를 써요."
+				],
+				[
+					"질척한 S",
+					"S를 더 뒤쪽에서 만들어서 조금 “sh”처럼 들려요."
+				],
+				[
+					"V와 W 중간의 W",
+					"W를 입술과 이로 만들어서 독일어 V보다 부드러워요."
+				],
+				[
+					"끝소리가 무성음이 돼요",
+					"“bags”가 “backs”, “kids”가 “kits”, “five”가 “fife”로요."
+				]
+			]
+		],
+		"dutch-netherlands": [
+			"단어 끝의 두껍고 미국식 같은 R과 미끄러지는 장모음.",
+			[
+				[
+					"끝의 말린 R",
+					"“her”, “store”, “brother”가 미국 영어 같은 두꺼운 R로 끝나요."
+				],
+				[
+					"미끄러지는 장모음",
+					"“snow”, “go”, “maybe”가 눈에 띄게 미끄러져요."
+				],
+				[
+					"가장 질척한 S",
+					"“sh” 같은 S가 네덜란드에서 가장 강해요."
+				]
+			]
+		],
+		"dutch-belgium": [
+			"혀끝으로 튕기는 R, 더 순수한 모음, 더 깔끔한 S.",
+			[
+				[
+					"튕기는 R",
+					"R은 혀끝을 튕기거나 짧게 떨어요."
+				],
+				[
+					"더 고른 장모음",
+					"“snow”, “go”, “maybe”를 거의 미끄러지지 않게 끌어요."
+				],
+				[
+					"부드러운 말투",
+					"전체적으로 부드럽고, S가 네덜란드보다 깔끔해요."
+				]
+			]
+		],
+		"scandinavian": [
+			"스웨덴어, 노르웨이어, 덴마크어. 노래 같은 음높이, Z 없음, CH가 SH로.",
+			[
+				[
+					"노래 같은 음높이",
+					"강세 단어마다 음이 위아래로 튀어요. 특히 스웨덴어와 노르웨이어에서요."
+				],
+				[
+					"Z가 없어요",
+					"“please”, “these”, “peas”, “cheese”가 날카로운 S로 끝나요."
+				],
+				[
+					"CH가 SH로",
+					"“cheese”가 “sheese”에 가까워져요."
+				],
+				[
+					"W가 V 쪽으로",
+					"“we”, “will”, “Wednesday”가 V로 시작할 수 있어요."
+				],
+				[
+					"TH가 T와 D로",
+					"“things”가 “tings”, “these”가 “dese”로요."
+				]
+			]
+		],
+		"slavic": [
+			"러시아어, 폴란드어와 그 이웃. 굴리는 R, W가 V로, 끝소리가 무성음이 돼요.",
+			[
+				[
+					"W가 V로",
+					"“we will”이 “ve vill”, “with”가 “vit”로요."
+				],
+				[
+					"굴리는 R",
+					"R을 튕기거나 굴리고, 모음 뒤에서도 발음해요."
+				],
+				[
+					"짧은 I가 “ee”로",
+					"“six”가 “seeks”, “big”이 “beeg”로요. “snack”은 “snek”으로 올라가요."
+				],
+				[
+					"끝소리가 무성음이 돼요",
+					"“bags”가 “backs”, “frog”가 “frock”, “Bob”이 “Bop”으로요."
+				]
+			]
+		],
+		"russian": [
+			"H가 거친 “kh”로, “ee” 앞에서 자음이 부드러워지고, L은 무겁고 어두워요.",
+			[
+				[
+					"H가 “kh”로",
+					"“her”가 입 안쪽의 거친 소리로 시작해요. “kher”."
+				],
+				[
+					"“y”가 끼어들어요",
+					"“ee” 앞에서 자음이 부드러워져요. “need”가 “nyeed”, “meet”이 “myeet”, “peas”가 “pyeez”로요."
+				],
+				[
+					"무겁고 어두운 L",
+					"L이 어디서나 두껍고 어두워요. “please”, “blue”, “plastic”."
+				],
+				[
+					"NG가 K로 끝나요",
+					"“things”가 “sinks”, “bring”이 “brink”로요."
+				],
+				[
+					"TH가 S와 Z, 또는 T와 D로",
+					"“things”가 “sings”, “these”가 “zeez”로요."
+				],
+				[
+					"무겁게 떨어지는 억양",
+					"강한 강세 뒤에 음이 가파르게 떨어져요."
+				]
+			]
+		],
+		"ukrainian": [
+			"러시아어와 비슷하지만 진짜 숨소리 섞인 H가 있고 전체적으로 더 부드러워요.",
+			[
+				[
+					"진짜 H",
+					"“her”의 H가 부드러운 유성음이고, 러시아어의 “kh”가 아니에요."
+				],
+				[
+					"끝의 V가 W 쪽으로",
+					"끝의 V가 W 쪽으로 부드러워져요. “five”가 “fi-w”로요."
+				],
+				[
+					"더 꽉 찬 약모음",
+					"강세 없는 모음도 빛깔을 유지하고 흐려지지 않아요."
+				]
+			]
+		],
+		"polish": [
+			"끝에서 두 번째 음절에 강세, 밝은 L, K나 G로 끝나는 NG.",
+			[
+				[
+					"NG가 K나 G로 끝나요",
+					"“bring”이 “brink”, “things”가 “tinks”로요."
+				],
+				[
+					"밝은 L",
+					"L이 가볍고, 러시아어의 무거운 어두움이 없어요."
+				],
+				[
+					"TH가 T, D, F로",
+					"“things”가 “tings”나 “fings”, “these”가 “dese”로요."
+				],
+				[
+					"흐릿한 짧은 I",
+					"단단한 자음 뒤의 짧은 I가 흐릿한 중설 모음이 돼요. “six”, “with”."
+				],
+				[
+					"끝에서 두 번째에 고정된 강세",
+					"강세가 끝에서 두 번째 음절에 와서 규칙적인 박자가 돼요."
+				]
+			]
+		],
+		"czech-slovak": [
+			"강세는 늘 첫 음절, 그리고 진짜 H.",
+			[
+				[
+					"첫 음절에 강세",
+					"모든 단어가 첫 음절에 강세가 있고, 장모음과 단모음이 뚜렷이 달라요."
+				],
+				[
+					"진짜 H",
+					"“her”의 H가 유성음이고, “kh”가 아니에요."
+				],
+				[
+					"끝소리가 무성음이 돼요",
+					"“bags”가 “backs”, “kids”가 “kits”로요."
+				]
+			]
+		],
+		"bulgarian": [
+			"러시아어보다 가볍고, 강한 “uh” 모음과 흐려지는 약모음.",
+			[
+				[
+					"강한 “uh”",
+					"중립 모음이 꽉 차고 어두우며, 강세 없는 모음이 그쪽으로 흐려져요."
+				],
+				[
+					"끝소리가 무성음이 돼요",
+					"“bags”가 “backs”, “frog”가 “frock”으로요."
+				],
+				[
+					"부드러워지지 않아요",
+					"“ee” 앞에서도 자음이 단단해요. “nyeed”가 안 돼요."
+				]
+			]
+		],
+		"macedonian": [
+			"또렷하고 줄지 않는 모음, 강세는 단어 앞쪽으로.",
+			[
+				[
+					"앞으로 당겨진 강세",
+					"긴 단어에서는 강세가 일찍, 끝에서 세 번째 음절에 와요."
+				],
+				[
+					"또렷한 모음",
+					"깔끔한 모음 다섯 개를 하나도 흐리지 않고 다 발음해요."
+				],
+				[
+					"끝소리가 무성음이 돼요",
+					"“bags”가 “backs”, “kids”가 “kits”로요."
+				]
+			]
+		],
+		"serbo-croatian": [
+			"끝소리가 유성음으로 남는 슬라브 억양으로, 음높이에 선율이 있어요.",
+			[
+				[
+					"끝소리가 유성음으로 남아요",
+					"“bags”, “kids”, “frog”가 유성 끝소리를 지켜요. 러시아어, 폴란드어, 불가리아어 화자는 무성음으로 바꿔요."
+				],
+				[
+					"선율 있는 음높이",
+					"강세 음절마다 음이 올라가거나 내려가요."
+				],
+				[
+					"또렷한 모음 다섯 개",
+					"강세 없는 모음도 흐려지지 않아요."
+				]
+			]
+		],
+		"middle-eastern": [
+			"아랍어, 페르시아어, 튀르키예어, 히브리어. 굴리거나 목구멍에서 나는 R, 자음 연속을 깨는 모음.",
+			[
+				[
+					"자음 연속이 깨져요",
+					"자음 묶음 앞이나 사이에 모음이 끼어들어요. “Stella”, “spoons”, “plastic”, “three”."
+				],
+				[
+					"강한 R",
+					"R을 튕기거나, 굴리거나, 목에서 만들고, 어디서나 발음해요."
+				]
+			]
+		],
+		"arabic": [
+			"P가 B로, V가 F로, 굴리는 R, 짧은 I와 E가 자리를 바꿔요.",
+			[
+				[
+					"P가 B로",
+					"“please”가 “blease”, “peas”가 “beas”, “plastic”이 “blastic”, “scoop”이 “scoob”으로요."
+				],
+				[
+					"V가 F로",
+					"“five”가 “fife”로요."
+				],
+				[
+					"I와 E가 자리를 바꿔요",
+					"“six”가 “sex”, “big”이 “beg”, “red”가 “rid” 쪽으로요."
+				],
+				[
+					"자음 연속 안에 모음",
+					"“spoons”가 “sipoons”, “plastic”이 “bilastic”, “three”가 “thiree”로요."
+				],
+				[
+					"굴리는 R, 늘 발음해요",
+					"모음 뒤에서도 단단하게 튕기거나 떨어요."
+				],
+				[
+					"NG 뒤의 단단한 G",
+					"“things”가 “thing-gz”, “bring”이 “bring-g”로요."
+				]
+			]
+		],
+		"arabic-gulf": [
+			"TH는 그대로, P가 B로 바뀌는 게 가장 강해요.",
+			[
+				[
+					"좋은 TH",
+					"걸프 방언에는 TH가 있어서 “these”, “things”, “three”가 보통 맞게 나와요."
+				],
+				[
+					"강한 P의 B화",
+					"“blease”, “blastic”, “sboons”."
+				],
+				[
+					"무겁고 차분한 박자",
+					"깊고 힘준 자음과 느긋한 속도."
+				]
+			]
+		],
+		"arabic-levant": [
+			"더 가볍고 선율 있는 억양. 도시 사람들은 TH를 S와 Z로 바꿔요.",
+			[
+				[
+					"TH가 S와 Z로",
+					"베이루트, 다마스쿠스, 암만에서는 “things”가 “sings”, “these”가 “zeez”예요. 이라크 사람은 보통 TH를 지켜요."
+				],
+				[
+					"P는 덜 문제예요",
+					"이라크 아랍어에는 P가 있어서 “please”와 “peas”가 자주 맞게 나와요."
+				],
+				[
+					"더 가벼운 선율",
+					"걸프보다 자음이 부드럽고 선이 더 음악적이에요."
+				]
+			]
+		],
+		"arabic-north-africa": [
+			"이집트 사람은 TH를 S와 Z로 말하고, 모로코 사람은 모음을 짧게 끊고 자음 연속을 쉽게 다뤄요.",
+			[
+				[
+					"이집트: TH가 S와 Z로",
+					"“things”가 “sings”, “these”가 “zeez”, “three”가 “sree”로요."
+				],
+				[
+					"모로코: 깔끔한 자음 연속",
+					"모로코 아랍어는 자음 연속투성이라서 “spoons”와 “plastic”에 모음을 더하지 않고, 짧은 모음은 끊어요."
+				],
+				[
+					"모로코: 가끔 프랑스식 R",
+					"프랑스어 학교 교육 때문에 목구멍 R과 마지막 음절 강세가 나올 수 있어요."
+				]
+			]
+		],
+		"persian": [
+			"스페인어처럼 S 자음 연속 앞에 모음, W가 V로, 아랍어와 달리 P와 V는 정확해요.",
+			[
+				[
+					"“eStella”, “pelastic”",
+					"S 자음 연속 앞에 “e”(“espoons”, “estore”), 다른 연속 안에도 들어가요. “pelastic”, “bolu”, “teree”, “terain”."
+				],
+				[
+					"W가 V로",
+					"“we will”이 “ve vill”, “Wednesday”가 “Vednesday”로요."
+				],
+				[
+					"P와 V는 문제없어요",
+					"“please”와 “five”가 맞게 나와요. 아랍어 화자라면 “blease”, “fife”라고 해요."
+				],
+				[
+					"둥근 “aw”",
+					"“call”, “small”, “also”, 그리고 자주 “Bob”과 “frog”도 깊고 둥근 모음이 돼요."
+				],
+				[
+					"TH가 T와 D로",
+					"“things”가 “tings”, “these”가 “dese”로요."
+				],
+				[
+					"마지막 음절에 강세",
+					"구 끝으로 갈수록 부드럽게 올라가는 선."
+				]
+			]
+		],
+		"turkish": [
+			"모든 자음 연속에 모음을 끼우고(“sipoons”), W가 V로, 끝소리가 무성음이 돼요.",
+			[
+				[
+					"자음 연속 안에 모음",
+					"“spoons”가 “sipoons”, “snow”가 “sinow”, “Stella”가 “Sitella”, “plastic”이 “pilastic”, “train”이 “tiren”으로요. 스페인어와 페르시아어는 모음을 앞에 둬요."
+				],
+				[
+					"W가 V로",
+					"“we will”이 “ve vill”로요."
+				],
+				[
+					"끝소리가 무성음이 돼요",
+					"“Bob”이 “Bop”, “bags”가 “backs”, “red”가 “ret”으로요."
+				],
+				[
+					"끝의 속삭이는 R",
+					"R을 튕기고, 단어 끝에서는 숨 섞인 쉭 소리가 돼요."
+				],
+				[
+					"평평하고 고르게",
+					"음높이가 일정하고 마지막 음절에 가벼운 강세가 있어요."
+				]
+			]
+		],
+		"hebrew": [
+			"프랑스어 같은 목구멍 R, 단순한 모음 다섯 개, 직선적이고 내려가는 말투.",
+			[
+				[
+					"목구멍 R",
+					"R을 목 안쪽에서 만들고, 모음 뒤에서도 발음해요."
+				],
+				[
+					"단순한 모음 다섯 개",
+					"“six”가 “seeks”, “snack”이 “snek”으로요."
+				],
+				[
+					"약한 H",
+					"“her”의 H가 약하거나 아예 없어요."
+				],
+				[
+					"TH가 T와 D, 또는 S와 Z로",
+					"“these things”가 “dese tings”나 “zeez sings”로요."
+				],
+				[
+					"직선적이고 내려가요",
+					"단어 뒤쪽에 강세가 있고, 평평한 선이 끝에서 떨어져요."
+				]
+			]
+		],
+		"kurdish": [
+			"페르시아어에 가깝지만 원래부터 W가 있어요.",
+			[
+				[
+					"정확한 W",
+					"“we will”의 W가 남아요. 페르시아어와 튀르키예어 화자는 V라고 해요."
+				],
+				[
+					"굴리는 R",
+					"단단하게 떨어요."
+				],
+				[
+					"자음 연속에 모음",
+					"“spoons”와 “plastic”에 모음이 하나 더 붙어요."
+				]
+			]
+		],
+		"south-asian": [
+			"인도, 파키스탄, 방글라데시, 네팔. 혀를 뒤로 만 T와 D, V와 W는 같은 소리.",
+			[
+				[
+					"권설음 T와 D",
+					"T와 D를 혀끝을 입천장 쪽으로 뒤로 말아서 만들어서, 속이 빈 듯한 단단한 소리가 나요. 이게 대표 특징이에요."
+				],
+				[
+					"V와 W가 같은 소리",
+					"“five”, “we”, “will”, “Wednesday”가 V와 W 중간의 같은 소리예요."
+				],
+				[
+					"이에 대는 TH",
+					"“things”와 “three”는 이에 댄 숨 섞인 T로, “these”와 “brother”는 D로 시작해요."
+				],
+				[
+					"길고 순수한 모음",
+					"“snake”, “maybe”, “train”은 고른 “eh”, “snow”, “go”, “also”는 고른 “oh”예요."
+				],
+				[
+					"튕기는 R, 늘 발음해요",
+					"R은 가볍게 튕기고, 모음 뒤에서도 발음해요."
+				],
+				[
+					"올라가는 노래 같은 억양",
+					"음절이 고르고, 강세 단어에서 음이 올라가요."
+				]
+			]
+		],
+		"hindi-urdu": [
+			"남아시아의 대표적인 소리로, S 자음 연속 앞에 자주 모음이 붙어요.",
+			[
+				[
+					"“iStella”",
+					"S와 자음 앞에 짧은 “i”가 붙어요. “ispoons”, “ismall”, “istore”, “istation”."
+				],
+				[
+					"Z가 J 쪽으로",
+					"일부 힌디어 화자는 “pleaj”, “cheej”라고 해요. 우르두어 화자는 Z를 지켜요."
+				],
+				[
+					"A가 E 쪽으로",
+					"“snack”과 “bags”가 “snek”, “begs” 쪽으로 올라가요."
+				]
+			]
+		],
+		"bengali": [
+			"S가 SH 쪽으로, F와 V가 숨 섞인 P와 B로, 더 둥근 모음.",
+			[
+				[
+					"S가 SH로",
+					"“six”가 “shix”, “Stella”가 “Shtella”, “small”이 “shmall”, “also”가 “olsho”로요."
+				],
+				[
+					"F와 V가 PH와 BH로",
+					"“five”가 “phibe”, “fresh”가 “phresh”, “frog”가 “phrog”로요."
+				],
+				[
+					"Z가 J로",
+					"“please”가 “pleej”, “cheese”가 “cheej”, “these”가 “deej”로요."
+				],
+				[
+					"더 둥근 모음",
+					"짧은 A가 “aw” 쪽으로 둥글어지고, 장모음과 단모음이 같게 들려요. “six”와 “seeks”."
+				],
+				[
+					"더 부드러운 T와 D",
+					"힌디어보다 덜 말아요."
+				]
+			]
+		],
+		"nepali": [
+			"SH가 납작한 S로, F와 V가 PH와 B로, 억양은 평평해요.",
+			[
+				[
+					"SH가 S로",
+					"“she”가 “see”, “fresh”가 “fres”, “station”이 “stesan”으로요."
+				],
+				[
+					"F와 V가 PH와 B로",
+					"“five”가 “phibe”로요."
+				],
+				[
+					"Z가 J로",
+					"“please”가 “pleej”로요."
+				],
+				[
+					"평평한 억양",
+					"고르고 평평하며, 힌디어보다 덜 올라가요."
+				]
+			]
+		],
+		"punjabi": [
+			"성조 언어에서 온 통통 튀는 음높이와 S 자음 연속 앞의 “sa-”.",
+			[
+				[
+					"통통 튀는 음높이",
+					"펀자브어는 성조 언어라서, 강세 음절에서 음이 급하게 떨어졌다 올라가요."
+				],
+				[
+					"“sa-poons”",
+					"덧붙는 모음이 S 뒤에 와요. “sapoons”, “satore”. 힌디어 화자는 앞에 붙여요. “ispoons”."
+				],
+				[
+					"무거운 자음",
+					"강하게 만 T와 D, 길게 붙잡는 자음."
+				]
+			]
+		],
+		"gujarati": [
+			"숨 섞인 목소리, Z가 J 쪽으로, F가 숨 섞인 P로.",
+			[
+				[
+					"Z가 J로",
+					"“please”가 “pleej”, “cheese”가 “cheej”로요."
+				],
+				[
+					"F가 PH로",
+					"“five”가 “phive”, “fresh”가 “phresh”로요."
+				],
+				[
+					"숨 섞인 목소리",
+					"많은 모음에서 부드럽고 웅얼거리는 음색이 나와요."
+				]
+			]
+		],
+		"dravidian": [
+			"타밀어, 텔루구어, 말라얄람어, 칸나다어. L과 N까지 혀를 말고, 속도는 빠르고 고르게.",
+			[
+				[
+					"권설음 L과 N",
+					"L과 N도 혀를 말아서 만들어요."
+				],
+				[
+					"덧붙는 “u”",
+					"끝 자음 뒤에 짧은 “u”가 붙어요. “and-u”, “big-u”, “Bob-u”."
+				],
+				[
+					"“y”나 “w”가 끼어들어요",
+					"모음으로 시작하는 단어에 반모음이 붙을 수 있어요. “ask”와 “and”에 희미한 “y”, “also”에 희미한 “w”."
+				],
+				[
+					"빠르고 고르게",
+					"길이가 같은 빠르고 끊어지는 음절."
+				]
+			]
+		],
+		"pashto": [
+			"아프가니스탄과 파키스탄 북서부. F가 P로, 권설음 T와 D.",
+			[
+				[
+					"F가 P로",
+					"“five”가 “pive”, “fresh”가 “presh”, “frog”가 “prog”로요."
+				],
+				[
+					"권설음 T와 D",
+					"힌디어처럼 T와 D를 혀끝을 뒤로 말아서 만들어요."
+				],
+				[
+					"TH가 T와 D로",
+					"“things”가 “tings”로요."
+				]
+			]
+		],
+		"east-asian": [
+			"중국어, 일본어, 한국어. 음절을 하나씩 말해요. L과 R로 셋을 구별해요.",
+			[
+				[
+					"한 음절씩",
+					"음절마다 길이가 비슷하고 각자 음높이가 있으며, 단어끼리 이어지지 않아요."
+				],
+				[
+					"L과 R",
+					"언어마다 L과 R을 다르게 다루니까 “Stella”, “red”, “bring”, “call”을 비교해 보세요."
+				],
+				[
+					"약한 끝소리",
+					"단어 끝 자음이 빠지거나, 잘리거나, 모음이 붙어요."
+				]
+			]
+		],
+		"chinese": [
+			"성조가 있는 끊어지는 음절, 빠지는 끝소리, TH가 S로.",
+			[
+				[
+					"끝소리가 빠져요",
+					"끝 자음이 사라지거나 약해져요. “big”이 “bi”, “frog”가 “fro”, “need”가 “nee”, “and”가 “an”으로요."
+				],
+				[
+					"TH가 S와 Z로",
+					"“things”가 “sings”, “thick”이 “sick”, “three”가 “sree”, “these”가 “zeez”로요."
+				],
+				[
+					"끝 L이 “o”로",
+					"“call”이 “caw”, “small”이 “smaw”, “will”이 “wiw”로요."
+				],
+				[
+					"음절마다 성조",
+					"음절마다 음높이가 있어서 끊어지고 계단 같은 선이 돼요."
+				]
+			]
+		],
+		"mandarin": [
+			"끝소리가 빠지고, TH가 S로, V가 W로, 북부에서는 강하게 만 R.",
+			[
+				[
+					"V가 W로",
+					"“five”가 W로 끝나거나 아무것도 없이 끝나요. “fi-w”."
+				],
+				[
+					"모음 뒤의 만 R",
+					"북부 사람에게는 고유한 R이 있어서 “her”, “store”, “brother”가 강하게 말려요."
+				],
+				[
+					"N과 NG가 바뀌어요",
+					"“things”가 “thins”, “bring”이 “brin”으로요."
+				],
+				[
+					"N과 L이 바뀌어요",
+					"남부와 중부 사람은 “need”를 “leed”, “snow”를 “slow”라고 해요."
+				],
+				[
+					"A가 E 쪽으로",
+					"“snack”이 “snek”, “bags”가 “begs”로요."
+				]
+			]
+		],
+		"mandarin-mainland": [
+			"만 R과 또렷한 SH, CH, S.",
+			[
+				[
+					"만 R",
+					"“her”, “store”, “brother”가 무거운 R로 끝나요. 특히 베이징과 북부에서요."
+				],
+				[
+					"SH와 S를 구별해요",
+					"“she”와 “fresh”는 또렷한 SH, “six”와 “snow”는 또렷한 S예요."
+				]
+			]
+		],
+		"mandarin-taiwan": [
+			"만 R이 없고, SH가 납작한 S로, 선은 더 가볍고 부드러워요.",
+			[
+				[
+					"모음 뒤에 R이 없어요",
+					"“her”, “store”, “brother”가 R 없이 끝나요."
+				],
+				[
+					"SH가 S로",
+					"“she”가 “see”, “fresh”가 “fres”, “station”이 “stasion”으로요."
+				],
+				[
+					"F가 HW 쪽으로",
+					"집에서 대만어(민난어)를 쓰는 사람은 “five”를 “hwive”라고 할 수 있어요."
+				],
+				[
+					"더 부드러운 억양",
+					"대륙 북부보다 가볍고 부드러워요."
+				]
+			]
+		],
+		"cantonese": [
+			"짧게 끊기는 끝소리, R이 L이나 W로, N이 L로, 영국식 모음.",
+			[
+				[
+					"끊기는 끝소리",
+					"끝의 P, T, K를 터뜨리지 않고 막아요. “thick”, “snack”, “big”, “meet”, “red”가 뚝 끊겨요."
+				],
+				[
+					"R이 L이나 W로",
+					"“red”가 “wed”, “bring”이 “bling”, “fresh”가 “flesh”, “frog”가 “fog”, “train”이 “chain”으로요."
+				],
+				[
+					"N이 L로",
+					"“need”가 “leed”, “snow”가 “slow”, “snake”가 “slake”로요."
+				],
+				[
+					"TH가 F와 D로",
+					"“things”가 “fings”, “three”가 “free”, “thick”이 “fick”으로요."
+				],
+				[
+					"Z가 S로, SH가 S로",
+					"“please”와 “cheese”가 S로 끝나고, “she”가 “see”로요."
+				],
+				[
+					"모음 뒤에 R이 없어요",
+					"홍콩 영어는 영국 영어를 따라서 “her”와 “store”에 R이 없고, “ask”는 “ahsk”예요."
+				]
+			]
+		],
+		"japanese": [
+			"L과 R이 한 번 튕기는 소리로 합쳐지고, 자음마다 모음이 붙고, 평평하고 고른 선.",
+			[
+				[
+					"L과 R은 한 번 튕기는 소리",
+					"“Stella”가 “Sutera”, “please”가 “purizu”, “blue”가 “buru”, “call”이 “koru”로요."
+				],
+				[
+					"자음마다 모음",
+					"“snack”이 “su-na-kku”, “big”이 “bi-ggu”, “frog”가 “fu-ro-ggu”, “and”가 “an-do”로요."
+				],
+				[
+					"TH가 S와 Z로",
+					"“things”가 “sings”, “thick”이 “sick”, “these”가 “zeez”, “brother”가 “buraza”로요."
+				],
+				[
+					"V가 B로, F는 입술로 불어요",
+					"“five”가 “faibu”로요. F는 두 입술 사이로 부는 부드러운 소리예요."
+				],
+				[
+					"“si”가 “shi”로",
+					"“six”가 “shikkusu”로요."
+				],
+				[
+					"평평하고 고르게",
+					"박자가 같고, 음높이 계단이 작고, 강세가 거의 없어요."
+				]
+			]
+		],
+		"korean": [
+			"F가 P로, V가 B로, Z가 J로, 단어 첫 B가 P처럼 단단해져요.",
+			[
+				[
+					"F가 P로, V가 B로",
+					"“five”가 “pibe”, “fresh”가 “presh”, “frog”가 “prog”, “for”가 “por”로요."
+				],
+				[
+					"Z가 J로",
+					"“please”가 “pleej”, “cheese”가 “cheej”, “these”가 “deej”로요."
+				],
+				[
+					"B가 P처럼 단단해져요",
+					"단어 처음의 B, D, G가 목소리를 잃어요. “Bob”이 “Pop”, “big”이 “pig”, “bags”가 “pags” 쪽으로요."
+				],
+				[
+					"덧붙는 “uh”",
+					"일부 끝소리 뒤에 짧은 “uh”가 붙어요. “cheese-uh”, “snake-uh”, “fresh-ee”."
+				],
+				[
+					"또렷한 끝 L",
+					"끝의 L이 강하고 밝아요. “call”, “small”, “will”. 모음 사이에서는 L과 R이 한 번 튕기는 소리가 돼요."
+				],
+				[
+					"평평하고, 마지막 음절이 길어요",
+					"음절이 고르고, 구 끝에서 길게 올라가거나 내려가요."
+				]
+			]
+		],
+		"mongolian": [
+			"굴리는 R, 숨 섞이고 쉭 하는 L, 첫 음절 강세.",
+			[
+				[
+					"쉭 하는 L",
+					"혀 옆으로 공기를 내보내며 L을 만들어서 “hl”이나 “shl”에 가까워요."
+				],
+				[
+					"굴리는 R",
+					"모음 뒤에서도 단단하게 떨어요."
+				],
+				[
+					"첫 음절에 강세",
+					"첫 음절에 강세가 있고, 뒤의 모음은 짧게 끊겨요."
+				]
+			]
+		],
+		"southeast-asian": [
+			"베트남어, 태국어, 필리핀어, 인도네시아어. 단어 끝이 사라지고 모든 음절이 짧아요.",
+			[
+				[
+					"사라지는 끝소리",
+					"끝 자음, 특히 끝의 자음 연속이 빠지거나 잘려요. “six”가 “sik”, “kids”가 “kit”, “things”가 “ting”으로요."
+				],
+				[
+					"TH가 T와 D로",
+					"“things”가 “tings”, “these”가 “dese”, “three”가 “tree”로요."
+				],
+				[
+					"짧고 떨어진 음절",
+					"음절마다 짧고 따로 떨어져 있어요."
+				]
+			]
+		],
+		"vietnamese": [
+			"단어 끝이 사라지고, 끝 L이 N이 되고, 음절마다 성조가 있어요.",
+			[
+				[
+					"단어 끝이 사라져요",
+					"“six”가 “sik”, “five”가 “fi”, “please”가 “plea”, “kids”가 “kit”, “snake”가 “sney”로요."
+				],
+				[
+					"끝 L이 N으로",
+					"“call”이 “cawn”, “small”이 “smawn”, “will”이 “win”으로요."
+				],
+				[
+					"첫 P가 B 쪽으로",
+					"베트남어에는 단어 첫 P가 없어요. “please”가 “blease”, “peas”가 “bea”로요."
+				],
+				[
+					"TR이 CH로",
+					"“train”이 “chain”, “three”가 “chee”로요."
+				],
+				[
+					"음절마다 성조",
+					"짧게 끊긴 음절마다 음높이가 있고, 단어끼리 이어지지 않아요."
+				]
+			]
+		],
+		"thai": [
+			"R이 L로, 끝소리는 P, T, K, N으로 줄고, S 자음 연속 앞에 “sa-”, 마지막 음절 강세.",
+			[
+				[
+					"R이 L이 되거나 빠져요",
+					"“red”가 “led”, “bring”이 “bing”, “fresh”가 “fet”, “three”가 “tee”, “frog”가 “fog”, “blue”가 “boo”로요."
+				],
+				[
+					"줄어드는 끝소리",
+					"태국어 단어를 끝낼 수 있는 소리는 몇 개뿐이에요. “call”이 “cawn”, “fresh”가 “fret”, “cheese”가 “cheet”, “bags”가 “bak”으로요."
+				],
+				[
+					"“sa-poon”",
+					"S 뒤에 모음이 들어가요. “sa-poon”, “sa-now”, “sa-tella”, “sa-nack”, “sa-mall”."
+				],
+				[
+					"SH가 CH로",
+					"“she”가 “chee”, “station”이 “stay-chan”으로요."
+				],
+				[
+					"마지막 음절에 강세",
+					"단어마다 마지막 음절이 길고 오르내림이 있어요. “Stel-LA”, “plas-TIC”."
+				]
+			]
+		],
+		"filipino": [
+			"미국식이지만 튕기는 R, F가 P로, V가 B로, 열린 “ah” 모음.",
+			[
+				[
+					"F가 P로, V가 B로",
+					"“five”가 “pibe”, “fresh”가 “presh”, “frog”가 “prog”로요. 젊은 화자는 자주 피해요."
+				],
+				[
+					"튕기는 R, 늘 발음해요",
+					"R을 미국 영어처럼 어디서나 발음하지만, 튕기거나 짧게 떨어요."
+				],
+				[
+					"열린 “ah”",
+					"“snack”, “bags”, “plastic”, “ask”가 넓은 “ah”예요. “snahk”, “bahgs”."
+				],
+				[
+					"TH가 T와 D로",
+					"“things”가 “tings”, “these”가 “dese”, “brother”가 “brader”로요."
+				],
+				[
+					"Z가 S로",
+					"“please”가 “pleass”, “cheese”가 “chiss”로요."
+				],
+				[
+					"또박또박 고르게",
+					"깔끔하고 일정한 음절이고, P, T, K에 숨 터짐이 없어요."
+				]
+			]
+		],
+		"indonesian-malay": [
+			"끝 파열음이 목에서 막히고, F와 V가 P 쪽으로, 굴리는 R.",
+			[
+				[
+					"목에서 막히는 끝소리",
+					"끝의 P, T, K, B, D, G가 성문 폐쇄음이 돼요. “big”, “snack”, “frog”, “Bob”, “red”."
+				],
+				[
+					"F와 V가 P 쪽으로",
+					"“five”가 “pife”나 “faif”로요."
+				],
+				[
+					"굴리는 R",
+					"인도네시아 사람은 모든 R을 굴려요. 말레이시아 사람은 영국 영어를 따라 모음 뒤 R을 자주 빼요."
+				],
+				[
+					"SH가 S로, Z가 S나 J로",
+					"“she”가 “see”, “please”가 “pleass”로요."
+				],
+				[
+					"고르고, 마지막 음절이 길어요",
+					"강세가 평평하고 마지막 음절이 늘어나요."
+				]
+			]
+		],
+		"african": [
+			"서아프리카와 동아프리카. 적은 수의 순수한 모음, TH가 T와 D로, 모든 음절을 온전히.",
+			[
+				[
+					"적은 수의 순수한 모음",
+					"“her”가 “heh”나 “ha”, “brother”가 “broda”, “snake”는 고른 “eh”, “snow”는 고른 “oh”로요."
+				],
+				[
+					"TH가 T와 D로",
+					"“things”가 “tings”, “these”가 “dese”, “three”가 “tree”로요."
+				],
+				[
+					"처음부터 끝까지 온전히",
+					"어떤 음절도 뭉개지지 않고, 성조 언어처럼 음높이가 계단식으로 움직여요."
+				]
+			]
+		],
+		"west-african": [
+			"나이지리아, 가나, 시에라리온. 모음 뒤에 R이 없고, 열린 “ah”, 계단 같은 성조식 음높이.",
+			[
+				[
+					"모음 뒤에 R이 없어요",
+					"“store”가 “sto”, “for”가 “fo”, “brother”가 “broda”로요."
+				],
+				[
+					"열린 “ah”",
+					"“snack”, “bags”, “ask”, “plastic”이 모두 넓은 “ah”이고, “six”는 “seeks”처럼 들려요."
+				],
+				[
+					"잘리는 끝 자음 연속",
+					"“kids”가 “kid”, “things”가 “ting”, “slabs”가 “slab”으로요."
+				],
+				[
+					"계단 같은 성조식 음높이",
+					"음절마다 높은 음과 낮은 음이 번갈아 와요."
+				]
+			]
+		],
+		"ethiopian-eritrean": [
+			"암하라어와 티그리냐어. 굴리는 R, 자음 연속에 끼우는 모음, 겹자음.",
+			[
+				[
+					"굴리는 R, 늘 발음해요",
+					"모음 뒤에서도 또렷하게 떨어요. 서아프리카와 동아프리카 화자는 보통 이 R을 빼요."
+				],
+				[
+					"자음 연속에 모음",
+					"“spoons”가 “sipoons”나 “ispoons”, “plastic”이 “pilastic”, “three”가 “tiree”로요."
+				],
+				[
+					"TH가 S와 Z, 또는 T와 D로",
+					"“these”가 “zeez”, “things”가 “sings”로요."
+				],
+				[
+					"날카롭게 터지는 자음",
+					"P, T, K가 세게 터질 수 있고, 단어 가운데 자음을 길게 붙잡아요."
+				]
+			]
+		],
+		"east-african": [
+			"케냐, 우간다, 탄자니아. 순수한 모음 다섯 개, 서로 바뀌는 L과 R, 차분하고 고른 속도.",
+			[
+				[
+					"순수한 모음 다섯 개",
+					"“her”가 “ha”, “brother”가 “bratha”, “six”가 “seeks”, “call”이 “col”로요."
+				],
+				[
+					"L과 R이 바뀌어요",
+					"키쿠유어 같은 반투어 화자는 “red”를 “led”, “please”를 “prease”, “frog”를 “flog”라고 할 수 있어요."
+				],
+				[
+					"덧붙는 모음",
+					"끝 자음 뒤에 작은 모음이 붙어요. “big-i”, “and-i”."
+				],
+				[
+					"SH와 S가 바뀌어요",
+					"“she”가 “see”, “fresh”가 “fres”, 또는 “cheese”가 “sheese”로요."
+				],
+				[
+					"차분하고 고르게",
+					"느긋한 속도에, 끝에서 두 번째 음절에 강세가 있어요."
+				]
+			]
+		]
+	},
+	"tips": {
+		"australian|new-zealand": "“six”와 “kids”를 들어 보세요. 긴장된 “seex”면 호주, “sux”와 “kuds”면 뉴질랜드예요. 다음은 “red”: “rid”면 뉴질랜드예요.",
+		"american|canadian": "A를 보세요. 캐나다의 “plastic”과 “ask”는 “ah” 쪽으로 열리고, “bags”는 “baygs”로 올라가요. 이 문단에는 “about”이 없어서 모음밖에 단서가 없어요.",
+		"north-american|irish": "둘 다 모든 R을 발음해요. 아일랜드의 “things”와 “three”는 이에 댄 T로 시작하고, “snow”와 “snake”는 미끄러지지 않아요.",
+		"north-american|scottish": "둘 다 모든 R을 발음하지만, 스코틀랜드 R은 튕기거나 굴리고, “snow”와 “go”는 짧게 끊는 “oh”예요.",
+		"english-england|australian": "둘 다 모음 뒤에 R이 없어요. 호주의 “snake”는 “snike”로, “five”는 “foive”로 열리고, 평서문 끝이 올라가요.",
+		"scottish|irish": "스코틀랜드 R은 튕기고 단단하며, 모음은 짧게 끊겨요. 아일랜드 R은 매끄럽고, TH가 T가 돼요. “tings”, “tree”.",
+		"scottish|northern-irish": "북아일랜드 평서문은 끝이 올라가고, R은 튕기지 않고 말아요. “snake”는 “snee-uk”으로 갈라져요.",
+		"irish|northern-irish": "북아일랜드는 평서문 끝이 올라가고 진짜 TH를 지켜요. 아일랜드 공화국에서는 TH가 T와 D가 돼요.",
+		"england-south|england-north": "두 단어로 갈려요. “ask”: 긴 “ahsk”면 남부, 짧고 납작한 “ask”면 북부. “brother”: 열린 “uh”면 남부, “put”의 모음이면 북부.",
+		"english-england|south-african": "남아공의 “with”와 “will”은 “wuth”, “wull” 쪽으로 내려가고, “red”는 “rid” 쪽으로 올라가며, “ask”는 아주 깊은 “ah”예요.",
+		"us-south|us-midwest": "시험 단어는 “five”: “fahv”면 남부예요. “snack”이 높은 “snee-ack”이면 오대호예요.",
+		"us-new-england|us-new-york": "둘 다 R을 뺄 수 있어요. 뉴욕은 “call”과 “small”을 좁은 “caw-ul”로 올리고, 보스턴은 “Bob”을 “Bawb” 쪽으로 열고 “call”을 낮게 둬요.",
+		"us-west|us-midwest": "“snack”과 “ask”의 높은 A(오대호)나 “snow”의 길고 고른 “oh”(북부 중서부)를 찾아보세요. 둘 다 없으면 서부예요.",
+		"spanish|portuguese": "스페인어는 모음을 앞에 붙여요. “eStella”, “espoons”. 포르투갈어는 뒤에 붙여요. “biggy”, “froggy”. 끝 L도 W로 바꿔요. “call”이 “caw”로요.",
+		"spanish|italian": "스페인어는 S 자음 연속 앞에 모음을 붙이고(“eStella”) Z가 없어요. 이탈리아어는 끝 자음 뒤에 붙이고(“big-a”) H를 빼요.",
+		"spanish|french": "R로 갈려요. 혀끝으로 튕기면 스페인어, 목에서 가글하듯 하면 프랑스어예요. 프랑스어는 H도 빼고 “the”를 “ze”라고 해요.",
+		"french|italian": "둘 다 H를 빼요. 프랑스어 R은 목에 있고 TH는 Z와 S가 돼요. 이탈리아어 R은 굴리고, TH는 T와 D가 되며, “big”과 “frog” 뒤에 모음이 따라와요.",
+		"italian|portuguese": "둘 다 끝에 모음을 붙여요. 포르투갈어는 “meet”을 “meechy”로, “call”을 “caw”로 만들고, 모음을 코로 울려요.",
+		"italian|romanian": "루마니아어는 “her”의 강한 H를 지키고, “big”이나 “frog” 뒤에 모음을 붙이지 않아요.",
+		"spanish|romanian": "루마니아어에는 “eStella”가 없고 Z도 잘 나와요. “please”와 “cheese” 끝이 울려요.",
+		"german|dutch": "TH: 독일어는 S와 Z(“sings”, “zeez”), 네덜란드어는 T와 D(“tings”, “dese”). W: 독일어는 단단한 V, 네덜란드어는 더 부드러워요. 네덜란드어 S는 질척해요.",
+		"german|scandinavian": "스칸디나비아 음높이는 위아래로 튀고, “cheese”가 “sheese”에 가까워요. 독일어는 더 평평하고, “ve vill”과 목구멍 R이 있어요.",
+		"dutch|scandinavian": "네덜란드어에는 질척한 S와 무성음 끝소리(“bags”가 “backs”)가 있어요. 스칸디나비아어에는 노래 같은 음높이가 있어요.",
+		"dutch-netherlands|dutch-belgium": "“her”와 “store” 끝의 R: 네덜란드에서는 두껍고 미국식, 플란데런에서는 튕겨요.",
+		"russian|polish": "러시아어 H는 “kh”(“kher”)이고, L은 무겁고 어두우며, “need”에 “y”가 끼어들어요. 폴란드어는 L이 밝고, 끝에서 두 번째 음절 강세가 고정이에요.",
+		"russian|serbo-croatian": "러시아어는 끝소리를 무성음으로(“bags”가 “backs”), 자음을 부드럽게(“nyeed”) 해요. 세르비아어와 크로아티아어는 끝소리를 유성음으로, 자음을 단단하게 지켜요.",
+		"russian|bulgarian": "불가리아어에는 “need”와 “meet”의 러시아식 “y”가 거의 없고, 작은 단어에 꽉 차고 어두운 “uh”가 있어요.",
+		"bulgarian|macedonian": "불가리아어는 강세 없는 모음을 “uh” 쪽으로 흐려요. 마케도니아어는 모든 모음을 또렷하게 지키고 강세를 단어 앞쪽으로 당겨요.",
+		"arabic|persian": "P와 V. 아랍어: “blease”, “fife”. 페르시아어는 두 소리가 다 있지만 W를 V로 바꾸고(“ve vill”) “eStella”라고 해요.",
+		"arabic|turkish": "아랍어는 P를 B로, V를 F로 바꿔요. 튀르키예어는 그대로 두고 W를 V로, 끝소리를 무성음으로 바꿔요. “Bob”이 “Bop”으로요.",
+		"persian|turkish": "덧붙는 모음의 위치. 페르시아어는 앞에 두고(“eStella”, “espoons”), 튀르키예어는 안에 끼워요(“Sitella”, “sipoons”). 튀르키예어는 끝소리도 무성음으로 바꿔요.",
+		"arabic|hebrew": "R: 아랍어는 혀끝으로 굴리고, 히브리어는 목에서 만들어요. 히브리어는 P에 문제가 없어요.",
+		"hindi-urdu|bengali": "벵골어는 S가 SH(“shix”)로, F가 숨 섞인 P(“phibe”)로 바뀌어요. 힌디어는 S와 F를 지키고 T와 D를 더 세게 말아요.",
+		"hindi-urdu|dravidian": "남인도 말투는 더 빠르고 L과 N도 말아요. “and”와 “big” 뒤의 “u”를 들어 보세요.",
+		"hindi-urdu|punjabi": "펀자브어 음높이는 날카롭게 튀고, 덧붙는 모음이 S 뒤에 와요. 힌디어 “ispoons”에 맞서 “sapoons”예요.",
+		"hindi-urdu|nepali": "네팔어는 SH를 납작한 S로 바꾸고(“she”가 “see”, “fresh”가 “fres”), 음높이가 더 평평해요.",
+		"south-asian|middle-eastern": "T와 D. 말려서 속이 빈 소리면 남아시아예요. T와 D는 평범한데 R을 세게 굴리거나 P가 B가 되면 중동이에요.",
+		"mandarin|cantonese": "광둥어는 끝소리를 뚝 끊고(“thick”, “snack”), R을 L이나 W로, N을 L로 바꾸며, 모음 뒤에 R이 없어요. 북부 표준 중국어는 “her”에서 무거운 R을 말아요.",
+		"mandarin|japanese": "일본어는 자음마다 모음을 붙이고(“su-na-kku”) L과 R을 한 번 튕기는 소리로 합쳐요. 표준 중국어는 끝에 뭔가를 붙이는 대신 빼요.",
+		"mandarin|korean": "F와 Z. 한국어: “five”가 “pibe”, “cheese”가 “cheej”, “Bob”은 “Pop”처럼 시작해요. 표준 중국어는 F를 지키고 TH를 S로 바꿔요.",
+		"japanese|korean": "일본어: L과 R은 한 번 튕기는 소리이고, 여기저기 모음이 붙어요(“fu-ro-ggu”). 한국어: F가 P, Z가 J가 되고, 끝 L이 또렷해요.",
+		"chinese|vietnamese": "베트남어는 끝소리를 더 많이 빼고(“five”가 “fi”, “please”가 “plea”), 끝 L을 N으로 바꿔요. “call”이 “cawn”으로요.",
+		"mandarin-mainland|mandarin-taiwan": "모음 뒤의 R: 대륙에서는 무겁게 말고, 대만에서는 없어요. 대만은 SH도 납작한 S로 바꿔요. “she”가 “see”로요.",
+		"vietnamese|thai": "태국어는 R을 L로 바꾸고(“red”가 “led”), S 자음 연속 앞에 “sa-”를 넣고, 마지막 음절에 강세를 둬요. 베트남어는 그냥 끝소리를 빼요.",
+		"filipino|vietnamese": "필리핀 영어는 끝소리를 지키고, 모든 R을 튕기며, “five”를 “pibe”라고 할 수 있어요. 베트남어에서는 끝소리가 사라져요.",
+		"filipino|indonesian-malay": "필리핀 영어는 “snack”과 “bags”가 열린 “ah”예요. 인도네시아어는 “big”과 “frog”를 성문 폐쇄음으로 끊어요.",
+		"thai|indonesian-malay": "태국어 R은 L이 되고, 마지막 음절이 길고 강해요. 인도네시아어 R은 굴려요.",
+		"west-african|east-african": "동아프리카 말투는 더 차분하고, L과 R을 바꿀 수 있으며(“red”가 “led”), “big” 뒤에 모음을 붙여요. 서아프리카는 계단 같은 성조식 음높이예요.",
+		"west-african|ethiopian-eritrean": "모음 뒤의 R: 서아프리카에는 없고(“store”가 “sto”), 에티오피아에서는 굴려요. 에티오피아 화자는 자음 연속도 깨요. “sipoons”.",
+		"arabic-gulf|arabic-levant": "TH: 걸프 화자는 지켜요. 레바논, 시리아, 요르단의 도시 사람은 “sings”, “zeez”라고 해요.",
+		"spanish-spain|spanish-latam": "TH와 S. 스페인: “things”의 좋은 TH와 두껍고 질척한 S. 중남미: “tings”나 “sings”와 가벼운 S.",
+		"french-france|french-canada": "TH: 프랑스에서는 “ze”와 “sings”, 퀘벡에서는 “de”와 “tings”.",
+		"romance|slavic": "W와 H. 슬라브 화자는 “ve vill”과 거친 H를 쓰고, 로망스 화자는 W를 지키고 H를 약하게 해요. 슬라브 끝소리는 무성음이 돼요. “bags”가 “backs”로요.",
+		"germanic|slavic": "둘 다 끝소리를 무성음으로 바꾸고 W를 V라고 해요. 슬라브 R은 굴리고 짧은 I가 “ee”가 돼요(“seeks”). 게르만 리듬이 영어에 더 가까워요.",
+		"romance|middle-eastern": "목구멍 소리와 세게 굴리는 R(중동)인지, 깔끔한 모음과 부드러운 P, T, K(로망스)인지 들어 보세요. “please”가 “blease”면 아랍어예요.",
+		"east-asian|southeast-asian": "둘 다 끝소리를 잃어요. 동남아시아는 더 많이 잃고 음절을 더 짧게 끊어요. 일본어와 한국어는 오히려 모음을 붙여요.",
+		"east-asian|south-asian": "남아시아는 끝소리를 지키고, T와 D를 말고, 노래하듯 굴러가요. 동아시아는 더 끊어지고 끝소리를 빼거나 바꿔요."
+	}
+}

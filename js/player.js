@@ -1,3 +1,4 @@
+// @ts-check
 /* Plays one stretch of one recording at a time.
  *
  * The page asks for a clip (address, start, end) and is told how it is going through onChange.

@@ -1,0 +1,2189 @@
+{
+	"ui": {
+		"home_aria": "Startseite von SampleSize_1",
+		"sub": "Trainiere dein Ohr, Akzente zu unterscheiden",
+		"modes_aria": "Modus",
+		"mode.progress": "Fortschritt",
+		"stat_acc": "Trefferquote",
+		"stat_streak": "Serie",
+		"stat_heard": "Gehörte Stimmen",
+		"course": "Kurs",
+		"settings": "Einstellungen",
+		"clean_exit": "Klare Ansicht verlassen",
+		"done": "Fertig",
+		"level_n": "Stufe {n}",
+		"level_yours": "Eigene Stufe",
+		"your_own": "Eigene",
+		"change_set": "Deine Auswahl ändern",
+		"pick_yourself": "Akzente selbst wählen",
+		"clip_length": "Cliplänge",
+		"help.learn": "Hör dir jeden Akzent an und sieh, was ihn verrät. Stell zwei nebeneinander, um den Unterschied zu hören.",
+		"help.practice": "Hör eine Stimme und wähle ihren Akzent. Du siehst jedes Mal die Antwort, und Akzente, die du verfehlst, kommen öfter wieder.",
+		"clip.short": "Kurz",
+		"clip.medium": "Mittel",
+		"clip.full": "Ganz",
+		"clip_note.short": "Kurzer Clip",
+		"clip_note.medium": "Mittlerer Clip",
+		"clip_note.full": "Ganzer Clip",
+		"clips.short": "kurze Clips",
+		"clips.medium": "mittlere Clips",
+		"clips.full": "ganze Clips",
+		"length_hint_phrase": "Kürzere Clips sind schwerer. Ein kurzer Clip ist ein Satzteil, irgendwo aus dem Text.",
+		"length_hint_start": "Kürzere Clips sind schwerer. Ein kurzer Clip sind die ersten sechs Sekunden des Textes.",
+		"hints_label": "Hinweise bei den Antworten",
+		"hints_title": "Unter jedem Akzent seine Beschreibung in einer Zeile zeigen (H)",
+		"autoplay_label": "Automatisch abspielen",
+		"autoplay_title": "Jede Aufnahme starten, sobald ihre Frage erscheint",
+		"this_set": "Diese Auswahl",
+		"open_in_learn": "{name} in Erkunden öffnen",
+		"dropped": {
+			"one": "{names} fehlt vorerst: Das Archiv hat weniger als {min} Stimmen ({counts}).",
+			"other": "{names} fehlen vorerst: Das Archiv hat weniger als {min} Stimmen ({counts})."
+		},
+		"best_at": "Bester Test ({clips}): {score}/{total}",
+		"no_best": "Noch kein Test mit dieser Cliplänge",
+		"clean_view": "Klare Ansicht",
+		"keys_hint": "<kbd>Leertaste</kbd> abspielen · <kbd>1</kbd>–<kbd>9</kbd> antworten · <kbd>Enter</kbd> weiter · <kbd>H</kbd> Hinweise · <kbd>C</kbd> klare Ansicht",
+		"credit": "Aufnahmen: {archive}, Steven H. Weinberger, George Mason University, {licence}. Alle lesen denselben Absatz. Von @samplesize_1.",
+		"mastery.mastered": "Gemeistert",
+		"mastery.strong": "Sicher",
+		"mastery.learning": "Am Lernen",
+		"mastery.started": "Begonnen",
+		"mastery.new": "Neu",
+		"play_recording": "Aufnahme abspielen",
+		"passage_aria": "Der Absatz, den alle Sprecher lesen",
+		"shared_by": "Gilt für die ganze Gruppe: {name}",
+		"sex_f": "Weiblich",
+		"sex_m": "Männlich",
+		"born_in": "geboren in {place}",
+		"speaker_native": "{who}.",
+		"speaker_l2": "{who}. Erstsprache {l1}{onset}.",
+		"onset_birth": ", Englisch von Geburt an",
+		"onset_age": ", Englisch ab {n} Jahren",
+		"l2_english": "Englisch als Zweitsprache",
+		"pair_name": "{a} oder {b}?",
+		"your_own_set": "Deine eigene Auswahl",
+		"custom_blurb": "Akzente, die du selbst gewählt hast.",
+		"cancel": "Abbrechen",
+		"compare": "Vergleichen",
+		"full_reading": "Ganzer Text",
+		"varieties": "Varietäten",
+		"any_accent": "Beliebiger Akzent",
+		"compare_with": "Vergleichen mit",
+		"nothing": "Nichts",
+		"accents_group": "Akzente",
+		"languages_group": "Weitere Sprachen zum Anhören",
+		"no_recordings": "Für diesen Akzent gibt es noch keine Aufnahmen.",
+		"play_opening": "Die ersten Zeilen abspielen, {name}",
+		"play_voice": "Diese Stimme abspielen, {name}",
+		"voice_n": "Stimme {i} von {n}",
+		"next_voice": "Nächste Stimme",
+		"previous": "Zurück",
+		"listen_for": "Worauf du hören musst",
+		"no_notes_language": "Für diese Sprache gibt es noch keine Hörhinweise. Hör dir mehrere Stimmen an und finde, was sie gemeinsam haben.",
+		"cue_hint": "Wähle ein Merkmal, um die Wörter hervorzuheben, in denen du es hörst. Das sind Tendenzen: Ein flüssiger Sprecher zeigt vielleicht nur eins oder zwei. (Die Hinweise sind auf Englisch.)",
+		"keys_learn": "<kbd>Leertaste</kbd> spielt ab, <kbd>N</kbd> geht zur nächsten Stimme.",
+		"compare_hint": "Jede runde Schaltfläche spielt dieselben ersten Zeilen, damit du bei denselben Wörtern hin und her wechseln kannst. <kbd>←</kbd> spielt die erste, <kbd>→</kbd> die zweite.",
+		"quickest_test": "Schnellster Test",
+		"side_by_side": "Nebeneinander",
+		"no_notes_pair": "Für einen der beiden gibt es keine Hörhinweise, also gibt es nichts gegenüberzustellen. Vergleiche sie nach Gehör.",
+		"answers_aria": "Antworten",
+		"need_two": "Wähle mindestens zwei Akzente, um sie unterscheiden zu üben.",
+		"need_voices": "Diese Auswahl braucht zwei Akzente mit je mindestens {min} Stimmen, und die vorhandenen Aufnahmen reichen dafür noch nicht.",
+		"pick_accents": "Akzente wählen",
+		"which_accent": "Welcher Akzent ist das?",
+		"play_space": "Aufnahme abspielen (Leertaste)",
+		"listen_choose": "Hör zu und wähle dann.",
+		"question_n": "Frage {n}",
+		"second_try": "zurück für einen zweiten Versuch",
+		"practice_intro": "Du hörst eine Aufnahme und wählst zwischen {names}. Nach jeder Antwort siehst du, wer gesprochen hat und was den Akzent verrät. Akzente, die du verpasst, kommen öfter, und eine verpasste Aufnahme kommt ein paar Fragen später wieder.",
+		"fact.accents": "Akzente",
+		"fact.practice_voices": "Übungsstimmen",
+		"fact.recent": "letzte Trefferquote",
+		"fact.level": "deine Stufe",
+		"carry_on": "Weiter üben",
+		"start_practising": "Üben beginnen",
+		"learn_first": "Diese Akzente zuerst erkunden",
+		"right_name": "Richtig: {name}",
+		"it_was": "Es war {name}",
+		"hear_again": "Nochmal hören (Leertaste)",
+		"you_chose": "du hast {name} gewählt",
+		"tell_apart": "Unterscheide sie",
+		"next": "Weiter",
+		"hear_voice": "Eine Stimme hören: {name}",
+		"compare_two": "Die beiden vergleichen",
+		"flag_aria": "Diese Aufnahme melden",
+		"flag_title": "Diese Aufnahme ab jetzt weglassen",
+		"flag_pick": "Melden …",
+		"flag.unclear": "Der Akzent ist schwer zu hören",
+		"flag.mislabelled": "Klingt nach einem anderen Akzent",
+		"flag.bad audio": "Schlechte Tonqualität",
+		"gives_away": "Woran man ihn erkennt: {name}",
+		"trouble_title": "Die Aufnahmen laden nicht",
+		"trouble_text": "Mehrere Aufnahmen hintereinander konnten nicht abgespielt werden. Prüfe deine Verbindung; wenn du online bist, ist die Seite des Speech Accent Archive vielleicht kurz nicht erreichbar.",
+		"try_again": "Nochmal versuchen",
+		"test_lede": "Stimmen, mit denen du nie geübt hast, und keine Rückmeldung bis zum Ende.",
+		"test_intro": "Jeder von {names} kommt {n}-mal dran. Jede vierte Stimme wird dafür aus dem Lernen herausgehalten, damit das Ergebnis zeigt, ob du den Akzent kennst und nicht die Personen.",
+		"fact.questions": "Fragen",
+		"fact.clip_length": "Cliplänge",
+		"fact.best": "bisher bestes",
+		"fact.best_time": "beste Zeit",
+		"start_test": "Test starten",
+		"question_of": "Frage {i} von {n}",
+		"end_test": "Test beenden",
+		"result_eyebrow": "Testergebnis · {set}",
+		"fact.guessing": "durch Raten",
+		"borrowed": "{n} der Stimmen kommen auch im Lernen vor, weil einer dieser Akzente wenige Aufnahmen hat.",
+		"th_accent": "Akzent",
+		"th_right": "Richtig",
+		"practise_set": "Diese Auswahl üben",
+		"missed": {
+			"=1": "Die eine, die du verpasst hast",
+			"other": "Die {n}, die du verpasst hast"
+		},
+		"play": "Abspielen",
+		"chose": "Du hast {name} gewählt",
+		"not_answered": "Nicht beantwortet",
+		"end_title": "Diesen Test beenden?",
+		"end_yes": "Test beenden",
+		"end_no": "Weitermachen",
+		"end_message": "Du hast {n} von {total} beantwortet. Ein vorzeitig beendeter Test wird nicht gewertet.",
+		"how_doing": "Wie es deinem Ohr geht",
+		"nothing_yet": "Noch nichts zu zeigen",
+		"nothing_text": "Übe eine Auswahl, und deine Trefferquote, Schwachstellen und Testergebnisse sammeln sich hier. Alles wird nur in diesem Browser gespeichert: kein Konto, nichts wird verschickt.",
+		"fact.answers": "Antworten beim Üben",
+		"fact.right": "insgesamt richtig",
+		"heard_of": "{n} von {total}",
+		"fact.heard": "gehörte Stimmen",
+		"fact.sets": "begonnene Auswahlen",
+		"sets": "Auswahlen",
+		"th_set": "Auswahl",
+		"th_mastery": "Stand",
+		"th_recent": "Zuletzt",
+		"th_best": "Bester Test",
+		"mixups": "Akzente, die du verwechselst",
+		"mixups_text": "Übe ein Paar für sich: zwei Antworten, viele Stimmen, bis der Unterschied offensichtlich ist.",
+		"heard_as": "{truth} gehört als {guess}",
+		"mix_count": {
+			"one": "{n}-mal, {pct} der {name}-Aufnahmen, nach denen du gefragt wurdest",
+			"other": "{n}-mal, {pct} der {name}-Aufnahmen, nach denen du gefragt wurdest"
+		},
+		"drill_pair": "Dieses Paar üben",
+		"flagged": "Gemeldete Aufnahmen",
+		"flagged_text": "Diese werden in Erkunden, Lernen und Test weggelassen. Kopiere die Liste, um sie für alle aus dem Tool zu entfernen (sie kommt in die Ausschlussdatei im Build-Ordner).",
+		"put_back": "Zurückholen",
+		"copy_list": "Liste kopieren",
+		"start_over": "Von vorn beginnen",
+		"start_over_text": "Löscht deine Antworten, Testergebnisse und die Liste der Stimmen, die du gehört hast. Einstellungen und gemeldete Aufnahmen bleiben.",
+		"clear_mine": "Meinen Fortschritt löschen",
+		"reset_title": "Deinen Fortschritt löschen?",
+		"reset_yes": "Löschen",
+		"reset_no": "Behalten",
+		"reset_message": "Deine Antworten, Testergebnisse und die Liste der gehörten Stimmen werden aus diesem Browser entfernt. Das lässt sich nicht rückgängig machen.",
+		"custom_intro": "Hake die Akzente an, die du unterscheiden willst: zwei für eine Übung, mehr für eine Herausforderung. Ein Akzent braucht {min} Stimmen; die Zahl daneben sagt, wie viele er hat.",
+		"tick_two": "Hake mindestens zwei an.",
+		"n_accents": {
+			"one": "{n} Akzent",
+			"other": "{n} Akzente"
+		},
+		"use_these": "Diese verwenden",
+		"toast_replaced": "Diese Aufnahme hat nicht geladen, deshalb hier eine andere Stimme.",
+		"toast_dropped": "Diese Aufnahme hat nicht geladen, deshalb fällt die Frage weg.",
+		"toast_failed": "Diese Aufnahme hat nicht geladen.",
+		"toast_flagged": "Gemeldet. Diese Aufnahme wird ab jetzt weggelassen.",
+		"toast_clip_locked": "Die Cliplänge bleibt bis zum Ende des Tests gleich.",
+		"toast_copied": "Kopiert. Füge es in source/exclude.json unter \"speakers\" ein.",
+		"toast_copy_failed": "Kopieren hat nicht geklappt. Markiere die Liste und kopiere sie von Hand.",
+		"toast_no_copy": "Kopieren ist in diesem Browser nicht möglich."
+	},
+	"levels": {
+		"1": [
+			"Teile der Welt",
+			"Die gröbste Einteilung. Fang hier an."
+		],
+		"2": [
+			"Länder und Sprachen",
+			"Eine Stufe feiner: welche Sprache oder welches Land."
+		],
+		"3": [
+			"Enge Nachbarn",
+			"Akzente, die die meisten Laute teilen."
+		],
+		"4": [
+			"Regionen",
+			"Varianten innerhalb eines Landes oder einer Sprache."
+		]
+	},
+	"decks": {
+		"world-english": [
+			"Englisch rund um die Welt",
+			"Menschen mit Englisch als Muttersprache. Woher?"
+		],
+		"world-regions": [
+			"Welcher Teil der Welt?",
+			"Menschen, die Englisch als Zweitsprache gelernt haben. Aus welcher Region kommen sie?"
+		],
+		"europe-west": [
+			"Westeuropa",
+			"Die sechs großen Sprachen Westeuropas."
+		],
+		"asia": [
+			"Quer durch Asien",
+			"Vom Golf bis Japan."
+		],
+		"world-regions-all": [
+			"Alle acht Regionen",
+			"Die ganze Karte, mit Südostasien und Afrika."
+		],
+		"famous-ten": [
+			"Zehn bekannte Akzente",
+			"Die Zweitsprachen-Akzente, die man am häufigsten erraten will."
+		],
+		"east-asia": [
+			"Ostasien",
+			"Chinesisch, Japanisch oder Koreanisch, und welches Chinesisch."
+		],
+		"southeast-asia": [
+			"Südostasien",
+			"Vier Akzente, die alle Wortenden verschlucken, jeder auf seine Art."
+		],
+		"romance": [
+			"Romanische Sprachen",
+			"Fünf Akzente mit demselben gleichmäßigen Rhythmus."
+		],
+		"germanic": [
+			"Germanische Sprachen",
+			"Leichte Akzente, die sich in einzelnen Lauten verstecken."
+		],
+		"slavic": [
+			"Slawische Sprachen",
+			"Russisch und seine Nachbarn."
+		],
+		"middle-east": [
+			"Naher Osten",
+			"Vier nicht verwandte Sprachen, die oft in einen Topf geworfen werden."
+		],
+		"south-asia": [
+			"Südasien",
+			"Die schwierigsten Nachbarn: Sie teilen fast alles."
+		],
+		"africa": [
+			"Afrika",
+			"Westen, Osten und das Horn."
+		],
+		"britain-ireland": [
+			"Großbritannien und Irland",
+			"Nord- oder Südengland, Schottland, Wales oder eine Seite der irischen Grenze."
+		],
+		"north-america": [
+			"Amerikanisch oder kanadisch?",
+			"Ein berüchtigt schwieriges Paar."
+		],
+		"down-under": [
+			"Australisch oder neuseeländisch?",
+			"Ein Vokal entscheidet."
+		],
+		"us-regions": [
+			"Regionen der USA",
+			"Fünf Regionen. Bei Jüngeren sind die Unterschiede klein."
+		],
+		"spanish-varieties": [
+			"Spanien oder Lateinamerika?",
+			"Spanischsprachige von beiden Seiten des Atlantiks."
+		],
+		"arabic-varieties": [
+			"Arabisch: drei Regionen",
+			"Der Golf, die Levante und der Irak oder Nordafrika."
+		],
+		"dutch-varieties": [
+			"Niederlande oder Flandern?",
+			"Niederländischsprachige von beiden Seiten der Grenze."
+		],
+		"french-varieties": [
+			"Frankreich oder Québec?",
+			"Französischsprachige aus Europa oder aus Kanada."
+		],
+		"mandarin-varieties": [
+			"Festland-China oder Taiwan?",
+			"Mandarin-Sprecher vom Festland oder aus Taiwan."
+		]
+	},
+	"accents": {
+		"native": "Englisch als Erstsprache",
+		"north-american": "Nordamerikanisch",
+		"american": "Amerikanisch",
+		"us-south": "Südstaaten der USA",
+		"us-new-england": "Neuengland",
+		"us-new-york": "New York City",
+		"us-midwest": "Mittlerer Westen & Große Seen",
+		"us-west": "Westen der USA",
+		"canadian": "Kanadisch",
+		"british-irish": "Britisch & Irisch",
+		"scottish": "Schottisch",
+		"welsh": "Walisisch",
+		"northern-irish": "Nordirisch",
+		"english-england": "Englisch (England)",
+		"england-south": "Südengland",
+		"england-north": "Nordengland & Midlands",
+		"irish": "Irisch",
+		"australasian": "Australisch & Neuseeländisch",
+		"australian": "Australisch",
+		"new-zealand": "Neuseeländisch",
+		"caribbean": "Karibisch",
+		"south-african": "Südafrikanisch",
+		"l2": "Englisch als Zweitsprache",
+		"romance": "Romanisch",
+		"spanish": "Spanisch",
+		"spanish-spain": "Spanisch (Spanien)",
+		"spanish-latam": "Spanisch (Lateinamerika)",
+		"portuguese": "Portugiesisch",
+		"french": "Französisch",
+		"french-france": "Französisch (Europa)",
+		"french-canada": "Französisch (Kanada)",
+		"italian": "Italienisch",
+		"romanian": "Rumänisch",
+		"germanic": "Germanisch",
+		"german": "Deutsch",
+		"dutch": "Niederländisch",
+		"dutch-netherlands": "Niederländisch (Niederlande)",
+		"dutch-belgium": "Niederländisch (Flandern)",
+		"scandinavian": "Skandinavisch",
+		"slavic": "Slawisch",
+		"russian": "Russisch",
+		"ukrainian": "Ukrainisch",
+		"polish": "Polnisch",
+		"czech-slovak": "Tschechisch & Slowakisch",
+		"bulgarian": "Bulgarisch",
+		"macedonian": "Mazedonisch",
+		"serbo-croatian": "Serbisch, Kroatisch & Bosnisch",
+		"middle-eastern": "Nahöstlich",
+		"arabic": "Arabisch",
+		"arabic-gulf": "Golf-Arabisch",
+		"arabic-levant": "Levante & Irak",
+		"arabic-north-africa": "Nordafrikanisches Arabisch",
+		"persian": "Persisch",
+		"turkish": "Türkisch",
+		"hebrew": "Hebräisch",
+		"kurdish": "Kurdisch",
+		"south-asian": "Südasiatisch",
+		"hindi-urdu": "Hindi & Urdu",
+		"bengali": "Bengalisch",
+		"nepali": "Nepali",
+		"punjabi": "Panjabi",
+		"gujarati": "Gujarati",
+		"dravidian": "Südindisch",
+		"pashto": "Paschtu",
+		"east-asian": "Ostasiatisch",
+		"chinese": "Chinesisch",
+		"mandarin": "Mandarin",
+		"mandarin-mainland": "Mandarin (Festland-China)",
+		"mandarin-taiwan": "Mandarin (Taiwan)",
+		"cantonese": "Kantonesisch",
+		"japanese": "Japanisch",
+		"korean": "Koreanisch",
+		"mongolian": "Mongolisch",
+		"southeast-asian": "Südostasiatisch",
+		"vietnamese": "Vietnamesisch",
+		"thai": "Thailändisch",
+		"filipino": "Philippinisch",
+		"indonesian-malay": "Indonesisch & Malaiisch",
+		"african": "Afrikanisch",
+		"west-african": "Westafrikanisch",
+		"ethiopian-eritrean": "Äthiopisch & Eritreisch",
+		"east-african": "Ostafrikanisch"
+	},
+	"kinds": {
+		"r": "R-Laute",
+		"th": "TH-Laute",
+		"vowel": "Vokale",
+		"l": "L-Laute",
+		"t": "T-Laute",
+		"final": "Wortenden",
+		"cluster": "Konsonantengruppen",
+		"vw": "V und W",
+		"stops": "P, T, K, B, D, G",
+		"sib": "S, Z, SH, CH",
+		"h": "H",
+		"ng": "NG",
+		"rhythm": "Rhythmus und Melodie"
+	},
+	"notes": {
+		"native": [
+			"Englisch von Geburt an. Die kleinen Wörter schrumpfen, die betonten tragen den Rhythmus.",
+			[
+				[
+					"Kleine Wörter verschwinden fast",
+					"Muttersprachler quetschen die kleinen Wörter: “to”, “of”, “and”, “a”, “for”, “at” bekommen ein schnelles, neutrales “uh”. Wer Englisch als Zweitsprache spricht, gibt ihnen meist volles Gewicht."
+				]
+			]
+		],
+		"north-american": [
+			"Jedes R wird gesprochen, und ein T zwischen Vokalen wird zu einem schnellen D.",
+			[
+				[
+					"Jedes R wird gesprochen",
+					"Das R nach einem Vokal wird voll ausgesprochen, mit gewölbter oder zurückgebogener Zunge."
+				],
+				[
+					"T wird zu einem schnellen D",
+					"“meet her” fließt zu “meeder” zusammen: Das T ist ein weiches Antippen, kein scharfes T."
+				],
+				[
+					"Ein flaches A",
+					"“ask”, “plastic”, “snack” und “bags” haben alle das flache A von “cat”. In “ask” gibt es kein langes “ah”."
+				],
+				[
+					"Offenes “ah” für kurzes O",
+					"“Bob” klingt wie “Bahb”, und “frog” ist offen und ungerundet."
+				]
+			]
+		],
+		"american": [
+			"Die nordamerikanische Grundform. Die Region zeigt sich vor allem in den Vokalen.",
+			[
+				[
+					"A bleibt vor G tief",
+					"Außerhalb des oberen Mittleren Westens behält “bags” dasselbe A wie “snack”. Ein kanadisches “bags” wandert oft Richtung “baygs”."
+				],
+				[
+					"Die Region steckt in den Vokalen",
+					"Die Konsonanten ändern sich in den USA kaum. Um einen Amerikaner einzuordnen, hör auf “five”, “call”, “Bob”, “bags” und “spoons”."
+				]
+			]
+		],
+		"us-south": [
+			"Ein langsameres Dehnen: “five” wird flach zu “fahv”, kurze Vokale werden zu zweien gezogen.",
+			[
+				[
+					"“five” wird flach",
+					"Das Gleiten in “five” verschwindet: “fahv”. Das ist das verlässlichste Zeichen für den Süden."
+				],
+				[
+					"Der Drawl",
+					"Kurze Vokale werden gedehnt und brechen in zwei: “red” Richtung “ray-ud”, “kids” Richtung “kee-uds”, “bags” Richtung “bay-ugs”."
+				],
+				[
+					"E wird vor N zu I",
+					"“Wednesday” beginnt wie “Win-”; “things” und “bring” neigen zu “thangs” und “brang”."
+				],
+				[
+					"Vorverlagertes OO und OH",
+					"“spoons”, “blue” und “scoop” beginnen weit vorn im Mund, und “snow” und “go” fangen mit einer “eh”-Färbung an."
+				],
+				[
+					"Gemächliche Melodie",
+					"Ein langsameres Tempo mit langen betonten Silben und weitem Auf und Ab."
+				]
+			]
+		],
+		"us-new-england": [
+			"Das östliche Neuengland kann seine Rs weglassen und den Vokal von “Bob” runden.",
+			[
+				[
+					"Das R kann verschwinden",
+					"Um Boston und die Küste hinauf wird “store” zu “stoah”, und “her” verliert sein R. Viele Jüngere behalten das R, deshalb sagt sein Fehlen mehr als sein Vorhandensein."
+				],
+				[
+					"“Bob” und “call” klingen gleich",
+					"“Bob”, “frog”, “call” und “small” teilen einen gerundeten Vokal, deshalb neigt “Bob” zu “Bawb”."
+				],
+				[
+					"Breites A in “ask”",
+					"Traditionelle Sprecher geben “ask” ein längeres, offeneres “ah”."
+				]
+			]
+		],
+		"us-new-york": [
+			"Ein gehobenes, gerundetes “aw” in “call” und “small”, und ein kurzes A, das sich in zwei teilt.",
+			[
+				[
+					"Gehobenes “aw”",
+					"“call”, “small”, “also” und “store” bekommen einen hohen, gerundeten Vokal, der nach innen gleitet: “caw-ul”, “smaw-ul”."
+				],
+				[
+					"Zwei verschiedene kurze As",
+					"“ask”, “bags” und “slabs” sind gespannt und gehoben (“eh-uhsk”), während “snack” flach bleibt. Beides bei einem Sprecher zu hören, ist der New Yorker Fingerabdruck."
+				],
+				[
+					"Das R kann verschwinden",
+					"Das traditionelle New Yorkisch lässt das R nach Vokalen weg: “brother” als “bruthuh”. Es kommt und geht beim selben Sprecher."
+				],
+				[
+					"TH Richtung D und T",
+					"“these” und “the” können mit einem D-ähnlichen Laut beginnen, “things” mit einem T-ähnlichen."
+				]
+			]
+		],
+		"us-midwest": [
+			"Die Städte an den Großen Seen heben das A von “snack”; der obere Mittlere Westen behält lange, reine Os.",
+			[
+				[
+					"Gehobenes A",
+					"Um Chicago, Detroit und Cleveland steigt das A in “snack”, “ask” und “plastic” Richtung “ee-ah”: “snee-ack”."
+				],
+				[
+					"“Bob” rückt nach vorn",
+					"In denselben Städten rutscht “Bob” Richtung “Bab”."
+				],
+				[
+					"Langes, reines O",
+					"Minnesota und Wisconsin halten “snow”, “go” und “also” als ein langes, gleichmäßiges “oh”, und “bags” steigt zu “baygs”."
+				],
+				[
+					"Ein kräftiges R",
+					"Voll gesprochen, oft etwas härter als an den Küsten."
+				]
+			]
+		],
+		"us-west": [
+			"Der unauffälligste amerikanische Klang. “Bob” und “call” teilen einen Vokal, und OO beginnt vorn.",
+			[
+				[
+					"“Bob” und “call” klingen gleich",
+					"“call”, “small”, “Bob” und “frog” teilen alle ein offenes, ungerundetes “ah”."
+				],
+				[
+					"Vorverlagertes OO",
+					"Besonders in Kalifornien beginnen “spoons”, “blue” und “scoop” vorn, nah an “spewns”."
+				],
+				[
+					"A sinkt, außer vor N",
+					"“ask” und “snack” öffnen sich Richtung “ahsk”, während “and” und “can” gespannt bleiben."
+				],
+				[
+					"Nichts fällt auf",
+					"Keine verschluckten Rs, kein Drawl, keine gehobenen Vokale. Das Fehlen anderer Zeichen ist das Zeichen."
+				]
+			]
+		],
+		"canadian": [
+			"Nah am Westen der USA, mit einem tieferen, zurückgezogenen A und einem “bags”, das zu “baygs” steigt.",
+			[
+				[
+					"“bags” steigt",
+					"Vor G klettert das A: “bags” Richtung “baygs”."
+				],
+				[
+					"A nach hinten gezogen",
+					"“ask”, “snack” und “plastic” öffnen sich Richtung “ah”: “plahstic”. Das ist der Canadian Shift."
+				],
+				[
+					"“Bob” und “call” klingen gleich",
+					"“Bob”, “frog”, “call”, “small” und “also” teilen einen leicht gerundeten Vokal."
+				],
+				[
+					"Ruhigere lange Vokale",
+					"In den Prärien gleiten “snow”, “go” und “maybe” weniger als in den meisten Teilen der USA."
+				],
+				[
+					"Das berühmte Zeichen fehlt",
+					"Dieser Absatz hat kein “about” und kein “house”, also kommt das gehobene OU, das Kanadier verrät, nie vor. Die A-Vokale müssen die Arbeit machen."
+				]
+			]
+		],
+		"british-irish": [
+			"Ein scharfes T in “meet her”. R, das A von “ask” und der Vokal von “brother” sortieren die Regionen.",
+			[
+				[
+					"T bleibt ein T",
+					"“meet her” behält ein echtes T oder einen Stopp in der Kehle, nie das amerikanische D."
+				],
+				[
+					"Kurzes, gerundetes O",
+					"“Bob” und “frog” haben ein kurzes, gerundetes O, die Lippen nach vorn geschoben."
+				]
+			]
+		],
+		"scottish": [
+			"Ein getipptes R bei jedem R, und kurze, reine Vokale ohne Gleiten.",
+			[
+				[
+					"Überall ein getipptes R",
+					"Jedes R wird gesprochen, als kurzes Antippen oder kurzes Rollen, auch nach Vokalen."
+				],
+				[
+					"Reine, knappe Vokale",
+					"“snow” und “go” sind ein schlichtes “oh”; “snake” und “train” ein schlichtes “eh”. Kein Gleiten am Ende."
+				],
+				[
+					"Vorverlagertes OO",
+					"“spoons”, “blue” und “scoop” werden weit vorn gebildet, wie das französische “u”."
+				],
+				[
+					"Ein kurzes A",
+					"“ask”, “plastic”, “snack” und “bags” teilen ein kurzes, offenes A."
+				],
+				[
+					"Durchgehend dunkles L",
+					"Das L ist dick, auch am Silbenanfang."
+				]
+			]
+		],
+		"welsh": [
+			"Eine singende Melodie, die auf der betonten Silbe steigt, und lange, reine Vokale.",
+			[
+				[
+					"Der Singsang",
+					"Die Tonhöhe springt auf der betonten Silbe nach oben und bleibt dort, das gibt eine singende Linie."
+				],
+				[
+					"Lange, reine Vokale",
+					"“snow”, “go”, “snake” und “train” werden gleichmäßig gehalten, ohne Gleiten."
+				],
+				[
+					"Gedehnte Konsonanten in der Wortmitte",
+					"Der Konsonant in der Mitte eines Wortes wird gehalten: “Stel-la”."
+				],
+				[
+					"Kein R nach Vokalen, sonst getippt",
+					"“her” und “store” verlieren ihr R; “three” und “red” bekommen ein leichtes Antippen."
+				]
+			]
+		],
+		"northern-irish": [
+			"Ein hartes R, ein vorn im Mund gebildetes OO und Aussagen, die am Ende steigen.",
+			[
+				[
+					"Steigende Aussagen",
+					"Einfache Aussagesätze enden steigend, wo die meisten Akzente fallen."
+				],
+				[
+					"Sehr weit vorn gebildetes OO",
+					"“spoons”, “blue” und “scoop” klingen fast wie “spyoons”."
+				],
+				[
+					"“snake” bricht in zwei",
+					"“snake”, “train” und “station” gehen Richtung “snee-uk”, “tree-un”."
+				],
+				[
+					"Ein hartes R",
+					"Jedes R wird gesprochen, stark zurückgebogen, näher am amerikanischen als am schottischen."
+				],
+				[
+					"Gesenktes kurzes I",
+					"“six”, “big” und “kids” sinken Richtung “sex”, “beg”, “keds”."
+				]
+			]
+		],
+		"english-england": [
+			"Das R verschwindet nach Vokalen, und “snow” beginnt bei einem neutralen “uh”.",
+			[
+				[
+					"Kein R nach einem Vokal",
+					"“her” ist “huh”, “store” ist “staw”, “brother” endet auf “-uh”."
+				],
+				[
+					"“snow” beginnt in der Mitte",
+					"“snow”, “go” und “also” beginnen bei einem neutralen “uh” und gleiten nach oben."
+				],
+				[
+					"Scharfes oder verschlucktes T",
+					"Das T in “meet her” wird entweder deutlich gesprochen oder durch einen Stopp in der Kehle ersetzt."
+				]
+			]
+		],
+		"england-south": [
+			"“ask” mit einem langen “ah”, und “brother” mit einem offenen “uh”.",
+			[
+				[
+					"Langes “ah” in “ask”",
+					"“ask” ist “ahsk”, mit dem Vokal von “father”."
+				],
+				[
+					"Offenes “uh” in “brother”",
+					"“brother” hat ein klares, offenes “uh”, anders als der Vokal von “put”."
+				],
+				[
+					"London: verschlucktes T",
+					"In und um London wird das T von “meet her” und “at” zu einem Stopp in der Kehle."
+				],
+				[
+					"London: TH Richtung F und V",
+					"“things” als “fings”, “three” als “free”, “brother” als “bruvver”, “with” als “wiv”."
+				],
+				[
+					"London: L Richtung W",
+					"Ein L am Silbenende wird zu einem “w”: “call” als “caw-w”, “small”, “will”."
+				],
+				[
+					"London: breites “ay”",
+					"“snake”, “train” und “station” öffnen sich Richtung “snike”, “trine”."
+				]
+			]
+		],
+		"england-north": [
+			"“ask” mit dem kurzen A von “cat”, und “brother” mit dem Vokal von “put”.",
+			[
+				[
+					"Kurzes A in “ask”",
+					"“ask” hat das kurze, flache A von “cat”, nie “ahsk”."
+				],
+				[
+					"“brother” wie “put”",
+					"“brother” ist nah an “broother”: Es gibt kein eigenes offenes “uh”."
+				],
+				[
+					"Reine lange Vokale",
+					"In Yorkshire und Lancashire sind “snow” und “go” ein gleichmäßiges “oh” und “snake” und “train” ein gleichmäßiges “eh”."
+				],
+				[
+					"Liverpool: hauchiges K und T",
+					"In Merseyside werden K und T am Wortende zischend: “snack” als “snakh”, “thick” als “thikh”."
+				],
+				[
+					"Birmingham: “five” als “foive”",
+					"In den West Midlands beginnt “five” gerundet, und “please” driftet Richtung “pleyz”."
+				]
+			]
+		],
+		"irish": [
+			"Ein weiches R bei jedem R, und TH als T oder D an den Zähnen.",
+			[
+				[
+					"TH als T und D",
+					"“things” als “tings”, “three” als “tree”, “thick” als “tick”, “these” als “dese”."
+				],
+				[
+					"Überall ein weiches R",
+					"Jedes R wird gesprochen, glatt und sanft."
+				],
+				[
+					"Hauchiges T am Ende",
+					"Ein T am Ende von “meet” oder “at” ist ein weiches Zischen, nah an “sh”."
+				],
+				[
+					"Reine lange Vokale",
+					"“snow”, “go”, “snake” und “train” sind gleichmäßig, ohne Gleiten."
+				],
+				[
+					"Überall helles L",
+					"Das L ist auch am Ende hell: “call”, “small”, “will”."
+				],
+				[
+					"Dublin: “five” als “foive”",
+					"Die Dubliner Mundart rundet den Anfang von “five” und gibt “brother” den Vokal von “put”."
+				]
+			]
+		],
+		"australasian": [
+			"Kein R nach Vokalen, und ein “snake”, das sich weit Richtung “snike” öffnet.",
+			[
+				[
+					"“snake” öffnet sich weit",
+					"“snake”, “maybe”, “train” und “station” beginnen tief und offen: “snike”, “mybe”."
+				],
+				[
+					"“five” beginnt hinten",
+					"“five” geht Richtung “foive”."
+				],
+				[
+					"Kein R nach einem Vokal",
+					"“her” ist “huh” und “store” ist “staw”, wie in England."
+				],
+				[
+					"T wird zu einem schnellen D",
+					"“meet her” kann zu “meeder” zusammenfließen, wie in Nordamerika."
+				],
+				[
+					"Steigende Satzenden",
+					"Aussagen enden oft steigend."
+				]
+			]
+		],
+		"australian": [
+			"Das kurze I spannt sich Richtung “ee”: “six” neigt zu “seex”.",
+			[
+				[
+					"Gespanntes kurzes I",
+					"“six”, “thick”, “big” und “kids” sind gespannt und hoch und neigen zu “seex” und “keeds”."
+				],
+				[
+					"Langes “ah” in “ask”",
+					"“ask” ist “ahsk”; “plastic” behält meist das kurze A."
+				],
+				[
+					"A Richtung E",
+					"“snack” und “bags” neigen zu “sneck” und “begs”, aber weniger als in Neuseeland."
+				],
+				[
+					"Vorverlagertes OO",
+					"“spoons”, “blue” und “scoop” beginnen vorn und gleiten."
+				]
+			]
+		],
+		"new-zealand": [
+			"Das kurze I fällt zu “uh” zusammen, das kurze E steigt zu “i”: “six red kids” als “sux rid kuds”.",
+			[
+				[
+					"“six” als “sux”",
+					"“six”, “thick”, “big” und “kids” fallen zu einem neutralen “uh”: “sux”, “thuck”, “bug”, “kuds”. Australien geht in die andere Richtung, zu “seex”."
+				],
+				[
+					"“red” als “rid”",
+					"“red”, “fresh”, “Stella” und “Wednesday” steigen Richtung “rid”, “frish”, “Stilla”, “Widnesday”."
+				],
+				[
+					"“snack” als “sneck”",
+					"“snack”, “bags” und “plastic” steigen Richtung “sneck”, “begs”, “plestic”."
+				]
+			]
+		],
+		"caribbean": [
+			"TH als T und D, reine Vokale, und jede Silbe mit vollem Gewicht.",
+			[
+				[
+					"TH als T und D",
+					"“these” als “dese”, “things” als “tings”, “three” als “tree”, “brother” als “brudda”."
+				],
+				[
+					"Reine Vokale",
+					"“snake”, “maybe” und “train” sind ein gleichmäßiges “eh” oder “ie”; “snow” und “go” ein gleichmäßiges “oh”."
+				],
+				[
+					"“Bob” als “Bab”",
+					"Das kurze O ist ungerundet und offen: “Bab”, “frag”."
+				],
+				[
+					"Gleiches Gewicht, weite Tonhöhe",
+					"Die Silben kommen in gleichmäßigem Tempo, die kleinen Wörter werden nicht gequetscht, und die Tonhöhe schwingt weit."
+				]
+			]
+		],
+		"south-african": [
+			"Kein R nach Vokalen, ein tiefes, hinteres “ah” in “ask”, und ein kurzes E, das Richtung “i” steigt.",
+			[
+				[
+					"Das kurze I teilt sich",
+					"“with” und “will” sinken Richtung “wuth” und “wull”, aber neben K oder G bleibt das I scharf: “six”, “kids”, “big”, “thick”."
+				],
+				[
+					"Tiefes “ah” in “ask”",
+					"“ask” hat ein langes, sehr hinteres “ah”, nah an “awsk”."
+				],
+				[
+					"“red” Richtung “rid”",
+					"“red”, “fresh” und “Stella” steigen, und “snack” und “bags” neigen zu “sneck”, “begs”."
+				],
+				[
+					"“five” wird flach",
+					"In breiterer Aussprache verliert “five” sein Gleiten: “fahv”."
+				],
+				[
+					"Kein R nach einem Vokal",
+					"Wie in England; ein R vor einem Vokal kann getippt sein."
+				]
+			]
+		],
+		"l2": [
+			"Die Laute und der Rhythmus einer Erstsprache, ins Englische mitgenommen.",
+			[
+				[
+					"Gleiches Gewicht auf jeder Silbe",
+					"Die meisten Sprachen geben jeder Silbe ähnlich viel Zeit. Achte darauf, ob “to”, “of”, “and” und “for” voll gesprochen werden, wo ein Muttersprachler sie quetscht."
+				]
+			]
+		],
+		"romance": [
+			"Spanisch, Portugiesisch, Französisch, Italienisch, Rumänisch: fünf klare Vokale und Silben in gleichmäßigem Tempo.",
+			[
+				[
+					"Kurzes I wird zu “ee”",
+					"“six”, “thick”, “big” und “kids” dehnen sich Richtung “seeks”, “theek”, “beeg”, “keeds”."
+				],
+				[
+					"Kein Hauch",
+					"P, T und K beginnen ohne den kleinen Atemstoß: “please”, “call”, “toy” klingen weicher, nah an B, D, G."
+				],
+				[
+					"Maschinengewehr-Rhythmus",
+					"Die Silben kommen in gleichmäßigem Takt, und kleine Wörter werden voll gesprochen."
+				]
+			]
+		],
+		"spanish": [
+			"Ein Vokal vor S-Gruppen (“eStella”), kein stimmhaftes Z und ein getipptes R.",
+			[
+				[
+					"“eStella”",
+					"Vor S plus Konsonant erscheint ein kurzes “e”: “eStella”, “espoons”, “esnow”, “esmall”, “estore”, “estation”."
+				],
+				[
+					"Kein Z",
+					"Z kommt als zischendes S heraus: “please”, “these”, “peas”, “cheese” und “bags” enden alle auf “ss”."
+				],
+				[
+					"Getipptes oder gerolltes R",
+					"Das R ist ein schnelles Antippen mit der Zungenspitze, am Wortanfang gerollt."
+				],
+				[
+					"V Richtung B",
+					"“five” neigt zu “fibe”: V und B sind im Spanischen ein Laut."
+				],
+				[
+					"SH und CH tauschen",
+					"“she” kann als “chee” herauskommen und “cheese” als “sheese”."
+				],
+				[
+					"Endkonsonanten verblassen",
+					"Gruppen am Ende werden gekürzt: “and” als “an”, “kids” als “kis”."
+				]
+			]
+		],
+		"spanish-spain": [
+			"TH ist in Spanien heimisch, das S ist dick und matschig, und das H kratzt.",
+			[
+				[
+					"Ein gutes TH",
+					"Das Kastilische hat sein eigenes TH, deshalb sind “things”, “thick” und “three” meist richtig."
+				],
+				[
+					"Ein dickes S",
+					"Das S wird mit der Zungenspitze gebildet und klingt leicht nach “sh”."
+				],
+				[
+					"Ein kratziges H",
+					"“her” beginnt mit einem rauen Laut hinten im Mund."
+				]
+			]
+		],
+		"spanish-latam": [
+			"TH wird zu T oder S, und das S ist leicht, am Wortende manchmal weg.",
+			[
+				[
+					"TH als T oder S",
+					"“things” als “tings” oder “sings”, “three” als “tree”, “these” als “dese”."
+				],
+				[
+					"Ein leichtes S",
+					"Das S ist dünn und sauber. Sprecher aus der Karibik lassen es am Ende oft weg: “peas”, “kids”, “slabs”."
+				],
+				[
+					"Ein weiches H",
+					"“her” beginnt mit einem leichten Hauch, weicher als in Spanien."
+				]
+			]
+		],
+		"portuguese": [
+			"Ein “ee” nach Endkonsonanten, ein L, das zu W wird, und Nasalvokale.",
+			[
+				[
+					"Ein zusätzliches “ee”",
+					"Ein kleines “ee” folgt einem Endkonsonanten: “big” als “biggy”, “Bob” als “Bobby”, “frog” als “froggy”, “snack” als “snacky”."
+				],
+				[
+					"T und D werden zu CH und J",
+					"Mit diesem “ee” dahinter wird T zu “ch” und D zu “j”: “meet” als “meechy”, “red” als “hedgy”, “plastic” als “plaschic”."
+				],
+				[
+					"Das End-L wird zu W",
+					"“call” als “caw”, “small” als “smaw”, “will” als “wiw”."
+				],
+				[
+					"R am Anfang wie H",
+					"Brasilianer sprechen ein R am Wortanfang als H: “red” als “hed”."
+				],
+				[
+					"Nasalvokale",
+					"Ein Vokal vor N oder M wird durch die Nase gesummt, und das N selbst verblasst: “and”, “can”, “train”, “station”, “from”."
+				]
+			]
+		],
+		"french": [
+			"Kein H, TH als Z und S, ein Kehlkopf-R und die Betonung auf der letzten Silbe.",
+			[
+				[
+					"TH als Z und S",
+					"“these” als “zeez”, “the” als “ze”, “things” als “sings”, “three” als “sree”, “brother” als “brozzer”."
+				],
+				[
+					"Weggelassenes H",
+					"“her” verliert sein H: “’er”."
+				],
+				[
+					"Kehlkopf-R",
+					"Das R wird hinten in der Kehle gebildet, ein weiches Gurgeln."
+				],
+				[
+					"Betonung auf der letzten Silbe",
+					"“StelLA”, “plasTIC”, “WednesDAY”, “staTION”: Das Ende jedes Wortes und jeder Phrase ist der schwere Teil."
+				],
+				[
+					"Kurzes I wird zu “ee”",
+					"“six” als “seeks”, “big” als “beeg”."
+				]
+			]
+		],
+		"french-france": [
+			"Frankreich, Belgien, Schweiz. Der französische Akzent wie aus dem Lehrbuch: TH als Z und S.",
+			[
+				[
+					"Z und S für TH",
+					"“the” als “ze” und “things” als “sings”."
+				]
+			]
+		],
+		"french-canada": [
+			"TH als D und T statt Z und S, mit nordamerikanischeren Vokalen.",
+			[
+				[
+					"D und T für TH",
+					"Sprecher aus Québec sagen “dese tings” und “tree”, wo Frankreich “zeez sings” sagt."
+				],
+				[
+					"T und D mit Zischen",
+					"T und D vor “ee” bekommen ein S oder Z dazu: ein leichtes “ts” in “plastic”."
+				],
+				[
+					"Nordamerikanische Vokale",
+					"Die Vokale in “snack”, “Bob” und “call” sind näher am kanadischen Englisch."
+				]
+			]
+		],
+		"italian": [
+			"Ein Vokal nach Endkonsonanten (“big-a”), doppelte Konsonanten und ein gerolltes R.",
+			[
+				[
+					"Ein zusätzliches “uh”",
+					"Ein kleiner Vokal folgt einem Endkonsonanten: “big-a”, “frog-a”, “Bob-a”, “and-a”, “red-a”."
+				],
+				[
+					"Doppelte Konsonanten",
+					"Ein Konsonant in der Wortmitte wird gehalten: “Stel-la”."
+				],
+				[
+					"Gerolltes R",
+					"Das R wird mit der Zungenspitze gerollt."
+				],
+				[
+					"Weggelassenes H",
+					"“her” als “’er”."
+				],
+				[
+					"TH als T und D",
+					"“things” als “tings”, “three” als “tree”, “these” als “dese”."
+				],
+				[
+					"Eine hüpfende Melodie",
+					"Betonte Vokale werden gedehnt, die Tonhöhe steigt und fällt auf jedem."
+				]
+			]
+		],
+		"romanian": [
+			"Ein romanischer Akzent, der sein H behält: gerolltes R, klare Vokale, kein angehängter Vokal.",
+			[
+				[
+					"Das H bleibt, und zwar kräftig",
+					"“her” hat ein klares, leicht raues H. Sprecher des Französischen, Italienischen und Spanischen schwächen es ab oder lassen es weg."
+				],
+				[
+					"Gerolltes R",
+					"Ein festes Rollen, auch nach Vokalen gesprochen."
+				],
+				[
+					"Saubere Enden",
+					"Nach “big” oder “frog” wird kein Vokal angehängt, das trennt es vom Italienischen und Portugiesischen."
+				],
+				[
+					"TH als T, D, S oder Z",
+					"“things” als “tings” oder “sings”."
+				]
+			]
+		],
+		"germanic": [
+			"Deutsch, Niederländisch, Skandinavisch: ein englischähnlicher Rhythmus, mit stimmhaften Enden, die hart werden.",
+			[
+				[
+					"Enden werden hart",
+					"Ein stimmhafter Konsonant am Ende verliert seine Stimme: “bags” als “backs”, “kids” als “kits”, “frog” als “frock”, “Bob” als “Bop”, “red” als “ret”, “five” als “fife”."
+				],
+				[
+					"A Richtung E",
+					"“snack” und “bags” steigen Richtung “sneck” und “begs”."
+				],
+				[
+					"Nah am Rhythmus der Muttersprachler",
+					"Betonung und Timing sind nah am Englischen, deshalb versteckt sich der Akzent in einzelnen Lauten."
+				]
+			]
+		],
+		"german": [
+			"W als V, TH als S und Z, und harte Enden.",
+			[
+				[
+					"W wird zu V",
+					"“we will” als “ve vill”, “with” als “vith”, “Wednesday” als “Vednesday”."
+				],
+				[
+					"TH als S und Z",
+					"“things” als “sings”, “these” als “zeez”, “three” als “sree”."
+				],
+				[
+					"S Richtung Z und SH",
+					"Ein S vor einem Vokal summt: “six” als “zix”, “also” als “alzo”. Manche sagen “Shtella” und “shpoons”."
+				],
+				[
+					"Kehlkopf-R",
+					"Das R wird hinten in der Kehle gebildet und verblasst nach einem Vokal: “her” als “heah”."
+				]
+			]
+		],
+		"dutch": [
+			"Weicher als Deutsch: TH als T und D, ein matschiges S und ein W auf halbem Weg zum V.",
+			[
+				[
+					"TH als T und D",
+					"“these things” als “dese tings”, “three” als “tree”. Deutsche sagen hier S und Z."
+				],
+				[
+					"Ein matschiges S",
+					"Das S wird weiter hinten gebildet und klingt ein wenig nach “sh”."
+				],
+				[
+					"W auf halbem Weg zum V",
+					"Das W wird mit Lippe und Zähnen gebildet, weicher als das deutsche V."
+				],
+				[
+					"Enden werden hart",
+					"“bags” als “backs”, “kids” als “kits”, “five” als “fife”."
+				]
+			]
+		],
+		"dutch-netherlands": [
+			"Ein dickes, amerikanisch klingendes R am Wortende und gleitende lange Vokale.",
+			[
+				[
+					"Gewölbtes R am Ende",
+					"“her”, “store” und “brother” enden auf einem dicken, amerikanisch klingenden R."
+				],
+				[
+					"Gleitende lange Vokale",
+					"“snow”, “go” und “maybe” gleiten deutlich."
+				],
+				[
+					"Das matschigste S",
+					"Das “sh”-ähnliche S ist in den Niederlanden am stärksten."
+				]
+			]
+		],
+		"dutch-belgium": [
+			"Ein getipptes R an der Zungenspitze, reinere Vokale und ein saubereres S.",
+			[
+				[
+					"Getipptes R",
+					"Das R ist ein Antippen oder kurzes Rollen der Zungenspitze."
+				],
+				[
+					"Ruhigere lange Vokale",
+					"“snow”, “go” und “maybe” werden mit wenig Gleiten gehalten."
+				],
+				[
+					"Eine weichere Sprechweise",
+					"Insgesamt sanfter, mit einem saubereren S als in den Niederlanden."
+				]
+			]
+		],
+		"scandinavian": [
+			"Schwedisch, Norwegisch, Dänisch: eine singende Tonhöhe, kein Z und CH als SH.",
+			[
+				[
+					"Singende Tonhöhe",
+					"Die Tonhöhe hüpft über jedes betonte Wort auf und ab, am meisten im Schwedischen und Norwegischen."
+				],
+				[
+					"Kein Z",
+					"“please”, “these”, “peas” und “cheese” enden auf einem zischenden S."
+				],
+				[
+					"CH als SH",
+					"“cheese” neigt zu “sheese”."
+				],
+				[
+					"W Richtung V",
+					"“we”, “will” und “Wednesday” können mit einem V beginnen."
+				],
+				[
+					"TH als T und D",
+					"“things” als “tings”, “these” als “dese”."
+				]
+			]
+		],
+		"slavic": [
+			"Russisch, Polnisch und ihre Nachbarn: ein gerolltes R, W als V und harte Enden.",
+			[
+				[
+					"W wird zu V",
+					"“we will” als “ve vill”, “with” als “vit”."
+				],
+				[
+					"Gerolltes R",
+					"Das R wird getippt oder gerollt und nach Vokalen gesprochen."
+				],
+				[
+					"Kurzes I wird zu “ee”",
+					"“six” als “seeks”, “big” als “beeg”; und “snack” steigt zu “snek”."
+				],
+				[
+					"Enden werden hart",
+					"“bags” als “backs”, “frog” als “frock”, “Bob” als “Bop”."
+				]
+			]
+		],
+		"russian": [
+			"H als raues “kh”, weiche Konsonanten vor “ee” und ein schweres, dunkles L.",
+			[
+				[
+					"H als “kh”",
+					"“her” beginnt mit einem rauen Laut hinten im Mund: “kher”."
+				],
+				[
+					"Ein “y” schlüpft hinein",
+					"Konsonanten werden vor “ee” weich: “need” als “nyeed”, “meet” als “myeet”, “peas” als “pyeez”."
+				],
+				[
+					"Schweres, dunkles L",
+					"Das L ist überall dick und dunkel: “please”, “blue”, “plastic”."
+				],
+				[
+					"NG endet auf K",
+					"“things” als “sinks”, “bring” als “brink”."
+				],
+				[
+					"TH als S und Z, oder T und D",
+					"“things” als “sings”, “these” als “zeez”."
+				],
+				[
+					"Schwere, fallende Melodie",
+					"Starke Betonungen, nach denen die Tonhöhe steil fällt."
+				]
+			]
+		],
+		"ukrainian": [
+			"Nah am Russischen, aber mit einem echten, hauchigen H und einem insgesamt weicheren Klang.",
+			[
+				[
+					"Ein echtes H",
+					"“her” hat ein weiches, stimmhaftes H, nicht das russische “kh”."
+				],
+				[
+					"V Richtung W am Ende",
+					"Ein V am Ende wird weich Richtung W: “five” als “fi-w”."
+				],
+				[
+					"Vollere unbetonte Vokale",
+					"Unbetonte Vokale behalten ihre Farbe, statt zu verschwimmen."
+				]
+			]
+		],
+		"polish": [
+			"Betonung auf der vorletzten Silbe, ein helles L und ein NG, das auf K oder G endet.",
+			[
+				[
+					"NG endet auf K oder G",
+					"“bring” als “brink”, “things” als “tinks”."
+				],
+				[
+					"Helles L",
+					"Das L ist hell, ohne die schwere Dunkelheit des Russischen."
+				],
+				[
+					"TH als T, D oder F",
+					"“things” als “tings” oder “fings”, “these” als “dese”."
+				],
+				[
+					"Ein dumpfes kurzes I",
+					"Nach einem harten Konsonanten wird das kurze I dumpf und zentral: “six”, “with”."
+				],
+				[
+					"Feste Betonung auf der Vorletzten",
+					"Die Betonung liegt auf der vorletzten Silbe, das gibt einen regelmäßigen Takt."
+				]
+			]
+		],
+		"czech-slovak": [
+			"Betonung immer auf der ersten Silbe, und ein echtes H.",
+			[
+				[
+					"Betonung auf der ersten Silbe",
+					"Jedes Wort wird auf der ersten Silbe betont, lange und kurze Vokale sind deutlich verschieden."
+				],
+				[
+					"Ein echtes H",
+					"“her” hat ein stimmhaftes H, kein “kh”."
+				],
+				[
+					"Enden werden hart",
+					"“bags” als “backs”, “kids” als “kits”."
+				]
+			]
+		],
+		"bulgarian": [
+			"Leichter als Russisch, mit einem starken “uh”-Vokal und verschwommenen unbetonten Vokalen.",
+			[
+				[
+					"Ein starkes “uh”",
+					"Der neutrale Vokal ist voll und dunkel, und unbetonte Vokale verschwimmen zu ihm hin."
+				],
+				[
+					"Enden werden hart",
+					"“bags” als “backs”, “frog” als “frock”."
+				],
+				[
+					"Wenig Erweichung",
+					"Konsonanten bleiben vor “ee” hart: kein “nyeed”."
+				]
+			]
+		],
+		"macedonian": [
+			"Klare, unreduzierte Vokale, mit der Betonung zum Wortanfang gezogen.",
+			[
+				[
+					"Betonung nach vorn gezogen",
+					"In längeren Wörtern liegt die Betonung früh, auf der drittletzten Silbe."
+				],
+				[
+					"Klare Vokale",
+					"Fünf saubere Vokale, jeder voll gesprochen, ohne Verschwimmen."
+				],
+				[
+					"Enden werden hart",
+					"“bags” als “backs”, “kids” als “kits”."
+				]
+			]
+		],
+		"serbo-croatian": [
+			"Der slawische Akzent, dessen Enden stimmhaft bleiben, mit melodischer Tonhöhe.",
+			[
+				[
+					"Enden bleiben stimmhaft",
+					"“bags”, “kids” und “frog” behalten ihre stimmhaften Enden. Sprecher des Russischen, Polnischen und Bulgarischen machen sie hart."
+				],
+				[
+					"Melodische Tonhöhe",
+					"Die Tonhöhe steigt oder fällt auf jeder betonten Silbe."
+				],
+				[
+					"Fünf klare Vokale",
+					"Kein Verschwimmen der unbetonten Vokale."
+				]
+			]
+		],
+		"middle-eastern": [
+			"Arabisch, Persisch, Türkisch, Hebräisch: ein gerolltes oder kehliges R und Vokale, die Konsonantengruppen aufbrechen.",
+			[
+				[
+					"Gruppen werden aufgebrochen",
+					"Vor oder in eine Gruppe von Konsonanten schlüpft ein Vokal: “Stella”, “spoons”, “plastic”, “three”."
+				],
+				[
+					"Ein kräftiges R",
+					"Das R wird getippt, gerollt oder in der Kehle gebildet und überall gesprochen."
+				]
+			]
+		],
+		"arabic": [
+			"P als B, V als F, ein gerolltes R, und kurzes I und E, die die Plätze tauschen.",
+			[
+				[
+					"P wird zu B",
+					"“please” als “blease”, “peas” als “beas”, “plastic” als “blastic”, “scoop” als “scoob”."
+				],
+				[
+					"V wird zu F",
+					"“five” als “fife”."
+				],
+				[
+					"I und E tauschen die Plätze",
+					"“six” Richtung “sex”, “big” Richtung “beg”, “red” Richtung “rid”."
+				],
+				[
+					"Ein Vokal in den Gruppen",
+					"“spoons” als “sipoons”, “plastic” als “bilastic”, “three” als “thiree”."
+				],
+				[
+					"Gerolltes R, immer gesprochen",
+					"Ein festes Antippen oder Rollen, auch nach Vokalen."
+				],
+				[
+					"Ein hartes G nach NG",
+					"“things” als “thing-gz”, “bring” als “bring-g”."
+				]
+			]
+		],
+		"arabic-gulf": [
+			"TH bleibt erhalten, und das stärkste P als B.",
+			[
+				[
+					"Ein gutes TH",
+					"Die Golfdialekte haben TH, deshalb sind “these”, “things” und “three” meist richtig."
+				],
+				[
+					"Starkes P als B",
+					"“blease”, “blastic”, “sboons”."
+				],
+				[
+					"Ein schwerer, bedächtiger Takt",
+					"Tiefe, emphatische Konsonanten und ein gemessenes Tempo."
+				]
+			]
+		],
+		"arabic-levant": [
+			"Ein leichterer, melodischerer Akzent. Sprecher aus den Städten machen TH zu S und Z.",
+			[
+				[
+					"TH als S und Z",
+					"In Beirut, Damaskus und Amman ist “things” “sings” und “these” “zeez”. Iraker behalten meist das TH."
+				],
+				[
+					"P ist weniger ein Problem",
+					"Das irakische Arabisch hat ein P, deshalb kommen “please” und “peas” oft richtig heraus."
+				],
+				[
+					"Leichtere Melodie",
+					"Weichere Konsonanten und eine musikalischere Linie als am Golf."
+				]
+			]
+		],
+		"arabic-north-africa": [
+			"Ägypter sagen S und Z für TH; Marokkaner kürzen ihre Vokale und kommen leicht mit Gruppen zurecht.",
+			[
+				[
+					"Ägypten: TH als S und Z",
+					"“things” als “sings”, “these” als “zeez”, “three” als “sree”."
+				],
+				[
+					"Marokko: saubere Gruppen",
+					"Das marokkanische Arabisch ist voller Konsonantengruppen, deshalb bekommen “spoons” und “plastic” keinen zusätzlichen Vokal, und kurze Vokale werden gekürzt."
+				],
+				[
+					"Marokko: manchmal ein französisches R",
+					"Französische Schulbildung kann ein Kehlkopf-R und die Betonung auf der letzten Silbe mitbringen."
+				]
+			]
+		],
+		"persian": [
+			"Ein Vokal vor S-Gruppen wie im Spanischen, W als V, und ein gutes P und V, anders als im Arabischen.",
+			[
+				[
+					"“eStella”, “pelastic”",
+					"Ein “e” vor S-Gruppen (“espoons”, “estore”) und in den anderen: “pelastic”, “bolu”, “teree”, “terain”."
+				],
+				[
+					"W wird zu V",
+					"“we will” als “ve vill”, “Wednesday” als “Vednesday”."
+				],
+				[
+					"P und V sind kein Problem",
+					"“please” und “five” kommen richtig heraus. Ein Arabischsprecher sagt “blease” und “fife”."
+				],
+				[
+					"Ein gerundetes “aw”",
+					"“call”, “small” und “also”, oft auch “Bob” und “frog”, bekommen einen tiefen, gerundeten Vokal."
+				],
+				[
+					"TH als T und D",
+					"“things” als “tings”, “these” als “dese”."
+				],
+				[
+					"Betonung auf der letzten Silbe",
+					"Eine sanfte Linie, die zum Ende jeder Phrase steigt."
+				]
+			]
+		],
+		"turkish": [
+			"Ein Vokal in jeder Gruppe (“sipoons”), W als V und harte Enden.",
+			[
+				[
+					"Ein Vokal in der Gruppe",
+					"“spoons” als “sipoons”, “snow” als “sinow”, “Stella” als “Sitella”, “plastic” als “pilastic”, “train” als “tiren”. Spanisch und Persisch setzen den Vokal stattdessen davor."
+				],
+				[
+					"W wird zu V",
+					"“we will” als “ve vill”."
+				],
+				[
+					"Enden werden hart",
+					"“Bob” als “Bop”, “bags” als “backs”, “red” als “ret”."
+				],
+				[
+					"Ein geflüstertes R am Ende",
+					"Das R wird getippt, und am Wortende wird es zu einem hauchigen Zischen."
+				],
+				[
+					"Flach und gleichmäßig",
+					"Gleichbleibende Tonhöhe mit leichter Betonung auf der letzten Silbe."
+				]
+			]
+		],
+		"hebrew": [
+			"Ein Kehlkopf-R wie im Französischen, fünf schlichte Vokale und eine direkte, fallende Sprechweise.",
+			[
+				[
+					"Kehlkopf-R",
+					"Das R wird hinten in der Kehle gebildet und auch nach Vokalen gesprochen."
+				],
+				[
+					"Fünf schlichte Vokale",
+					"“six” als “seeks”, “snack” als “snek”."
+				],
+				[
+					"Schwaches H",
+					"“her” hat ein schwaches H oder gar keins."
+				],
+				[
+					"TH als T und D, oder S und Z",
+					"“these things” als “dese tings” oder “zeez sings”."
+				],
+				[
+					"Direkt und fallend",
+					"Betonung spät im Wort und eine flache Linie, die am Ende abfällt."
+				]
+			]
+		],
+		"kurdish": [
+			"Nah am Persischen, aber mit einem eigenen W.",
+			[
+				[
+					"Ein gutes W",
+					"“we will” behält sein W. Sprecher des Persischen und Türkischen sagen V."
+				],
+				[
+					"Gerolltes R",
+					"Ein festes Rollen."
+				],
+				[
+					"Ein Vokal in Gruppen",
+					"“spoons” und “plastic” bekommen einen zusätzlichen Vokal."
+				]
+			]
+		],
+		"south-asian": [
+			"Indien, Pakistan, Bangladesch, Nepal: T und D mit zurückgebogener Zunge, und V und W als ein Laut.",
+			[
+				[
+					"Zurückgebogenes T und D",
+					"T und D werden mit der Zungenspitze gebildet, die zum Gaumen zurückgebogen ist, das gibt einen hohlen, harten Klang. Das ist das Erkennungszeichen."
+				],
+				[
+					"V und W sind ein Laut",
+					"“five”, “we”, “will” und “Wednesday” teilen einen Laut auf halbem Weg zwischen V und W."
+				],
+				[
+					"TH an den Zähnen",
+					"“things” und “three” beginnen mit einem behauchten T an den Zähnen; “these” und “brother” mit einem D."
+				],
+				[
+					"Lange, reine Vokale",
+					"“snake”, “maybe” und “train” sind ein gleichmäßiges “eh”; “snow”, “go” und “also” ein gleichmäßiges “oh”."
+				],
+				[
+					"Getipptes R, immer gesprochen",
+					"Das R ist ein leichtes Antippen und wird nach Vokalen ausgesprochen."
+				],
+				[
+					"Steigender Singsang",
+					"Gleichmäßige Silben mit einer Tonhöhe, die auf dem betonten Wort steigt."
+				]
+			]
+		],
+		"hindi-urdu": [
+			"Der südasiatische Klang schlechthin, oft mit einem Vokal vor S-Gruppen.",
+			[
+				[
+					"“iStella”",
+					"Ein kurzes “i” vor S plus Konsonant: “ispoons”, “ismall”, “istore”, “istation”."
+				],
+				[
+					"Z Richtung J",
+					"Manche Hindisprecher sagen “pleaj” und “cheej”. Urdusprecher behalten das Z."
+				],
+				[
+					"A Richtung E",
+					"“snack” und “bags” steigen Richtung “snek” und “begs”."
+				]
+			]
+		],
+		"bengali": [
+			"S Richtung SH, F und V als behauchtes P und B, und rundere Vokale.",
+			[
+				[
+					"S wird zu SH",
+					"“six” als “shix”, “Stella” als “Shtella”, “small” als “shmall”, “also” als “olsho”."
+				],
+				[
+					"F und V als PH und BH",
+					"“five” als “phibe”, “fresh” als “phresh”, “frog” als “phrog”."
+				],
+				[
+					"Z wird zu J",
+					"“please” als “pleej”, “cheese” als “cheej”, “these” als “deej”."
+				],
+				[
+					"Rundere Vokale",
+					"Kurzes A rundet sich Richtung “aw”, und lange und kurze Vokale klingen gleich: “six” und “seeks”."
+				],
+				[
+					"Weicheres T und D",
+					"Weniger zurückgebogen als im Hindi."
+				]
+			]
+		],
+		"nepali": [
+			"SH wird flach zu S, F und V werden zu PH und B, und die Melodie ist gleichmäßig.",
+			[
+				[
+					"SH wird zu S",
+					"“she” als “see”, “fresh” als “fres”, “station” als “stesan”."
+				],
+				[
+					"F und V als PH und B",
+					"“five” als “phibe”."
+				],
+				[
+					"Z wird zu J",
+					"“please” als “pleej”."
+				],
+				[
+					"Gleichmäßige Melodie",
+					"Ebenmäßig und flach, mit weniger Anstieg als im Hindi."
+				]
+			]
+		],
+		"punjabi": [
+			"Eine hüpfende Tonhöhe aus einer Tonsprache, und “sa-” vor S-Gruppen.",
+			[
+				[
+					"Hüpfende Tonhöhe",
+					"Panjabi ist eine Tonsprache: Die Tonhöhe sinkt und steigt auf betonten Silben scharf."
+				],
+				[
+					"“sa-poons”",
+					"Der zusätzliche Vokal kommt nach dem S: “sapoons”, “satore”. Hindisprecher setzen ihn davor: “ispoons”."
+				],
+				[
+					"Schwere Konsonanten",
+					"Stark zurückgebogenes T und D, und lang gehaltene Konsonanten."
+				]
+			]
+		],
+		"gujarati": [
+			"Eine behauchte Stimme, Z Richtung J und F als behauchtes P.",
+			[
+				[
+					"Z wird zu J",
+					"“please” als “pleej”, “cheese” als “cheej”."
+				],
+				[
+					"F als PH",
+					"“five” als “phive”, “fresh” als “phresh”."
+				],
+				[
+					"Behauchte Stimme",
+					"Ein weicher, murmelnder Klang auf vielen Vokalen."
+				]
+			]
+		],
+		"dravidian": [
+			"Tamil, Telugu, Malayalam, Kannada: Sogar L und N werden zurückgebogen, und das Tempo ist schnell und gleichmäßig.",
+			[
+				[
+					"Zurückgebogenes L und N",
+					"Auch L und N werden mit zurückgebogener Zunge gebildet."
+				],
+				[
+					"Ein zusätzliches “u”",
+					"Ein kurzes “u” folgt einem Endkonsonanten: “and-u”, “big-u”, “Bob-u”."
+				],
+				[
+					"Ein “y” oder “w” gleitet hinein",
+					"Ein Wort, das mit einem Vokal beginnt, kann einen Gleitlaut bekommen: “ask” und “and” mit einem leichten “y”, “also” mit einem leichten “w”."
+				],
+				[
+					"Schnell und gleichmäßig",
+					"Schnelle, abgehackte Silben gleicher Länge."
+				]
+			]
+		],
+		"pashto": [
+			"Afghanistan und Nordwest-Pakistan: F als P, mit zurückgebogenem T und D.",
+			[
+				[
+					"F wird zu P",
+					"“five” als “pive”, “fresh” als “presh”, “frog” als “prog”."
+				],
+				[
+					"Zurückgebogenes T und D",
+					"T und D werden mit zurückgebogener Zungenspitze gebildet, wie im Hindi."
+				],
+				[
+					"TH als T und D",
+					"“things” als “tings”."
+				]
+			]
+		],
+		"east-asian": [
+			"Chinesisch, Japanisch, Koreanisch: Silben, eine nach der anderen. L und R trennen die drei.",
+			[
+				[
+					"Silbe für Silbe",
+					"Jede Silbe hat ähnliche Länge und ihre eigene Tonhöhe, und die Wörter fließen nicht ineinander."
+				],
+				[
+					"L und R",
+					"Jede Sprache geht anders mit L und R um, deshalb sind “Stella”, “red”, “bring” und “call” die Wörter zum Vergleichen."
+				],
+				[
+					"Schwache Enden",
+					"Konsonanten am Wortende werden weggelassen, abgeschnitten oder bekommen einen Vokal."
+				]
+			]
+		],
+		"chinese": [
+			"Tonale, abgehackte Silben, mit weggelassenen Enden und TH als S.",
+			[
+				[
+					"Enden fallen weg",
+					"Endkonsonanten verschwinden oder werden schwach: “big” als “bi”, “frog” als “fro”, “need” als “nee”, “and” als “an”."
+				],
+				[
+					"TH als S und Z",
+					"“things” als “sings”, “thick” als “sick”, “three” als “sree”, “these” als “zeez”."
+				],
+				[
+					"Das End-L wird zu “o”",
+					"“call” als “caw”, “small” als “smaw”, “will” als “wiw”."
+				],
+				[
+					"Ein Ton auf jeder Silbe",
+					"Jede Silbe trägt ihre eigene Tonhöhe, das gibt eine abgehackte, gestufte Linie."
+				]
+			]
+		],
+		"mandarin": [
+			"Weggelassene Enden, TH als S, V als W, und im Norden ein stark zurückgebogenes R.",
+			[
+				[
+					"V wird zu W",
+					"“five” endet auf W oder auf gar nichts: “fi-w”."
+				],
+				[
+					"Ein zurückgebogenes R nach Vokalen",
+					"Sprecher aus dem Norden haben ihr eigenes R, deshalb sind “her”, “store” und “brother” stark zurückgebogen."
+				],
+				[
+					"N und NG tauschen",
+					"“things” als “thins”, “bring” als “brin”."
+				],
+				[
+					"N und L tauschen",
+					"Sprecher aus dem Süden und der Mitte sagen “need” als “leed” und “snow” als “slow”."
+				],
+				[
+					"A Richtung E",
+					"“snack” als “snek”, “bags” als “begs”."
+				]
+			]
+		],
+		"mandarin-mainland": [
+			"Ein zurückgebogenes R und klare SH, CH und S.",
+			[
+				[
+					"Zurückgebogenes R",
+					"“her”, “store” und “brother” enden auf einem schweren R, am meisten in Peking und im Norden."
+				],
+				[
+					"SH und S bleiben getrennt",
+					"“she” und “fresh” haben ein klares SH; “six” und “snow” ein klares S."
+				]
+			]
+		],
+		"mandarin-taiwan": [
+			"Kein zurückgebogenes R, SH flach zu S, und eine leichtere, weichere Linie.",
+			[
+				[
+					"Kein R nach Vokalen",
+					"“her”, “store” und “brother” enden ohne R."
+				],
+				[
+					"SH wird zu S",
+					"“she” als “see”, “fresh” als “fres”, “station” als “stasion”."
+				],
+				[
+					"F Richtung HW",
+					"Wer zu Hause Taiwanisch (Hokkien) spricht, sagt “five” vielleicht als “hwive”."
+				],
+				[
+					"Eine weichere Melodie",
+					"Leichter und sanfter als im Norden des Festlands."
+				]
+			]
+		],
+		"cantonese": [
+			"Kurz abgeschnittene Enden, R als L oder W, N als L und britisch geprägte Vokale.",
+			[
+				[
+					"Abgeschnittene Enden",
+					"Ein P, T oder K am Ende wird ohne Lösen abgeschnitten: “thick”, “snack”, “big”, “meet” und “red” stoppen abrupt."
+				],
+				[
+					"R wird zu L oder W",
+					"“red” als “wed”, “bring” als “bling”, “fresh” als “flesh”, “frog” als “fog”, “train” als “chain”."
+				],
+				[
+					"N wird zu L",
+					"“need” als “leed”, “snow” als “slow”, “snake” als “slake”."
+				],
+				[
+					"TH als F und D",
+					"“things” als “fings”, “three” als “free”, “thick” als “fick”."
+				],
+				[
+					"Z als S, SH als S",
+					"“please” und “cheese” enden auf S; “she” als “see”."
+				],
+				[
+					"Kein R nach Vokalen",
+					"Das Englisch Hongkongs folgt dem britischen: “her” und “store” haben kein R, und “ask” ist “ahsk”."
+				]
+			]
+		],
+		"japanese": [
+			"L und R zu einem Antippen verschmolzen, ein Vokal nach jedem Konsonanten und eine flache, gleichmäßige Linie.",
+			[
+				[
+					"L und R sind ein Antippen",
+					"“Stella” als “Sutera”, “please” als “purizu”, “blue” als “buru”, “call” als “koru”."
+				],
+				[
+					"Ein Vokal nach jedem Konsonanten",
+					"“snack” als “su-na-kku”, “big” als “bi-ggu”, “frog” als “fu-ro-ggu”, “and” als “an-do”."
+				],
+				[
+					"TH als S und Z",
+					"“things” als “sings”, “thick” als “sick”, “these” als “zeez”, “brother” als “buraza”."
+				],
+				[
+					"V wird zu B, F wird geblasen",
+					"“five” als “faibu”, mit einem weichen F, das durch beide Lippen geblasen wird."
+				],
+				[
+					"“si” wird zu “shi”",
+					"“six” als “shikkusu”."
+				],
+				[
+					"Flach und gleichmäßig",
+					"Gleiche Schläge mit kleinen Tonstufen und fast ohne Betonung."
+				]
+			]
+		],
+		"korean": [
+			"F als P, V als B, Z als J, und B, das am Wortanfang zu P wird.",
+			[
+				[
+					"F wird zu P, V wird zu B",
+					"“five” als “pibe”, “fresh” als “presh”, “frog” als “prog”, “for” als “por”."
+				],
+				[
+					"Z wird zu J",
+					"“please” als “pleej”, “cheese” als “cheej”, “these” als “deej”."
+				],
+				[
+					"B wird hart zu P",
+					"B, D und G am Wortanfang verlieren ihre Stimme: “Bob” Richtung “Pop”, “big” Richtung “pig”, “bags” Richtung “pags”."
+				],
+				[
+					"Ein zusätzliches “uh”",
+					"Ein kurzes “uh” folgt manchen Enden: “cheese-uh”, “snake-uh”, “fresh-ee”."
+				],
+				[
+					"Ein klares End-L",
+					"Ein L am Ende ist kräftig und hell: “call”, “small”, “will”. Zwischen Vokalen verschmelzen L und R zu einem Antippen."
+				],
+				[
+					"Flach, mit langer letzter Silbe",
+					"Gleichmäßige Silben und ein gedehntes Steigen oder Fallen am Ende jeder Phrase."
+				]
+			]
+		],
+		"mongolian": [
+			"Ein gerolltes R, ein hauchiges, zischendes L und die Betonung auf der ersten Silbe.",
+			[
+				[
+					"Ein zischendes L",
+					"Das L wird mit Luft gebildet, die an der Zunge vorbeiströmt, nah an “hl” oder “shl”."
+				],
+				[
+					"Gerolltes R",
+					"Ein festes Rollen, nach Vokalen gesprochen."
+				],
+				[
+					"Betonung auf der ersten Silbe",
+					"Betonung auf der ersten Silbe, spätere Vokale kurz abgeschnitten."
+				]
+			]
+		],
+		"southeast-asian": [
+			"Vietnamesisch, Thai, Philippinisch, Indonesisch: Wortenden gehen verloren, und jede Silbe ist kurz.",
+			[
+				[
+					"Fehlende Enden",
+					"Endkonsonanten, und vor allem Gruppen am Ende, fallen weg oder werden gekürzt: “six” als “sik”, “kids” als “kit”, “things” als “ting”."
+				],
+				[
+					"TH als T und D",
+					"“things” als “tings”, “these” als “dese”, “three” als “tree”."
+				],
+				[
+					"Kurze, getrennte Silben",
+					"Jede Silbe ist kurz und steht für sich."
+				]
+			]
+		],
+		"vietnamese": [
+			"Die Wortenden verschwinden, das End-L wird zu N, und jede Silbe hat ihren eigenen Ton.",
+			[
+				[
+					"Wortenden verschwinden",
+					"“six” als “sik”, “five” als “fi”, “please” als “plea”, “kids” als “kit”, “snake” als “sney”."
+				],
+				[
+					"Das End-L wird zu N",
+					"“call” als “cawn”, “small” als “smawn”, “will” als “win”."
+				],
+				[
+					"P am Anfang Richtung B",
+					"Das Vietnamesische hat kein P am Wortanfang: “please” als “blease”, “peas” als “bea”."
+				],
+				[
+					"TR als CH",
+					"“train” als “chain”, “three” als “chee”."
+				],
+				[
+					"Ein Ton auf jeder Silbe",
+					"Kurze, abgehackte Silben, jede mit eigener Tonhöhe, und keine Verbindung zwischen den Wörtern."
+				]
+			]
+		],
+		"thai": [
+			"R als L, Enden auf P, T, K oder N reduziert, “sa-” vor S-Gruppen und die Betonung auf der letzten Silbe.",
+			[
+				[
+					"R wird zu L oder fällt weg",
+					"“red” als “led”, “bring” als “bing”, “fresh” als “fet”, “three” als “tee”, “frog” als “fog”, “blue” als “boo”."
+				],
+				[
+					"Reduzierte Enden",
+					"Nur wenige Laute können ein Thai-Wort beenden: “call” als “cawn”, “fresh” als “fret”, “cheese” als “cheet”, “bags” als “bak”."
+				],
+				[
+					"“sa-poon”",
+					"Ein Vokal nach dem S: “sa-poon”, “sa-now”, “sa-tella”, “sa-nack”, “sa-mall”."
+				],
+				[
+					"SH wird zu CH",
+					"“she” als “chee”, “station” als “stay-chan”."
+				],
+				[
+					"Betonung auf der letzten Silbe",
+					"Die letzte Silbe jedes Wortes ist lang und trägt ein Steigen oder Fallen: “Stel-LA”, “plas-TIC”."
+				]
+			]
+		],
+		"filipino": [
+			"Ein R wie im Amerikanischen, aber getippt; F als P, V als B und offene “ah”-Vokale.",
+			[
+				[
+					"F als P, V als B",
+					"“five” als “pibe”, “fresh” als “presh”, “frog” als “prog”. Jüngere Sprecher vermeiden das oft."
+				],
+				[
+					"Getipptes R, immer gesprochen",
+					"Das R wird überall gesprochen wie im amerikanischen Englisch, aber getippt oder kurz gerollt."
+				],
+				[
+					"Offenes “ah”",
+					"“snack”, “bags”, “plastic” und “ask” haben ein weites “ah”: “snahk”, “bahgs”."
+				],
+				[
+					"TH als T und D",
+					"“things” als “tings”, “these” als “dese”, “brother” als “brader”."
+				],
+				[
+					"Z wird zu S",
+					"“please” als “pleass”, “cheese” als “chiss”."
+				],
+				[
+					"Knackig und gleichmäßig",
+					"Saubere, gleichmäßig getaktete Silben, ohne Hauch nach P, T und K."
+				]
+			]
+		],
+		"indonesian-malay": [
+			"Endverschlusslaute in der Kehle abgeschnitten, F und V Richtung P und ein gerolltes R.",
+			[
+				[
+					"Enden in der Kehle abgeschnitten",
+					"Ein P, T, K, B, D oder G am Ende wird zu einem Stopp in der Kehle: “big”, “snack”, “frog”, “Bob”, “red”."
+				],
+				[
+					"F und V Richtung P",
+					"“five” als “pife” oder “faif”."
+				],
+				[
+					"Gerolltes R",
+					"Indonesier rollen jedes R. Malaysier folgen oft dem britischen Englisch und lassen es nach Vokalen weg."
+				],
+				[
+					"SH als S, Z als S oder J",
+					"“she” als “see”, “please” als “pleass”."
+				],
+				[
+					"Gleichmäßig, mit langer letzter Silbe",
+					"Flache Betonung und eine gedehnte letzte Silbe."
+				]
+			]
+		],
+		"african": [
+			"West- und Ostafrika: wenige reine Vokale, TH als T und D, und jede Silbe mit vollem Gewicht.",
+			[
+				[
+					"Wenige reine Vokale",
+					"“her” als “heh” oder “ha”, “brother” als “broda”, “snake” mit gleichmäßigem “eh”, “snow” mit gleichmäßigem “oh”."
+				],
+				[
+					"TH als T und D",
+					"“things” als “tings”, “these” als “dese”, “three” als “tree”."
+				],
+				[
+					"Durchgehend volles Gewicht",
+					"Keine Silbe wird gequetscht, und die Tonhöhe bewegt sich in Stufen wie in einer Tonsprache."
+				]
+			]
+		],
+		"west-african": [
+			"Nigeria, Ghana, Sierra Leone: kein R nach Vokalen, offene “ah”-Vokale und eine gestufte, tonale Tonhöhe.",
+			[
+				[
+					"Kein R nach einem Vokal",
+					"“store” als “sto”, “for” als “fo”, “brother” als “broda”."
+				],
+				[
+					"Offenes “ah”",
+					"“snack”, “bags”, “ask” und “plastic” haben alle ein weites “ah”, und “six” klingt wie “seeks”."
+				],
+				[
+					"Gekürzte Gruppen am Ende",
+					"“kids” als “kid”, “things” als “ting”, “slabs” als “slab”."
+				],
+				[
+					"Gestufte, tonale Tonhöhe",
+					"Hohe und tiefe Töne wechseln von Silbe zu Silbe."
+				]
+			]
+		],
+		"ethiopian-eritrean": [
+			"Amharisch und Tigrinya: ein gerolltes R, ein Vokal in Gruppen und doppelte Konsonanten.",
+			[
+				[
+					"Gerolltes R, immer gesprochen",
+					"Ein klares Rollen, auch nach Vokalen. Sprecher aus West- und Ostafrika lassen dieses R meist weg."
+				],
+				[
+					"Ein Vokal in Gruppen",
+					"“spoons” als “sipoons” oder “ispoons”, “plastic” als “pilastic”, “three” als “tiree”."
+				],
+				[
+					"TH als S und Z, oder T und D",
+					"“these” als “zeez”, “things” als “sings”."
+				],
+				[
+					"Scharfe, knallende Konsonanten",
+					"P, T und K können mit einem harten Knall herauskommen, und Konsonanten in der Wortmitte werden lang gehalten."
+				]
+			]
+		],
+		"east-african": [
+			"Kenia, Uganda, Tansania: fünf reine Vokale, L und R, die tauschen, und ein ruhiges, gleichmäßiges Tempo.",
+			[
+				[
+					"Fünf reine Vokale",
+					"“her” als “ha”, “brother” als “bratha”, “six” als “seeks”, “call” als “col”."
+				],
+				[
+					"L und R tauschen",
+					"Sprecher des Kikuyu und anderer Bantusprachen sagen vielleicht “red” als “led”, “please” als “prease”, “frog” als “flog”."
+				],
+				[
+					"Ein zusätzlicher Vokal",
+					"Ein kleiner Vokal nach einem Endkonsonanten: “big-i”, “and-i”."
+				],
+				[
+					"SH und S tauschen",
+					"“she” als “see”, “fresh” als “fres”, oder “cheese” als “sheese”."
+				],
+				[
+					"Ruhig und gleichmäßig",
+					"Ein gemessenes Tempo mit der Betonung auf der vorletzten Silbe."
+				]
+			]
+		]
+	},
+	"tips": {
+		"australian|new-zealand": "Hör auf “six” und “kids”. Gespanntes “seex” ist australisch; “sux” und “kuds” sind neuseeländisch. Dann “red”: “rid” ist neuseeländisch.",
+		"american|canadian": "Geh zum A. Kanadisches “plastic” und “ask” öffnen sich Richtung “ah”, und “bags” steigt zu “baygs”. Dieser Absatz hat kein “about”, also bleiben dir nur die Vokale.",
+		"north-american|irish": "Beide sprechen jedes R. Irisches “things” und “three” beginnen mit einem T an den Zähnen, und “snow” und “snake” haben kein Gleiten.",
+		"north-american|scottish": "Beide sprechen jedes R, aber das schottische R ist getippt oder gerollt, und “snow” und “go” sind ein knappes “oh”.",
+		"english-england|australian": "Keiner hat ein R nach Vokalen. Australisches “snake” öffnet sich zu “snike” und “five” zu “foive”, und Aussagen steigen am Ende.",
+		"scottish|irish": "Das schottische R ist getippt und hart, und die Vokale sind kurz und knapp. Das irische R ist glatt, und TH wird zu T: “tings”, “tree”.",
+		"scottish|northern-irish": "Nordirische Aussagen steigen am Ende, und das R ist zurückgebogen, nicht getippt. “snake” bricht zu “snee-uk”.",
+		"irish|northern-irish": "Nordirisch steigt am Ende von Aussagen und behält ein echtes TH. In der Republik wird TH zu T und D.",
+		"england-south|england-north": "Zwei Wörter entscheiden. “ask”: langes “ahsk” ist der Süden, kurzes, flaches “ask” der Norden. “brother”: offenes “uh” ist der Süden, der Vokal von “put” der Norden.",
+		"english-england|south-african": "Südafrikanisches “with” und “will” sinken Richtung “wuth” und “wull”, “red” steigt Richtung “rid”, und “ask” hat ein sehr tiefes “ah”.",
+		"us-south|us-midwest": "“five” ist der Test: “fahv” ist der Süden. Ein gehobenes “snee-ack” für “snack” deutet auf die Großen Seen.",
+		"us-new-england|us-new-york": "Beide lassen vielleicht das R weg. New York hebt “call” und “small” zu einem engen “caw-ul”; Boston öffnet “Bob” Richtung “Bawb” und hält “call” tiefer.",
+		"us-west|us-midwest": "Hör auf ein gehobenes A in “snack” und “ask” (Große Seen) oder ein langes, gleichmäßiges “oh” in “snow” (oberer Mittlerer Westen). Ist keins davon da, denk an den Westen.",
+		"spanish|portuguese": "Spanisch setzt einen Vokal davor: “eStella”, “espoons”. Portugiesisch hängt einen hinten an: “biggy”, “froggy”, und macht das End-L zu W: “caw” für “call”.",
+		"spanish|italian": "Spanisch setzt einen Vokal vor S-Gruppen (“eStella”) und hat kein Z. Italienisch hängt einen nach Endkonsonanten an (“big-a”) und lässt das H weg.",
+		"spanish|french": "Das R entscheidet: an der Zungenspitze getippt ist Spanisch, in der Kehle gegurgelt ist Französisch. Französisch lässt auch das H weg und sagt “ze” für “the”.",
+		"french|italian": "Beide lassen das H weg. Das französische R sitzt in der Kehle, und TH wird zu Z und S; das italienische R ist gerollt, TH wird zu T und D, und nach “big” und “frog” hängt ein Vokal.",
+		"italian|portuguese": "Beide hängen am Ende einen Vokal an. Portugiesisch macht aus “meet” ein “meechy” und aus “call” ein “caw” und summt seine Vokale durch die Nase.",
+		"italian|romanian": "Rumänisch behält ein kräftiges H in “her” und hängt nach “big” oder “frog” keinen Vokal an.",
+		"spanish|romanian": "Kein “eStella” im Rumänischen, und das Z klappt: “please” und “cheese” summen am Ende.",
+		"german|dutch": "TH: Deutsch sagt S und Z (“sings”, “zeez”), Niederländisch T und D (“tings”, “dese”). W: ein hartes V im Deutschen, weicher im Niederländischen. Das niederländische S ist matschig.",
+		"german|scandinavian": "Die skandinavische Tonhöhe hüpft auf und ab, und “cheese” neigt zu “sheese”. Deutsch ist flacher, mit “ve vill” und einem Kehlkopf-R.",
+		"dutch|scandinavian": "Niederländisch hat das matschige S und harte Enden (“backs” für “bags”). Skandinavisch hat die singende Tonhöhe.",
+		"dutch-netherlands|dutch-belgium": "Das R am Ende von “her” und “store”: dick und amerikanisch klingend in den Niederlanden, getippt in Flandern.",
+		"russian|polish": "Das russische H ist “kh” (“kher”), das L schwer und dunkel, und ein “y” schlüpft in “need”. Polnisch hat ein helles L und eine feste Betonung auf der Vorletzten.",
+		"russian|serbo-croatian": "Russisch macht Enden hart (“backs” für “bags”) und Konsonanten weich (“nyeed”). Serbisch und Kroatisch halten Enden stimmhaft und Konsonanten hart.",
+		"russian|bulgarian": "Bulgarisch hat wenig vom russischen “y” in “need” und “meet”, und ein volles, dunkles “uh” in den kleinen Wörtern.",
+		"bulgarian|macedonian": "Bulgarisch lässt unbetonte Vokale zu “uh” verschwimmen. Mazedonisch hält jeden Vokal klar und zieht die Betonung zum Wortanfang.",
+		"arabic|persian": "P und V. Arabisch: “blease”, “fife”. Persisch hat beide Laute, macht aber W zu V (“ve vill”) und sagt “eStella”.",
+		"arabic|turkish": "Arabisch macht P zu B und V zu F. Türkisch behält sie, macht W zu V und Enden hart: “Bop” für “Bob”.",
+		"persian|turkish": "Wohin der zusätzliche Vokal kommt. Persisch setzt ihn davor (“eStella”, “espoons”); Türkisch schiebt ihn hinein (“Sitella”, “sipoons”). Türkisch macht außerdem Enden hart.",
+		"arabic|hebrew": "Das R: im Arabischen an der Zungenspitze gerollt, im Hebräischen in der Kehle. Hebräisch hat kein Problem mit P.",
+		"hindi-urdu|bengali": "Im Bengalischen wird S zu SH (“shix”) und F zu einem behauchten P (“phibe”). Hindi behält S und F und biegt T und D stärker zurück.",
+		"hindi-urdu|dravidian": "Südindisch ist schneller und biegt auch L und N zurück. Hör auf ein “u” nach “and” und “big”.",
+		"hindi-urdu|punjabi": "Die Tonhöhe im Panjabi hüpft scharf, und der zusätzliche Vokal kommt nach dem S: “sapoons” gegen Hindi “ispoons”.",
+		"hindi-urdu|nepali": "Nepali macht SH flach zu S (“see” für “she”, “fres” für “fresh”) und ist gleichmäßiger in der Tonhöhe.",
+		"south-asian|middle-eastern": "T und D. Zurückgebogen und hohl ist südasiatisch. Sind T und D schlicht, aber das R hart gerollt oder P wird zu B, denk an den Nahen Osten.",
+		"mandarin|cantonese": "Kantonesisch schneidet Enden abrupt ab (“thick”, “snack”), macht R zu L oder W und N zu L und hat kein R nach Vokalen. Nördliches Mandarin biegt ein schweres R in “her”.",
+		"mandarin|japanese": "Japanisch setzt nach jedem Konsonanten einen Vokal (“su-na-kku”) und verschmilzt L und R zu einem Antippen. Mandarin lässt Enden weg, statt etwas anzuhängen.",
+		"mandarin|korean": "F und Z. Koreanisch: “pibe” für “five”, “cheej” für “cheese”, und “Bob” beginnt wie “Pop”. Mandarin behält das F und macht TH zu S.",
+		"japanese|korean": "Japanisch: L und R sind ein Antippen, und überall werden Vokale angehängt (“fu-ro-ggu”). Koreanisch: F wird zu P, Z wird zu J, und das End-L ist klar.",
+		"chinese|vietnamese": "Vietnamesisch verliert noch mehr Enden (“fi” für “five”, “plea” für “please”) und macht das End-L zu N: “cawn” für “call”.",
+		"mandarin-mainland|mandarin-taiwan": "Das R nach Vokalen: schwer und zurückgebogen auf dem Festland, fehlend in Taiwan. Taiwan macht außerdem SH flach zu S: “see” für “she”.",
+		"vietnamese|thai": "Thai macht R zu L (“led” für “red”), setzt “sa-” vor S-Gruppen und betont die letzte Silbe. Vietnamesisch lässt einfach die Enden weg.",
+		"filipino|vietnamese": "Philippinisch behält seine Enden, spricht jedes R getippt und sagt vielleicht “pibe” für “five”. Im Vietnamesischen gehen die Enden verloren.",
+		"filipino|indonesian-malay": "Philippinisch hat ein offenes “ah” in “snack” und “bags”. Indonesisch schneidet “big” und “frog” mit einem Stopp in der Kehle ab.",
+		"thai|indonesian-malay": "Das R im Thai wird zu L, und die letzte Silbe ist lang und betont. Das indonesische R ist gerollt.",
+		"west-african|east-african": "Ostafrikanisch ist ruhiger, tauscht vielleicht L und R (“led” für “red”) und hängt nach “big” einen Vokal an. Westafrikanisch hat eine gestufte, tonale Tonhöhe.",
+		"west-african|ethiopian-eritrean": "Das R nach Vokalen: fehlt in Westafrika (“sto” für “store”), gerollt in Äthiopien. Äthiopische Sprecher brechen außerdem Gruppen auf: “sipoons”.",
+		"arabic-gulf|arabic-levant": "TH: Sprecher vom Golf behalten es. Sprecher aus den Städten des Libanon, Syriens und Jordaniens sagen “sings” und “zeez”.",
+		"spanish-spain|spanish-latam": "TH und S. Spanien: ein gutes TH in “things” und ein dickes, matschiges S. Lateinamerika: “tings” oder “sings” und ein leichtes S.",
+		"french-france|french-canada": "TH: “ze” und “sings” in Frankreich, “de” und “tings” in Québec.",
+		"romance|slavic": "W und H. Slawische Sprecher sagen “ve vill” und ein raues H; romanische behalten das W und schwächen das H. Slawische Enden werden hart: “backs” für “bags”.",
+		"germanic|slavic": "Beide machen Enden hart und sagen V für W. Das slawische R ist gerollt, und kurzes I wird zu “ee” (“seeks”). Der germanische Rhythmus liegt näher am Englischen.",
+		"romance|middle-eastern": "Hör auf Kehllaute und ein hart gerolltes R (Naher Osten) gegen klare Vokale und weiche P, T, K (romanisch). “blease” für “please” ist arabisch.",
+		"east-asian|southeast-asian": "Beide verlieren Enden. Südostasiatisch verliert mehr davon und kürzt jede Silbe stärker; Japanisch und Koreanisch hängen stattdessen Vokale an.",
+		"east-asian|south-asian": "Südasiatisch behält seine Enden, biegt T und D zurück und rollt in einem Singsang dahin. Ostasiatisch ist abgehackter und lässt die Enden weg oder verändert sie."
+	}
+}

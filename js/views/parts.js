@@ -1,3 +1,4 @@
+// @ts-check
 /* Pieces several views share: the play button, the paragraph, the list of cues, meters. */
 import { h, svg } from '../dom.js';
 import { PASSAGE, wordKey } from '../../data/passage.js';
@@ -23,7 +24,7 @@ export function playButton(key, { label = t('play_recording') } = {}) {
 
 /** A small labelled play button: [▶ Hear it again] */
 export function playPill(key, text) {
-	return h('button', { class: 'pill', type: 'button', 'data-act': 'play', 'data-arg': key },
+	return h('button', { class: 'apill', type: 'button', 'data-act': 'play', 'data-arg': key },
 		h('span', { class: 'play small', 'data-play': key, 'data-status': 'idle', 'aria-hidden': 'true' }, ringIcons()),
 		text,
 	);

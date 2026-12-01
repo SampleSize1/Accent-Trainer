@@ -4,7 +4,6 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#0a0f14">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
-<link rel="canonical" href="https://samplesize1.com/tools/accent-trainer/">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Accent Trainer">
 <meta property="og:description" content="Train your ear to tell accents of English apart: 2,800 real voices and 70 accents, all reading the same paragraph. Learn, compare, practise and test. Free, by SampleSize_1.">
@@ -16,7 +15,8 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..800&family=IBM+Plex+Mono:wght@400;500;600&display=swap">
-<link rel="stylesheet" href="accent-trainer.css">
+<link rel="stylesheet" href="./shell/shell.css">
+<link rel="stylesheet" href="style.css">
 <!-- Languages for the tools on this site (picking one, the menu, saving the choice) -->
 <script src="language.js"></script>
 
@@ -31,20 +31,10 @@
           <path d="M864 733L1092 698V1320H964V823L864 840Z"></path>
         </svg>
       </a>
-      <div class="mark">ACCENT <span>TRAINER</span></div>
-      <span class="beta">Beta</span>
+      <div class="mark">ACCENT <span>TRAINER</span> <i class="beta" title="Still being tested: tell me what breaks">Beta</i></div>
     </div>
     <div class="sub" data-i18n="sub">Train your ear to tell accents apart</div>
   </div>
-
-  <nav class="modes" aria-label="Mode" data-i18n-aria="modes_aria">
-    <div class="seg" id="modeSeg">
-      <button type="button" data-act="mode" data-arg="learn" data-i18n="mode.learn">Learn</button>
-      <button type="button" data-act="mode" data-arg="practice" data-i18n="mode.practice">Practice</button>
-      <button type="button" data-act="mode" data-arg="test" data-i18n="mode.test">Test</button>
-      <button type="button" data-act="mode" data-arg="progress" data-i18n="mode.progress">Progress</button>
-    </div>
-  </nav>
 
   <div class="stats" id="stats">
     <div class="stat"><small data-i18n="stat_acc">Accuracy</small><b id="sAcc">–</b></div>
@@ -56,7 +46,7 @@
 
   <main class="stage" id="stage" tabindex="-1">
     <!-- Shown until the script has started; replaced by the first view. -->
-    <section class="card start">
+    <section class="acard start">
       <h1 data-i18n-boot="tool_name">Accent Trainer</h1>
       <p id="bootMsg" data-i18n-boot="loading">Loading the accents…</p>
       <noscript><p>This tool needs JavaScript to play recordings and keep score.</p></noscript>
@@ -64,18 +54,34 @@
   </main>
 
   <aside class="panel" id="panel" aria-label="Settings" data-i18n-aria="settings">
-  <button class="btn close-sheet" type="button" data-act="sheet" data-arg="" data-i18n="done">Done</button>
-  <section id="langBox" hidden>
-    <h3 class="label"><label for="langSel" data-i18n="lang_title">Language</label></h3>
-    <span class="lang-pick">
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.6 2.7 2.6 15.3 0 18M12 3c-2.6 2.7-2.6 15.3 0 18"/></svg>
-      <select id="langSel"></select>
-    </span>
-    <p class="hint" id="langNote" hidden></p>
-  </section>
-  <!-- the settings, drawn by js/views/chrome.js -->
-  <div id="panelBody" style="display:contents"></div>
-</aside>
+    <button class="btn close-sheet" type="button" data-act="sheet" data-arg="" data-i18n="done">Done</button>
+    <!-- The same rows in every mode, so nothing moves. What each row does is behind its "i". -->
+    <section id="langBox" hidden>
+      <div class="sec-h"><h3><label for="langSel" data-i18n="lang_title">Language</label></h3></div>
+      <span class="lang-pick">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.6 2.7 2.6 15.3 0 18M12 3c-2.6 2.7-2.6 15.3 0 18"/></svg>
+        <select id="langSel"></select>
+      </span>
+      <p class="hint" id="langNote" style="margin-top:7px" hidden></p>
+    </section>
+    <!-- Explore / Learn / Test: the course's modes learn, practice and test (in the code, the address and saved data) -->
+    <section>
+      <div class="sec-h"><h3 data-i18n="shell.mode">Mode</h3><button class="help" type="button" data-help="mode" aria-label="What this does" data-i18n-aria="shell.help_aria">i</button></div>
+      <div class="seg" id="modeSeg">
+        <button type="button" data-act="mode" data-arg="learn" data-v="study" data-i18n="shell.mode_study">Explore</button>
+        <button type="button" data-act="mode" data-arg="practice" data-v="practice" data-i18n="shell.mode_practice">Learn</button>
+        <button type="button" data-act="mode" data-arg="test" data-v="test" data-i18n="shell.mode_test">Test</button>
+      </div>
+    </section>
+    <!-- the settings and this set, drawn by js/views/chrome.js -->
+    <div id="panelBody" style="display:contents"></div>
+    <div class="panel-foot">
+      <button class="linkbtn" id="prefsBtn" type="button" data-i18n="shell.prefs">Preferences</button>
+      <button class="linkbtn wide-only" id="keysBtn" type="button" data-i18n="shell.keys">Keys</button>
+      <button class="linkbtn" id="progressBtn" type="button" data-act="mode" data-arg="progress" data-i18n="mode.progress">Progress</button>
+    </div>
+    <p class="credit" data-i18n-html="credit">Recordings: <a data-i18n-link="archive" href="https://accent.gmu.edu/" target="_blank" rel="noopener">Speech Accent Archive</a>, Steven H. Weinberger, George Mason University, <a data-i18n-link="licence" href="https://creativecommons.org/licenses/by-nc-sa/4.0/" target="_blank" rel="noopener">CC BY-NC-SA 4.0</a>. Everyone reads the same paragraph. Made by @samplesize_1.</p>
+  </aside>
 
   <div class="dock" id="dock">
     <button class="btn" type="button" data-act="sheet" data-arg="rail" data-i18n="course">Course</button>
@@ -89,11 +95,38 @@
 
 <script>
   /* The language (/js/language.js): a ?lang= link, then the one picked in this tool before, then the one picked last on
-     the site, then the browser's, then English. English only so far: to add one, see tools-src/accent-trainer/README.md. */
+     the site, then the browser's, then English. The interface is in 21 languages; the accents' names, notes and tips stay English (see tools-src/accent-trainer/README.md). */
   SiteLanguage.start({
     tool: 'accent-trainer',
-    langs: ['en'],
-    boot: { en: { tool_name: 'Accent Trainer', loading: 'Loading the accents…', start_fail: 'The tool could not start. Reload the page; if that does not help, try a current version of Chrome, Edge, Firefox or Safari.' } },
+    langs: ['en', 'de', 'es', 'fr', 'it', 'nl', 'pt', 'pl', 'ru', 'uk', 'ja', 'ko', 'zh', 'zht', 'tr', 'vi', 'id', 'sv', 'el', 'hu', 'hi', 'ar', 'fa', 'he', 'bn', 'ur'],
+    boot: {
+      en: { tool_name: 'Accent Trainer', loading: 'Loading the accents…', start_fail: 'The tool could not start. Reload the page; if that does not help, try a current version of Chrome, Edge, Firefox or Safari.' },
+      de: {"tool_name": "Accent Trainer", "loading": "Die Akzente laden …", "start_fail": "Das Tool konnte nicht starten. Lade die Seite neu; wenn das nicht hilft, versuch es mit einer aktuellen Version von Chrome, Edge, Firefox oder Safari."},
+      es: {"tool_name": "Accent Trainer", "loading": "Cargando los acentos…", "start_fail": "La herramienta no pudo arrancar. Recarga la página; si no sirve, prueba una versión actual de Chrome, Edge, Firefox o Safari."},
+      fr: {"tool_name": "Accent Trainer", "loading": "Chargement des accents…", "start_fail": "L’outil n’a pas pu démarrer. Recharge la page ; si ça ne suffit pas, essaie une version récente de Chrome, Edge, Firefox ou Safari."},
+      it: {"tool_name": "Accent Trainer", "loading": "Caricamento degli accenti…", "start_fail": "Lo strumento non è riuscito ad avviarsi. Ricarica la pagina; se non basta, prova una versione aggiornata di Chrome, Edge, Firefox o Safari."},
+      nl: {"tool_name": "Accent Trainer", "loading": "De accenten worden geladen…", "start_fail": "De tool kon niet starten. Laad de pagina opnieuw; helpt dat niet, probeer dan een recente versie van Chrome, Edge, Firefox of Safari."},
+      pt: {"tool_name": "Accent Trainer", "loading": "Carregando os sotaques…", "start_fail": "A ferramenta não conseguiu iniciar. Recarregue a página; se não resolver, tente uma versão atual do Chrome, Edge, Firefox ou Safari."},
+      pl: {"tool_name": "Accent Trainer", "loading": "Wczytywanie akcentów…", "start_fail": "Narzędzie nie mogło się uruchomić. Przeładuj stronę; jeśli to nie pomoże, spróbuj aktualnej wersji Chrome, Edge, Firefoksa albo Safari."},
+      ru: {"tool_name": "Accent Trainer", "loading": "Загрузка акцентов…", "start_fail": "Инструмент не смог запуститься. Перезагрузите страницу; если это не поможет, попробуйте актуальную версию Chrome, Edge, Firefox или Safari."},
+      uk: {"tool_name": "Accent Trainer", "loading": "Завантаження акцентів…", "start_fail": "Інструмент не зміг запуститися. Перезавантажте сторінку; якщо це не допоможе, спробуйте актуальну версію Chrome, Edge, Firefox або Safari."},
+      ja: {"tool_name": "Accent Trainer", "loading": "アクセントを読み込み中…", "start_fail": "ツールを起動できませんでした。ページを再読み込みしてください。それでもだめなら、最新版の Chrome、Edge、Firefox、Safari をお試しください。"},
+      ko: {"tool_name": "Accent Trainer", "loading": "억양을 불러오는 중…", "start_fail": "도구를 시작하지 못했어요. 페이지를 새로 고치세요. 그래도 안 되면 최신 버전의 Chrome, Edge, Firefox, Safari를 써 보세요."},
+      zh: {"tool_name": "Accent Trainer", "loading": "正在加载口音…", "start_fail": "工具无法启动。请重新加载页面；如果还不行，请试试最新版的 Chrome、Edge、Firefox 或 Safari。"},
+      zht: {"tool_name": "Accent Trainer", "loading": "正在載入口音…", "start_fail": "工具無法啟動。請重新載入頁面；如果還不行，請試試最新版的 Chrome、Edge、Firefox 或 Safari。"},
+      tr: {"tool_name": "Accent Trainer", "loading": "Aksanlar yükleniyor…", "start_fail": "Araç başlatılamadı. Sayfayı yeniden yükleyin; işe yaramazsa Chrome, Edge, Firefox ya da Safari’nin güncel bir sürümünü deneyin."},
+      vi: {"tool_name": "Accent Trainer", "loading": "Đang tải các giọng…", "start_fail": "Công cụ không khởi động được. Hãy tải lại trang; nếu vẫn không được, thử phiên bản mới của Chrome, Edge, Firefox hoặc Safari."},
+      id: {"tool_name": "Accent Trainer", "loading": "Memuat aksen…", "start_fail": "Alat ini tidak bisa dimulai. Muat ulang halaman; kalau tidak membantu, coba versi terbaru Chrome, Edge, Firefox, atau Safari."},
+      sv: {"tool_name": "Accent Trainer", "loading": "Laddar accenterna…", "start_fail": "Verktyget kunde inte starta. Ladda om sidan; om det inte hjälper, prova en aktuell version av Chrome, Edge, Firefox eller Safari."},
+      el: {"tool_name": "Accent Trainer", "loading": "Φόρτωση των προφορών…", "start_fail": "Το εργαλείο δεν μπόρεσε να ξεκινήσει. Φορτώστε ξανά τη σελίδα· αν δεν βοηθήσει, δοκιμάστε μια πρόσφατη έκδοση του Chrome, του Edge, του Firefox ή του Safari."},
+      hu: {"tool_name": "Accent Trainer", "loading": "Az akcentusok betöltése…", "start_fail": "Az eszköz nem tudott elindulni. Töltsd újra az oldalt; ha nem segít, próbáld a Chrome, az Edge, a Firefox vagy a Safari egy friss változatával."},
+      hi: {"tool_name": "Accent Trainer", "loading": "लहजे लोड हो रहे हैं…", "start_fail": "टूल शुरू नहीं हो सका। पेज दोबारा लोड करें; अगर इससे मदद न मिले, तो Chrome, Edge, Firefox या Safari का नया संस्करण आज़माएँ।"},
+      ar: {"tool_name": "Accent Trainer", "loading": "جارٍ تحميل اللهجات…", "start_fail": "تعذّر تشغيل الأداة. أعد تحميل الصفحة؛ وإن لم ينفع ذلك، جرّب إصدارًا حديثًا من Chrome أو Edge أو Firefox أو Safari."},
+      fa: {"tool_name": "Accent Trainer", "loading": "در حال بارگذاری لهجه‌ها…", "start_fail": "ابزار راه‌اندازی نشد. صفحه را دوباره بارگذاری کنید؛ اگر فایده نداشت، نسخهٔ تازه‌ای از Chrome، Edge، Firefox یا Safari را امتحان کنید."},
+      he: {"tool_name": "Accent Trainer", "loading": "טוען את המבטאים…", "start_fail": "לא ניתן היה להפעיל את הכלי. טענו מחדש את הדף; אם זה לא עוזר, נסו גרסה עדכנית של Chrome,‏ Edge,‏ Firefox או Safari."},
+      bn: {"tool_name": "Accent Trainer", "loading": "উচ্চারণগুলো লোড হচ্ছে…", "start_fail": "টুলটি চালু করা যায়নি। পাতাটি রিলোড করুন; তাতে কাজ না হলে Chrome, Edge, Firefox বা Safari-র সাম্প্রতিক সংস্করণ চেষ্টা করুন।"},
+      ur: {"tool_name": "Accent Trainer", "loading": "لہجے لوڈ ہو رہے ہیں…", "start_fail": "ٹول شروع نہیں ہو سکا۔ صفحہ ری لوڈ کریں؛ اگر اس سے فرق نہ پڑے تو Chrome، Edge، Firefox یا Safari کا تازہ ورژن آزمائیں۔"},
+    },
   });
 </script>
 <!-- Saved progress (scores, settings) for the tools on this site: stays in this browser -->

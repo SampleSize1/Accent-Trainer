@@ -1,3 +1,4 @@
+// @ts-check
 /* The tool's content, joined up: the accent tree, the voices, and the sets that can be played.
  * Views ask this for what they need; nothing here touches the page.
  */

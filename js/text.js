@@ -1,3 +1,4 @@
+// @ts-check
 // Every word the Accent Trainer's code shows, in English. Other languages would be ../lang/<code>.json, listed in the
 // page's SiteLanguage.start (/js/language.js picks the language and looks words up, as in every tool).
 //
@@ -13,9 +14,6 @@ export const EN = {
 	home_aria: 'SampleSize_1 home page',
 	sub: 'Train your ear to tell accents apart',
 	modes_aria: 'Mode',
-	'mode.learn': 'Learn',
-	'mode.practice': 'Practice',
-	'mode.test': 'Test',
 	'mode.progress': 'Progress',
 	stat_acc: 'Accuracy',
 	stat_streak: 'Streak',
@@ -34,6 +32,8 @@ export const EN = {
 
 	/* ---------- settings (right) ---------- */
 	clip_length: 'Clip length',
+	'help.learn': 'Listen to each accent and see what gives it away. Put two side by side to hear the difference.',
+	'help.practice': 'Hear a voice and pick its accent. You see the answer each time, and the accents you miss come back more often.',
 	'clip.short': 'Short',
 	'clip.medium': 'Medium',
 	'clip.full': 'Full',
@@ -50,7 +50,7 @@ export const EN = {
 	autoplay_label: 'Play automatically',
 	autoplay_title: 'Start each recording as soon as its question appears',
 	this_set: 'This set',
-	open_in_learn: 'Open {name} in Learn',
+	open_in_learn: 'Open {name} in Explore',
 	dropped: {
 		one: '{names} is left out for now: the archive has fewer than {min} voices ({counts}).',
 		other: '{names} are left out for now: the archive has fewer than {min} voices ({counts}).',
@@ -86,7 +86,6 @@ export const EN = {
 	full_reading: 'Full reading',
 
 	/* ---------- Learn ---------- */
-	learn_eyebrow: 'Learn · {set}',
 	varieties: 'Varieties',
 	any_accent: 'Any accent',
 	compare_with: 'Compare with',
@@ -113,7 +112,6 @@ export const EN = {
 	need_two: 'Pick at least two accents to practise telling apart.',
 	need_voices: 'This set needs two accents with at least {min} voices each, and the recordings on hand do not cover that yet.',
 	pick_accents: 'Pick accents',
-	practice_eyebrow: 'Practice · {set}',
 	which_accent: 'Which accent is this?',
 	play_space: 'Play the recording (Space)',
 	listen_choose: 'Listen, then choose.',
@@ -126,7 +124,7 @@ export const EN = {
 	'fact.level': 'your level',
 	carry_on: 'Carry on practising',
 	start_practising: 'Start practising',
-	learn_first: 'Learn these accents first',
+	learn_first: 'Explore these accents first',
 	right_name: 'Right: {name}',
 	it_was: 'It was {name}',
 	hear_again: 'Hear it again (Space)',
@@ -148,9 +146,8 @@ export const EN = {
 	try_again: 'Try again',
 
 	/* ---------- Test ---------- */
-	test_eyebrow: 'Test · {set}',
 	test_lede: 'Voices you have never practised with, and no feedback until the end.',
-	test_intro: 'Each of {names} is asked {n} times. One voice in four is kept out of Practice for this, so the score shows whether you know the accent, not the people.',
+	test_intro: 'Each of {names} is asked {n} times. One voice in four is kept out of Learn for this, so the score shows whether you know the accent, not the people.',
 	'fact.questions': 'questions',
 	'fact.clip_length': 'clip length',
 	'fact.best': 'best so far',
@@ -159,13 +156,10 @@ export const EN = {
 	question_of: 'Question {i} of {n}',
 	end_test: 'End the test',
 	result_eyebrow: 'Test result · {set}',
-	your_best: 'Your best at this clip length.',
-	'fact.time': 'time',
 	'fact.guessing': 'by guessing',
-	borrowed: '{n} of the voices also appear in Practice, because one of these accents has few recordings.',
+	borrowed: '{n} of the voices also appear in Learn, because one of these accents has few recordings.',
 	th_accent: 'Accent',
 	th_right: 'Right',
-	take_again: 'Take it again',
 	practise_set: 'Practise this set',
 	missed: { '=1': 'The one you missed', other: 'The {n} you missed' },
 	play: 'Play',
@@ -199,7 +193,7 @@ export const EN = {
 	},
 	drill_pair: 'Drill this pair',
 	flagged: 'Flagged recordings',
-	flagged_text: 'These are left out of Learn, Practice and Test. Copy the list to remove them from the tool for everyone (it goes into the exclude file in the build folder).',
+	flagged_text: 'These are left out of Explore, Learn and Test. Copy the list to remove them from the tool for everyone (it goes into the exclude file in the build folder).',
 	put_back: 'Put back',
 	copy_list: 'Copy list',
 	start_over: 'Start over',

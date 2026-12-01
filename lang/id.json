@@ -1,0 +1,2186 @@
+{
+	"ui": {
+		"home_aria": "Beranda SampleSize_1",
+		"sub": "Latih telingamu membedakan aksen",
+		"modes_aria": "Mode",
+		"mode.progress": "Kemajuan",
+		"stat_acc": "Akurasi",
+		"stat_streak": "Beruntun",
+		"stat_heard": "Suara didengar",
+		"course": "Kursus",
+		"settings": "Pengaturan",
+		"clean_exit": "Keluar dari tampilan bersih",
+		"done": "Selesai",
+		"level_n": "Level {n}",
+		"level_yours": "Level pilihanmu",
+		"your_own": "Pilihanmu",
+		"change_set": "Ganti set",
+		"pick_yourself": "Pilih aksen sendiri",
+		"clip_length": "Panjang rekaman",
+		"help.learn": "Dengarkan setiap aksen dan lihat apa yang membuatnya ketahuan. Letakkan dua berdampingan untuk mendengar perbedaannya.",
+		"help.practice": "Dengarkan sebuah suara dan pilih aksennya. Kamu melihat jawabannya setiap kali, dan aksen yang kamu lewatkan muncul lebih sering.",
+		"clip.short": "Pendek",
+		"clip.medium": "Sedang",
+		"clip.full": "Penuh",
+		"clip_note.short": "Rekaman pendek",
+		"clip_note.medium": "Rekaman sedang",
+		"clip_note.full": "Rekaman penuh",
+		"clips.short": "rekaman pendek",
+		"clips.medium": "rekaman sedang",
+		"clips.full": "rekaman penuh",
+		"length_hint_phrase": "Makin pendek makin sulit. Rekaman pendek adalah satu frasa, diambil dari mana saja dalam bacaan.",
+		"length_hint_start": "Makin pendek makin sulit. Rekaman pendek adalah enam detik pertama bacaan.",
+		"hints_label": "Petunjuk di jawaban",
+		"hints_title": "Tampilkan deskripsi satu baris setiap aksen di bawah namanya (H)",
+		"autoplay_label": "Putar otomatis",
+		"autoplay_title": "Mulai setiap rekaman begitu soalnya muncul",
+		"this_set": "Set ini",
+		"open_in_learn": "Buka {name} di Jelajahi",
+		"dropped": {
+			"other": "{names} untuk sementara tidak dipakai: arsip punya kurang dari {min} suara ({counts})."
+		},
+		"best_at": "Tes terbaik ({clips}): {score}/{total}",
+		"no_best": "Belum ada tes dengan panjang rekaman ini",
+		"clean_view": "Tampilan bersih",
+		"keys_hint": "<kbd>Spasi</kbd> putar · <kbd>1</kbd>–<kbd>9</kbd> jawab · <kbd>Enter</kbd> berikutnya · <kbd>H</kbd> petunjuk · <kbd>C</kbd> tampilan bersih",
+		"credit": "Rekaman: {archive}, Steven H. Weinberger, George Mason University, {licence}. Semua orang membaca paragraf yang sama. Dibuat oleh @samplesize_1.",
+		"mastery.mastered": "Dikuasai",
+		"mastery.strong": "Kuat",
+		"mastery.learning": "Sedang dipelajari",
+		"mastery.started": "Dimulai",
+		"mastery.new": "Baru",
+		"play_recording": "Putar rekaman",
+		"passage_aria": "Paragraf yang dibaca setiap pembicara",
+		"shared_by": "Sama pada aksen: {name}",
+		"sex_f": "Perempuan",
+		"sex_m": "Laki-laki",
+		"born_in": "lahir di {place}",
+		"speaker_native": "{who}.",
+		"speaker_l2": "{who}. Bahasa pertama {l1}{onset}.",
+		"onset_birth": ", bahasa Inggris sejak lahir",
+		"onset_age": ", bahasa Inggris sejak usia {n}",
+		"l2_english": "Bahasa Inggris sebagai bahasa kedua",
+		"pair_name": "{a} atau {b}?",
+		"your_own_set": "Set milikmu",
+		"custom_blurb": "Aksen yang kamu pilih sendiri.",
+		"cancel": "Batal",
+		"compare": "Bandingkan",
+		"full_reading": "Bacaan lengkap",
+		"varieties": "Ragam",
+		"any_accent": "Aksen apa saja",
+		"compare_with": "Bandingkan dengan",
+		"nothing": "Tidak ada",
+		"accents_group": "Aksen",
+		"languages_group": "Bahasa lain, untuk didengarkan",
+		"no_recordings": "Belum ada rekaman untuk aksen ini.",
+		"play_opening": "Putar baris pembuka, {name}",
+		"play_voice": "Putar suara ini, {name}",
+		"voice_n": "Suara {i} dari {n}",
+		"next_voice": "Suara berikutnya",
+		"previous": "Sebelumnya",
+		"listen_for": "Yang perlu didengarkan",
+		"no_notes_language": "Belum ada catatan dengar untuk bahasa ini. Dengarkan beberapa suara dan temukan kesamaannya.",
+		"cue_hint": "Pilih satu ciri untuk menyalakan kata-kata tempat ciri itu terdengar. Ini kecenderungan: pembicara yang fasih mungkin hanya menunjukkan satu atau dua. (Catatannya dalam bahasa Inggris.)",
+		"keys_learn": "<kbd>Spasi</kbd> memutar, <kbd>N</kbd> pindah ke suara berikutnya.",
+		"compare_hint": "Setiap tombol bulat memutar baris pembuka yang sama, jadi kamu bisa bolak-balik pada kata yang sama. <kbd>←</kbd> memutar yang pertama, <kbd>→</kbd> yang kedua.",
+		"quickest_test": "Cara tercepat membedakan",
+		"side_by_side": "Berdampingan",
+		"no_notes_pair": "Salah satunya tidak punya catatan dengar, jadi tidak ada yang bisa disejajarkan. Bandingkan dengan telinga.",
+		"answers_aria": "Jawaban",
+		"need_two": "Pilih setidaknya dua aksen untuk berlatih membedakannya.",
+		"need_voices": "Set ini butuh dua aksen dengan masing-masing setidaknya {min} suara, dan rekaman yang ada belum mencukupinya.",
+		"pick_accents": "Pilih aksen",
+		"which_accent": "Aksen apa ini?",
+		"play_space": "Putar rekaman (Spasi)",
+		"listen_choose": "Dengarkan, lalu pilih.",
+		"question_n": "Soal {n}",
+		"second_try": "kembali untuk percobaan kedua",
+		"practice_intro": "Kamu mendengar rekaman lalu memilih di antara: {names}. Setelah setiap jawaban kamu melihat siapa yang berbicara dan apa yang membuka aksennya. Aksen yang kamu salah lebih sering muncul, dan rekaman yang salah kembali beberapa soal kemudian.",
+		"fact.accents": "aksen",
+		"fact.practice_voices": "suara latihan",
+		"fact.recent": "akurasi terakhir",
+		"fact.level": "levelmu",
+		"carry_on": "Lanjutkan latihan",
+		"start_practising": "Mulai latihan",
+		"learn_first": "Jelajahi aksen ini dulu",
+		"right_name": "Benar: {name}",
+		"it_was": "Jawabannya {name}",
+		"hear_again": "Dengarkan lagi (Spasi)",
+		"you_chose": "kamu memilih {name}",
+		"tell_apart": "Cara membedakannya",
+		"next": "Berikutnya",
+		"hear_voice": "Dengarkan suara beraksen {name}",
+		"compare_two": "Bandingkan keduanya",
+		"flag_aria": "Tandai rekaman ini",
+		"flag_title": "Jangan pakai rekaman ini lagi",
+		"flag_pick": "Tandai…",
+		"flag.unclear": "Aksennya sulit didengar",
+		"flag.mislabelled": "Terdengar seperti aksen lain",
+		"flag.bad audio": "Kualitas suara buruk",
+		"gives_away": "Yang membuka {name}",
+		"trouble_title": "Rekaman tidak termuat",
+		"trouble_text": "Beberapa rekaman berturut-turut tidak bisa diputar. Periksa koneksimu; kalau kamu daring, situs Speech Accent Archive mungkin sedang tidak bisa diakses sebentar.",
+		"try_again": "Coba lagi",
+		"test_lede": "Suara yang belum pernah kamu latih, dan tanpa umpan balik sampai akhir.",
+		"test_intro": "Setiap aksen ({names}) ditanyakan {n} kali. Satu dari empat suara disimpan di luar Belajar untuk ini, jadi skornya menunjukkan apakah kamu mengenal aksennya, bukan orangnya.",
+		"fact.questions": "soal",
+		"fact.clip_length": "panjang rekaman",
+		"fact.best": "terbaik sejauh ini",
+		"fact.best_time": "waktu terbaik",
+		"start_test": "Mulai tes",
+		"question_of": "Soal {i} dari {n}",
+		"end_test": "Akhiri tes",
+		"result_eyebrow": "Hasil tes · {set}",
+		"fact.guessing": "dengan menebak",
+		"borrowed": "{n} dari suara ini juga muncul di Belajar, karena salah satu aksennya punya sedikit rekaman.",
+		"th_accent": "Aksen",
+		"th_right": "Benar",
+		"practise_set": "Latih set ini",
+		"missed": {
+			"=1": "Satu yang kamu salah",
+			"other": "{n} yang kamu salah"
+		},
+		"play": "Putar",
+		"chose": "Kamu memilih {name}",
+		"not_answered": "Tidak dijawab",
+		"end_title": "Akhiri tes ini?",
+		"end_yes": "Akhiri tes",
+		"end_no": "Lanjutkan",
+		"end_message": "Kamu sudah menjawab {n} dari {total}. Tes yang diakhiri lebih awal tidak dinilai.",
+		"how_doing": "Bagaimana telingamu",
+		"nothing_yet": "Belum ada yang bisa ditampilkan",
+		"nothing_text": "Latih sebuah set, dan akurasimu, titik lemahmu, serta skor tesmu terkumpul di sini. Semua disimpan hanya di browser ini: tanpa akun, tidak dikirim ke mana pun.",
+		"fact.answers": "jawaban latihan",
+		"fact.right": "benar secara keseluruhan",
+		"heard_of": "{n} dari {total}",
+		"fact.heard": "suara didengar",
+		"fact.sets": "set dimulai",
+		"sets": "Set",
+		"th_set": "Set",
+		"th_mastery": "Penguasaan",
+		"th_recent": "Terakhir",
+		"th_best": "Tes terbaik",
+		"mixups": "Aksen yang sering tertukar",
+		"mixups_text": "Latih satu pasang saja: dua jawaban, banyak suara, sampai bedanya jelas.",
+		"heard_as": "{truth} terdengar sebagai {guess}",
+		"mix_count": {
+			"other": "{n} kali, {pct} dari rekaman {name} yang ditanyakan kepadamu"
+		},
+		"drill_pair": "Latih pasangan ini",
+		"flagged": "Rekaman yang ditandai",
+		"flagged_text": "Rekaman ini tidak dipakai di Jelajahi, Belajar, dan Tes. Salin daftarnya untuk menghapusnya dari alat bagi semua orang (masuk ke berkas pengecualian di folder build).",
+		"put_back": "Kembalikan",
+		"copy_list": "Salin daftar",
+		"start_over": "Mulai dari awal",
+		"start_over_text": "Menghapus jawabanmu, skor tes, dan catatan suara mana yang sudah kamu dengar. Pengaturan dan rekaman yang ditandai tetap.",
+		"clear_mine": "Hapus kemajuanku",
+		"reset_title": "Hapus kemajuanmu?",
+		"reset_yes": "Hapus",
+		"reset_no": "Simpan",
+		"reset_message": "Jawabanmu, skor tes, dan catatan suara yang didengar akan dihapus dari browser ini. Ini tidak bisa dibatalkan.",
+		"custom_intro": "Centang aksen yang ingin kamu bedakan: dua untuk latihan, lebih banyak untuk tantangan. Sebuah aksen butuh {min} suara agar bisa dipakai; angka di sampingnya adalah jumlah yang dimilikinya.",
+		"tick_two": "Centang setidaknya dua.",
+		"n_accents": {
+			"other": "{n} aksen"
+		},
+		"use_these": "Pakai ini",
+		"toast_replaced": "Rekaman itu tidak termuat, jadi ini suara lain.",
+		"toast_dropped": "Rekaman itu tidak termuat, jadi soalnya dihapus.",
+		"toast_failed": "Rekaman itu tidak termuat.",
+		"toast_flagged": "Ditandai. Rekaman itu tidak dipakai lagi.",
+		"toast_clip_locked": "Panjang rekaman tetap sampai tes selesai.",
+		"toast_copied": "Disalin. Tempelkan ke source/exclude.json di bawah \"speakers\".",
+		"toast_copy_failed": "Tidak bisa menyalin. Pilih daftarnya dan salin manual.",
+		"toast_no_copy": "Menyalin tidak tersedia di browser ini."
+	},
+	"levels": {
+		"1": [
+			"Wilayah dunia",
+			"Pembagian paling kasar. Mulai dari sini."
+		],
+		"2": [
+			"Negara dan bahasa",
+			"Satu langkah lebih rinci: bahasa apa atau negara mana."
+		],
+		"3": [
+			"Tetangga dekat",
+			"Aksen yang berbagi sebagian besar bunyinya."
+		],
+		"4": [
+			"Daerah",
+			"Ragam di dalam satu negara atau satu bahasa."
+		]
+	},
+	"decks": {
+		"world-english": [
+			"Bahasa Inggris di seluruh dunia",
+			"Orang yang tumbuh dengan bahasa Inggris. Dari mana?"
+		],
+		"world-regions": [
+			"Bagian dunia yang mana?",
+			"Orang yang belajar bahasa Inggris sebagai bahasa kedua. Dari wilayah mana?"
+		],
+		"europe-west": [
+			"Eropa Barat",
+			"Enam bahasa besar Eropa Barat."
+		],
+		"asia": [
+			"Melintasi Asia",
+			"Dari Teluk sampai Jepang."
+		],
+		"world-regions-all": [
+			"Semua delapan wilayah",
+			"Peta lengkap, dengan Asia Tenggara dan Afrika."
+		],
+		"famous-ten": [
+			"Sepuluh aksen terkenal",
+			"Aksen bahasa kedua yang paling sering coba ditebak orang."
+		],
+		"east-asia": [
+			"Asia Timur",
+			"Tionghoa, Jepang, atau Korea, dan Tionghoa yang mana."
+		],
+		"southeast-asia": [
+			"Asia Tenggara",
+			"Empat aksen yang sama-sama menelan akhir kata, masing-masing dengan caranya."
+		],
+		"romance": [
+			"Bahasa Roman",
+			"Lima aksen dengan irama rata yang sama."
+		],
+		"germanic": [
+			"Bahasa Jermanik",
+			"Aksen ringan yang bersembunyi di bunyi-bunyi tertentu."
+		],
+		"slavic": [
+			"Bahasa Slavia",
+			"Rusia dan tetangganya."
+		],
+		"middle-east": [
+			"Timur Tengah",
+			"Empat bahasa tak berkerabat yang sering disamaratakan."
+		],
+		"south-asia": [
+			"Asia Selatan",
+			"Tetangga tersulit: berbagi hampir segalanya."
+		],
+		"africa": [
+			"Afrika",
+			"Barat, Timur, dan Tanduk Afrika."
+		],
+		"britain-ireland": [
+			"Britania dan Irlandia",
+			"Inggris utara atau selatan, Skotlandia, Wales, atau salah satu sisi perbatasan Irlandia."
+		],
+		"north-america": [
+			"Amerika atau Kanada?",
+			"Pasangan yang terkenal sulit."
+		],
+		"down-under": [
+			"Australia atau Selandia Baru?",
+			"Satu vokal menentukan."
+		],
+		"us-regions": [
+			"Wilayah Amerika Serikat",
+			"Lima wilayah. Di kalangan penutur muda perbedaannya kecil."
+		],
+		"spanish-varieties": [
+			"Spanyol atau Amerika Latin?",
+			"Penutur bahasa Spanyol dari kedua sisi Atlantik."
+		],
+		"arabic-varieties": [
+			"Arab: tiga wilayah",
+			"Teluk, Levant dan Irak, atau Afrika Utara."
+		],
+		"dutch-varieties": [
+			"Belanda atau Flandria?",
+			"Penutur bahasa Belanda dari kedua sisi perbatasan."
+		],
+		"french-varieties": [
+			"Prancis atau Quebec?",
+			"Penutur bahasa Prancis dari Eropa atau dari Kanada."
+		],
+		"mandarin-varieties": [
+			"Tiongkok daratan atau Taiwan?",
+			"Penutur Mandarin dari daratan atau dari Taiwan."
+		]
+	},
+	"accents": {
+		"native": "Bahasa Inggris sebagai bahasa ibu",
+		"north-american": "Amerika Utara",
+		"american": "Amerika",
+		"us-south": "AS bagian selatan",
+		"us-new-england": "New England",
+		"us-new-york": "Kota New York",
+		"us-midwest": "Midwest dan Danau-Danau Besar",
+		"us-west": "AS bagian barat",
+		"canadian": "Kanada",
+		"british-irish": "Britania dan Irlandia",
+		"scottish": "Skotlandia",
+		"welsh": "Wales",
+		"northern-irish": "Irlandia Utara",
+		"english-england": "Inggris (England)",
+		"england-south": "Inggris selatan",
+		"england-north": "Inggris utara dan Midlands",
+		"irish": "Irlandia",
+		"australasian": "Australia dan Selandia Baru",
+		"australian": "Australia",
+		"new-zealand": "Selandia Baru",
+		"caribbean": "Karibia",
+		"south-african": "Afrika Selatan",
+		"l2": "Bahasa Inggris sebagai bahasa kedua",
+		"romance": "Roman",
+		"spanish": "Spanyol",
+		"spanish-spain": "Spanyol (Eropa)",
+		"spanish-latam": "Spanyol (Amerika Latin)",
+		"portuguese": "Portugis",
+		"french": "Prancis",
+		"french-france": "Prancis (Eropa)",
+		"french-canada": "Prancis (Kanada)",
+		"italian": "Italia",
+		"romanian": "Rumania",
+		"germanic": "Jermanik",
+		"german": "Jerman",
+		"dutch": "Belanda",
+		"dutch-netherlands": "Belanda (Negeri Belanda)",
+		"dutch-belgium": "Belanda (Flandria)",
+		"scandinavian": "Skandinavia",
+		"slavic": "Slavia",
+		"russian": "Rusia",
+		"ukrainian": "Ukraina",
+		"polish": "Polandia",
+		"czech-slovak": "Ceko dan Slowakia",
+		"bulgarian": "Bulgaria",
+		"macedonian": "Makedonia",
+		"serbo-croatian": "Serbia, Kroasia, dan Bosnia",
+		"middle-eastern": "Timur Tengah",
+		"arabic": "Arab",
+		"arabic-gulf": "Arab Teluk",
+		"arabic-levant": "Levant dan Irak",
+		"arabic-north-africa": "Arab Afrika Utara",
+		"persian": "Persia",
+		"turkish": "Turki",
+		"hebrew": "Ibrani",
+		"kurdish": "Kurdi",
+		"south-asian": "Asia Selatan",
+		"hindi-urdu": "Hindi dan Urdu",
+		"bengali": "Bengali",
+		"nepali": "Nepal",
+		"punjabi": "Punjabi",
+		"gujarati": "Gujarat",
+		"dravidian": "India Selatan",
+		"pashto": "Pashto",
+		"east-asian": "Asia Timur",
+		"chinese": "Tionghoa",
+		"mandarin": "Mandarin",
+		"mandarin-mainland": "Mandarin (Tiongkok daratan)",
+		"mandarin-taiwan": "Mandarin (Taiwan)",
+		"cantonese": "Kanton",
+		"japanese": "Jepang",
+		"korean": "Korea",
+		"mongolian": "Mongolia",
+		"southeast-asian": "Asia Tenggara",
+		"vietnamese": "Vietnam",
+		"thai": "Thai",
+		"filipino": "Filipina",
+		"indonesian-malay": "Indonesia dan Melayu",
+		"african": "Afrika",
+		"west-african": "Afrika Barat",
+		"ethiopian-eritrean": "Etiopia dan Eritrea",
+		"east-african": "Afrika Timur"
+	},
+	"kinds": {
+		"r": "Bunyi R",
+		"th": "Bunyi TH",
+		"vowel": "Vokal",
+		"l": "Bunyi L",
+		"t": "Bunyi T",
+		"final": "Akhir kata",
+		"cluster": "Gugus konsonan",
+		"vw": "V dan W",
+		"stops": "P, T, K, B, D, G",
+		"sib": "S, Z, SH, CH",
+		"h": "H",
+		"ng": "NG",
+		"rhythm": "Irama dan intonasi"
+	},
+	"notes": {
+		"native": [
+			"Bahasa Inggris sejak lahir. Kata-kata kecil menyusut dan kata yang diberi tekanan membawa irama.",
+			[
+				[
+					"Kata kecil hampir hilang",
+					"Penutur asli meremas kata-kata kecil: “to”, “of”, “and”, “a”, “for”, “at” menjadi “uh” yang cepat dan netral. Penutur bahasa kedua biasanya mengucapkannya utuh."
+				]
+			]
+		],
+		"north-american": [
+			"Setiap R diucapkan, dan T di antara dua vokal berubah menjadi D yang cepat.",
+			[
+				[
+					"Setiap R diucapkan",
+					"R sesudah vokal diucapkan penuh, dengan lidah menggumpal atau melengkung ke belakang."
+				],
+				[
+					"T menjadi D cepat",
+					"“meet her” menyatu menjadi “meeder”: T hanya sentuhan lembut, bukan T yang tegas."
+				],
+				[
+					"Satu A yang datar",
+					"“ask”, “plastic”, “snack”, dan “bags” semuanya memakai A datar seperti pada “cat”. Tidak ada “ah” panjang di “ask”."
+				],
+				[
+					"“ah” terbuka untuk O pendek",
+					"“Bob” terdengar seperti “Bahb” dan “frog” terbuka, tanpa membulatkan bibir."
+				]
+			]
+		],
+		"american": [
+			"Dasar logat Amerika Utara. Daerah terlihat terutama dari vokalnya.",
+			[
+				[
+					"A tetap rendah sebelum G",
+					"Di luar Midwest bagian utara, “bags” memakai A yang sama dengan “snack”. “bags” orang Kanada sering bergeser ke “baygs”."
+				],
+				[
+					"Daerah ada di vokal",
+					"Konsonan hampir tidak berubah di seluruh AS. Untuk menebak asal orang Amerika, dengarkan “five”, “call”, “Bob”, “bags”, dan “spoons”."
+				]
+			]
+		],
+		"us-south": [
+			"Tarikan yang lebih lambat: “five” memipih menjadi “fahv” dan vokal pendek memanjang menjadi dua.",
+			[
+				[
+					"“five” memipih",
+					"Luncuran di “five” hilang: “fahv”. Ini tanda Selatan yang paling bisa diandalkan."
+				],
+				[
+					"Logat yang ditarik",
+					"Vokal pendek memanjang dan terbelah dua: “red” ke arah “ray-ud”, “kids” ke arah “kee-uds”, “bags” ke arah “bay-ugs”."
+				],
+				[
+					"E menjadi I sebelum N",
+					"“Wednesday” dimulai seperti “Win-”; “things” dan “bring” condong ke “thangs” dan “brang”."
+				],
+				[
+					"OO dan OH maju ke depan",
+					"“spoons”, “blue”, dan “scoop” dimulai jauh di depan mulut, dan “snow” serta “go” dimulai dengan warna “eh”."
+				],
+				[
+					"Melodi yang santai",
+					"Tempo lebih lambat dengan suku kata bertekanan yang panjang serta naik-turun yang lebar."
+				]
+			]
+		],
+		"us-new-england": [
+			"New England bagian timur bisa menghilangkan R dan membulatkan vokal “Bob”.",
+			[
+				[
+					"R bisa hilang",
+					"Di sekitar Boston dan sepanjang pantai, “store” menjadi “stoah” dan “her” kehilangan R. Banyak orang muda tetap memakai R, jadi ketiadaannya lebih bermakna daripada kehadirannya."
+				],
+				[
+					"“Bob” dan “call” sama",
+					"“Bob”, “frog”, “call”, dan “small” berbagi satu vokal bulat, jadi “Bob” condong ke “Bawb”."
+				],
+				[
+					"A lebar di “ask”",
+					"Penutur tradisional memberi “ask” “ah” yang lebih panjang dan terbuka."
+				]
+			]
+		],
+		"us-new-york": [
+			"“aw” yang tinggi dan bulat di “call” dan “small”, serta A pendek yang terbelah dua.",
+			[
+				[
+					"“aw” yang naik",
+					"“call”, “small”, “also”, dan “store” memakai vokal tinggi dan bulat yang meluncur ke dalam: “caw-ul”, “smaw-ul”."
+				],
+				[
+					"Dua A pendek yang berbeda",
+					"“ask”, “bags”, dan “slabs” tegang dan naik (“eh-uhsk”), sementara “snack” tetap datar. Mendengar keduanya pada satu orang adalah sidik jari New York."
+				],
+				[
+					"R bisa hilang",
+					"Logat New York tradisional menghilangkan R sesudah vokal: “brother” menjadi “bruthuh”. Pada orang yang sama, kadang ada kadang tidak."
+				],
+				[
+					"TH ke arah D dan T",
+					"“these” dan “the” bisa dimulai dengan bunyi mirip D, dan “things” dengan bunyi mirip T."
+				]
+			]
+		],
+		"us-midwest": [
+			"Kota-kota Danau-Danau Besar menaikkan A di “snack”; Midwest utara mempertahankan O yang panjang dan murni.",
+			[
+				[
+					"A yang naik",
+					"Di sekitar Chicago, Detroit, dan Cleveland, A di “snack”, “ask”, dan “plastic” naik ke arah “ee-ah”: “snee-ack”."
+				],
+				[
+					"“Bob” maju",
+					"Di kota-kota yang sama, “Bob” bergeser ke “Bab”."
+				],
+				[
+					"O panjang dan murni",
+					"Minnesota dan Wisconsin menahan “snow”, “go”, dan “also” sebagai satu “oh” yang panjang dan stabil, dan “bags” naik menjadi “baygs”."
+				],
+				[
+					"R yang kuat",
+					"Diucapkan penuh, sering sedikit lebih keras daripada di pesisir."
+				]
+			]
+		],
+		"us-west": [
+			"Logat Amerika yang paling tidak menonjol. “Bob” dan “call” berbagi vokal, dan OO dimulai di depan.",
+			[
+				[
+					"“Bob” dan “call” sama",
+					"“call”, “small”, “Bob”, dan “frog” semuanya memakai satu “ah” yang terbuka tanpa bibir bulat."
+				],
+				[
+					"OO maju ke depan",
+					"Terutama di California, “spoons”, “blue”, dan “scoop” dimulai di depan, mendekati “spewns”."
+				],
+				[
+					"A turun, kecuali sebelum N",
+					"“ask” dan “snack” terbuka ke arah “ahsk”, sementara “and” dan “can” tetap tegang."
+				],
+				[
+					"Tidak ada yang menonjol",
+					"Tidak ada R yang hilang, tidak ditarik, tidak ada vokal yang naik. Ketiadaan tanda lain itulah tandanya."
+				]
+			]
+		],
+		"canadian": [
+			"Dekat dengan AS bagian barat, dengan A yang lebih rendah dan mundur serta “bags” yang naik menjadi “baygs”.",
+			[
+				[
+					"“bags” naik",
+					"Sebelum G, A memanjat: “bags” ke arah “baygs”."
+				],
+				[
+					"A ditarik mundur",
+					"“ask”, “snack”, dan “plastic” terbuka ke arah “ah”: “plahstic”. Inilah Canadian Shift."
+				],
+				[
+					"“Bob” dan “call” sama",
+					"“Bob”, “frog”, “call”, “small”, dan “also” berbagi satu vokal yang agak bulat."
+				],
+				[
+					"Vokal panjang lebih stabil",
+					"Di Prairies, “snow”, “go”, dan “maybe” kurang meluncur dibanding sebagian besar AS."
+				],
+				[
+					"Tanda terkenalnya tidak ada",
+					"Paragraf ini tidak punya “about” atau “house”, jadi OU naik yang biasa membuka kedok orang Kanada tidak pernah muncul. Vokal A yang harus bekerja."
+				]
+			]
+		],
+		"british-irish": [
+			"T yang tegas di “meet her”. R, A di “ask”, dan vokal di “brother” memisahkan daerahnya.",
+			[
+				[
+					"T tetap T",
+					"“meet her” memakai T sungguhan atau hambatan glotal, tidak pernah D ala Amerika."
+				],
+				[
+					"O pendek dan bulat",
+					"“Bob” dan “frog” memakai O yang pendek dan bulat, dengan bibir maju."
+				]
+			]
+		],
+		"scottish": [
+			"R ketuk pada setiap R, serta vokal pendek dan murni tanpa luncuran.",
+			[
+				[
+					"R ketuk di mana-mana",
+					"Setiap R diucapkan, berupa ketukan cepat atau getaran singkat, termasuk sesudah vokal."
+				],
+				[
+					"Vokal murni dan ringkas",
+					"“snow” dan “go” adalah “oh” biasa; “snake” dan “train” adalah “eh” biasa. Tidak ada luncuran di akhir."
+				],
+				[
+					"OO maju ke depan",
+					"“spoons”, “blue”, dan “scoop” dibuat jauh di depan, seperti “u” Prancis."
+				],
+				[
+					"Satu A pendek",
+					"“ask”, “plastic”, “snack”, dan “bags” berbagi satu A yang pendek dan terbuka."
+				],
+				[
+					"L gelap di mana-mana",
+					"L tebal bahkan di awal suku kata."
+				]
+			]
+		],
+		"welsh": [
+			"Melodi seperti bernyanyi yang naik pada suku kata bertekanan, serta vokal panjang dan murni.",
+			[
+				[
+					"Lagu bicaranya",
+					"Nada melonjak pada suku kata bertekanan dan bertahan di sana, sehingga terdengar seperti bernyanyi."
+				],
+				[
+					"Vokal panjang dan murni",
+					"“snow”, “go”, “snake”, dan “train” ditahan stabil tanpa luncuran."
+				],
+				[
+					"Konsonan tengah dipanjangkan",
+					"Konsonan di tengah kata ditahan: “Stel-la”."
+				],
+				[
+					"Tanpa R sesudah vokal, ketuk di tempat lain",
+					"“her” dan “store” kehilangan R; “three” dan “red” mendapat ketukan ringan."
+				]
+			]
+		],
+		"northern-irish": [
+			"R yang keras, OO yang dibuat di depan mulut, dan kalimat berita yang naik di akhir.",
+			[
+				[
+					"Kalimat berita yang naik",
+					"Kalimat berita biasa berakhir naik, di tempat sebagian besar logat turun."
+				],
+				[
+					"OO sangat maju",
+					"“spoons”, “blue”, dan “scoop” terdengar hampir seperti “spyoons”."
+				],
+				[
+					"“snake” terbelah dua",
+					"“snake”, “train”, dan “station” bergerak ke arah “snee-uk”, “tree-un”."
+				],
+				[
+					"R yang keras",
+					"Setiap R diucapkan, melengkung kuat, lebih dekat ke Amerika daripada ke Skotlandia."
+				],
+				[
+					"I pendek yang turun",
+					"“six”, “big”, dan “kids” turun ke arah “sex”, “beg”, “keds”."
+				]
+			]
+		],
+		"english-england": [
+			"R hilang sesudah vokal, dan “snow” dimulai dari “uh” yang netral.",
+			[
+				[
+					"Tanpa R sesudah vokal",
+					"“her” menjadi “huh”, “store” menjadi “staw”, “brother” berakhir dengan “-uh”."
+				],
+				[
+					"“snow” dimulai di tengah",
+					"“snow”, “go”, dan “also” dimulai dari “uh” netral lalu meluncur naik."
+				],
+				[
+					"T tegas atau ditelan",
+					"T di “meet her” dilepas dengan jelas atau diganti hambatan glotal."
+				]
+			]
+		],
+		"england-south": [
+			"“ask” dengan “ah” panjang, dan “brother” dengan “uh” terbuka.",
+			[
+				[
+					"“ah” panjang di “ask”",
+					"“ask” menjadi “ahsk”, dengan vokal dari “father”."
+				],
+				[
+					"“uh” terbuka di “brother”",
+					"“brother” punya “uh” yang jelas dan terbuka, berbeda dari vokal di “put”."
+				],
+				[
+					"London: T ditelan",
+					"Di London dan sekitarnya, T di “meet her” dan “at” menjadi hambatan glotal."
+				],
+				[
+					"London: TH ke arah F dan V",
+					"“things” menjadi “fings”, “three” menjadi “free”, “brother” menjadi “bruvver”, “with” menjadi “wiv”."
+				],
+				[
+					"London: L ke arah W",
+					"L di akhir suku kata menjadi “w”: “call” menjadi “caw-w”, juga “small” dan “will”."
+				],
+				[
+					"London: “ay” lebar",
+					"“snake”, “train”, dan “station” terbuka ke arah “snike”, “trine”."
+				]
+			]
+		],
+		"england-north": [
+			"“ask” dengan A pendek dari “cat”, dan “brother” dengan vokal dari “put”.",
+			[
+				[
+					"A pendek di “ask”",
+					"“ask” memakai A pendek dan datar dari “cat”, tidak pernah “ahsk”."
+				],
+				[
+					"“brother” seperti “put”",
+					"“brother” dekat dengan “broother”: tidak ada “uh” terbuka tersendiri."
+				],
+				[
+					"Vokal panjang murni",
+					"Di Yorkshire dan Lancashire, “snow” dan “go” adalah “oh” yang stabil, “snake” dan “train” adalah “eh” yang stabil."
+				],
+				[
+					"Liverpool: K dan T berdesah",
+					"Di Merseyside, K dan T di akhir kata mendesis: “snack” menjadi “snakh”, “thick” menjadi “thikh”."
+				],
+				[
+					"Birmingham: “five” menjadi “foive”",
+					"Di West Midlands, “five” dimulai bulat, dan “please” bergeser ke arah “pleyz”."
+				]
+			]
+		],
+		"irish": [
+			"R lembut pada setiap R, dan TH diucapkan sebagai T atau D di gigi.",
+			[
+				[
+					"TH menjadi T dan D",
+					"“things” menjadi “tings”, “three” menjadi “tree”, “thick” menjadi “tick”, “these” menjadi “dese”."
+				],
+				[
+					"R lembut di mana-mana",
+					"Setiap R diucapkan, halus dan lembut."
+				],
+				[
+					"T berdesah di akhir",
+					"T di akhir “meet” atau “at” adalah desis lembut, dekat dengan “sh”."
+				],
+				[
+					"Vokal panjang murni",
+					"“snow”, “go”, “snake”, dan “train” stabil, tanpa luncuran."
+				],
+				[
+					"L jernih di mana-mana",
+					"L ringan bahkan di akhir: “call”, “small”, “will”."
+				],
+				[
+					"Dublin: “five” menjadi “foive”",
+					"Logat lokal Dublin membulatkan awal “five” dan memberi “brother” vokal dari “put”."
+				]
+			]
+		],
+		"australasian": [
+			"Tanpa R sesudah vokal, dan “snake” yang terbuka lebar ke arah “snike”.",
+			[
+				[
+					"“snake” terbuka lebar",
+					"“snake”, “maybe”, “train”, dan “station” dimulai rendah dan terbuka: “snike”, “mybe”."
+				],
+				[
+					"“five” dimulai dari belakang",
+					"“five” bergerak ke arah “foive”."
+				],
+				[
+					"Tanpa R sesudah vokal",
+					"“her” menjadi “huh” dan “store” menjadi “staw”, seperti di Inggris."
+				],
+				[
+					"T menjadi D cepat",
+					"“meet her” bisa menyatu menjadi “meeder”, seperti di Amerika Utara."
+				],
+				[
+					"Akhir yang naik",
+					"Kalimat berita sering berakhir naik."
+				]
+			]
+		],
+		"australian": [
+			"I pendek menegang ke arah “ee”: “six” condong ke “seex”.",
+			[
+				[
+					"I pendek yang tegang",
+					"“six”, “thick”, “big”, dan “kids” tegang dan tinggi, condong ke “seex” dan “keeds”."
+				],
+				[
+					"“ah” panjang di “ask”",
+					"“ask” menjadi “ahsk”; “plastic” biasanya tetap memakai A pendek."
+				],
+				[
+					"A ke arah E",
+					"“snack” dan “bags” condong ke “sneck” dan “begs”, tapi tidak sejauh Selandia Baru."
+				],
+				[
+					"OO maju ke depan",
+					"“spoons”, “blue”, dan “scoop” dimulai di depan lalu meluncur."
+				]
+			]
+		],
+		"new-zealand": [
+			"I pendek ambruk menjadi “uh” dan E pendek naik menjadi “i”: “six red kids” menjadi “sux rid kuds”.",
+			[
+				[
+					"“six” menjadi “sux”",
+					"“six”, “thick”, “big”, dan “kids” turun ke “uh” netral: “sux”, “thuck”, “bug”, “kuds”. Australia justru ke arah sebaliknya, ke “seex”."
+				],
+				[
+					"“red” menjadi “rid”",
+					"“red”, “fresh”, “Stella”, dan “Wednesday” naik ke arah “rid”, “frish”, “Stilla”, “Widnesday”."
+				],
+				[
+					"“snack” menjadi “sneck”",
+					"“snack”, “bags”, dan “plastic” naik ke arah “sneck”, “begs”, “plestic”."
+				]
+			]
+		],
+		"caribbean": [
+			"TH menjadi T dan D, vokal murni, dan setiap suku kata diberi bobot penuh.",
+			[
+				[
+					"TH menjadi T dan D",
+					"“these” menjadi “dese”, “things” menjadi “tings”, “three” menjadi “tree”, “brother” menjadi “brudda”."
+				],
+				[
+					"Vokal murni",
+					"“snake”, “maybe”, dan “train” adalah “eh” atau “ie” yang stabil; “snow” dan “go” adalah “oh” yang stabil."
+				],
+				[
+					"“Bob” menjadi “Bab”",
+					"O pendek tidak bulat dan terbuka: “Bab”, “frag”."
+				],
+				[
+					"Bobot rata, nada lebar",
+					"Suku kata datang dengan tempo rata, kata kecil tidak diremas, dan nada naik turun dengan lebar."
+				]
+			]
+		],
+		"south-african": [
+			"Tanpa R sesudah vokal, “ah” yang dalam dan di belakang pada “ask”, dan E pendek yang naik ke arah “i”.",
+			[
+				[
+					"I pendek terbelah",
+					"“with” dan “will” turun ke arah “wuth” dan “wull”, tapi di dekat K atau G, I tetap tajam: “six”, “kids”, “big”, “thick”."
+				],
+				[
+					"“ah” dalam di “ask”",
+					"“ask” punya “ah” yang panjang dan sangat di belakang, dekat dengan “awsk”."
+				],
+				[
+					"“red” ke arah “rid”",
+					"“red”, “fresh”, dan “Stella” naik, dan “snack” serta “bags” condong ke “sneck”, “begs”."
+				],
+				[
+					"“five” memipih",
+					"Dalam logat yang lebih kental, “five” kehilangan luncurannya: “fahv”."
+				],
+				[
+					"Tanpa R sesudah vokal",
+					"Seperti di Inggris; R sebelum vokal bisa berupa ketukan."
+				]
+			]
+		],
+		"l2": [
+			"Bunyi dan irama bahasa pertama yang terbawa ke bahasa Inggris.",
+			[
+				[
+					"Bobot rata di setiap suku kata",
+					"Sebagian besar bahasa memberi setiap suku kata waktu yang mirip. Dengarkan apakah “to”, “of”, “and”, dan “for” diucapkan utuh, padahal penutur asli meremasnya."
+				]
+			]
+		],
+		"romance": [
+			"Spanyol, Portugis, Prancis, Italia, Rumania: lima vokal yang jelas dan suku kata dengan tempo rata.",
+			[
+				[
+					"I pendek menjadi “ee”",
+					"“six”, “thick”, “big”, dan “kids” memanjang ke arah “seeks”, “theek”, “beeg”, “keeds”."
+				],
+				[
+					"Tanpa embusan udara",
+					"P, T, dan K dimulai tanpa embusan napas kecil: “please”, “call”, “toy” terdengar lebih lembut, dekat dengan B, D, G."
+				],
+				[
+					"Irama senapan mesin",
+					"Suku kata datang dengan laju rata dan kata kecil diucapkan utuh."
+				]
+			]
+		],
+		"spanish": [
+			"Vokal sebelum gugus S (“eStella”), tanpa bunyi Z, dan R ketuk.",
+			[
+				[
+					"“eStella”",
+					"Muncul “e” pendek sebelum S plus konsonan: “eStella”, “espoons”, “esnow”, “esmall”, “estore”, “estation”."
+				],
+				[
+					"Tanpa Z",
+					"Z keluar sebagai S yang mendesis: “please”, “these”, “peas”, “cheese”, dan “bags” semuanya berakhir dengan “ss”."
+				],
+				[
+					"R ketuk atau getar",
+					"R adalah ketukan cepat ujung lidah, bergetar di awal kata."
+				],
+				[
+					"V ke arah B",
+					"“five” condong ke “fibe”: dalam bahasa Spanyol V dan B adalah satu bunyi."
+				],
+				[
+					"SH dan CH tertukar",
+					"“she” bisa keluar sebagai “chee”, dan “cheese” sebagai “sheese”."
+				],
+				[
+					"Konsonan akhir memudar",
+					"Gugus di akhir dipangkas: “and” menjadi “an”, “kids” menjadi “kis”."
+				]
+			]
+		],
+		"spanish-spain": [
+			"TH memang ada di Spanyol, S tebal dan berdesis, dan H serak.",
+			[
+				[
+					"TH yang bagus",
+					"Bahasa Spanyol Kastilia punya TH sendiri, jadi “things”, “thick”, dan “three” biasanya benar."
+				],
+				[
+					"S yang tebal",
+					"S dibuat dengan ujung lidah dan terdengar agak seperti “sh”."
+				],
+				[
+					"H yang serak",
+					"“her” dimulai dengan bunyi kasar dari belakang mulut."
+				]
+			]
+		],
+		"spanish-latam": [
+			"TH menjadi T atau S, dan S ringan, kadang hilang di akhir kata.",
+			[
+				[
+					"TH menjadi T atau S",
+					"“things” menjadi “tings” atau “sings”, “three” menjadi “tree”, “these” menjadi “dese”."
+				],
+				[
+					"S yang ringan",
+					"S tipis dan bersih. Penutur dari Karibia sering menghilangkannya di akhir: “peas”, “kids”, “slabs”."
+				],
+				[
+					"H yang lembut",
+					"“her” dimulai dengan embusan ringan, lebih lembut daripada di Spanyol."
+				]
+			]
+		],
+		"portuguese": [
+			"“ee” yang ditambahkan sesudah konsonan akhir, L yang menjadi W, dan vokal sengau.",
+			[
+				[
+					"“ee” tambahan",
+					"Sebuah “ee” kecil mengikuti konsonan akhir: “big” menjadi “biggy”, “Bob” menjadi “Bobby”, “frog” menjadi “froggy”, “snack” menjadi “snacky”."
+				],
+				[
+					"T dan D menjadi CH dan J",
+					"Dengan “ee” itu di belakangnya, T menjadi “ch” dan D menjadi “j”: “meet” menjadi “meechy”, “red” menjadi “hedgy”, “plastic” menjadi “plaschic”."
+				],
+				[
+					"L akhir menjadi W",
+					"“call” menjadi “caw”, “small” menjadi “smaw”, “will” menjadi “wiw”."
+				],
+				[
+					"R di awal seperti H",
+					"Orang Brasil mengucapkan R di awal kata sebagai H: “red” menjadi “hed”."
+				],
+				[
+					"Vokal sengau",
+					"Vokal sebelum N atau M didengungkan lewat hidung dan N-nya sendiri memudar: “and”, “can”, “train”, “station”, “from”."
+				]
+			]
+		],
+		"french": [
+			"H hilang, TH menjadi Z dan S, R tenggorokan, dan tekanan didorong ke suku kata terakhir.",
+			[
+				[
+					"TH menjadi Z dan S",
+					"“these” menjadi “zeez”, “the” menjadi “ze”, “things” menjadi “sings”, “three” menjadi “sree”, “brother” menjadi “brozzer”."
+				],
+				[
+					"H hilang",
+					"“her” kehilangan H: “’er”."
+				],
+				[
+					"R tenggorokan",
+					"R dibuat di belakang tenggorokan, seperti berkumur pelan."
+				],
+				[
+					"Tekanan di suku kata terakhir",
+					"“StelLA”, “plasTIC”, “WednesDAY”, “staTION”: akhir setiap kata dan frasa adalah bagian yang berat."
+				],
+				[
+					"I pendek menjadi “ee”",
+					"“six” menjadi “seeks”, “big” menjadi “beeg”."
+				]
+			]
+		],
+		"french-france": [
+			"Prancis, Belgia, Swiss. Logat Prancis ala buku pelajaran: TH menjadi Z dan S.",
+			[
+				[
+					"Z dan S untuk TH",
+					"“the” menjadi “ze” dan “things” menjadi “sings”."
+				]
+			]
+		],
+		"french-canada": [
+			"TH menjadi D dan T alih-alih Z dan S, dengan vokal yang lebih Amerika Utara.",
+			[
+				[
+					"D dan T untuk TH",
+					"Penutur Quebec mengatakan “dese tings” dan “tree”, sementara Prancis mengatakan “zeez sings”."
+				],
+				[
+					"T dan D berdesis",
+					"T dan D sebelum “ee” mendapat S atau Z: sedikit “ts” di “plastic”."
+				],
+				[
+					"Vokal Amerika Utara",
+					"Vokal di “snack”, “Bob”, dan “call” lebih dekat dengan bahasa Inggris Kanada."
+				]
+			]
+		],
+		"italian": [
+			"Vokal yang ditambahkan sesudah konsonan akhir (“big-a”), konsonan ganda, dan R getar.",
+			[
+				[
+					"“uh” tambahan",
+					"Vokal kecil mengikuti konsonan akhir: “big-a”, “frog-a”, “Bob-a”, “and-a”, “red-a”."
+				],
+				[
+					"Konsonan ganda",
+					"Konsonan di tengah kata ditahan: “Stel-la”."
+				],
+				[
+					"R getar",
+					"R digetarkan dengan ujung lidah."
+				],
+				[
+					"H hilang",
+					"“her” menjadi “’er”."
+				],
+				[
+					"TH menjadi T dan D",
+					"“things” menjadi “tings”, “three” menjadi “tree”, “these” menjadi “dese”."
+				],
+				[
+					"Melodi yang melompat",
+					"Vokal bertekanan dipanjangkan, nadanya naik dan turun di setiap vokal."
+				]
+			]
+		],
+		"romanian": [
+			"Logat Roman yang mempertahankan H: R getar, vokal jelas, tanpa vokal tambahan.",
+			[
+				[
+					"H tetap ada, dan kuat",
+					"“her” punya H yang jelas dan agak kasar. Penutur bahasa Prancis, Italia, dan Spanyol melemahkannya atau menghilangkannya."
+				],
+				[
+					"R getar",
+					"Getaran yang mantap, juga sesudah vokal."
+				],
+				[
+					"Akhir yang bersih",
+					"Tidak ada vokal yang ditambahkan sesudah “big” atau “frog”, dan ini membedakannya dari Italia dan Portugis."
+				],
+				[
+					"TH menjadi T, D, S, atau Z",
+					"“things” menjadi “tings” atau “sings”."
+				]
+			]
+		],
+		"germanic": [
+			"Jerman, Belanda, Skandinavia: irama mirip bahasa Inggris, dengan akhir bersuara yang mengeras.",
+			[
+				[
+					"Akhir mengeras",
+					"Konsonan bersuara di akhir kehilangan suaranya: “bags” menjadi “backs”, “kids” menjadi “kits”, “frog” menjadi “frock”, “Bob” menjadi “Bop”, “red” menjadi “ret”, “five” menjadi “fife”."
+				],
+				[
+					"A ke arah E",
+					"“snack” dan “bags” naik ke arah “sneck” dan “begs”."
+				],
+				[
+					"Dekat dengan irama penutur asli",
+					"Tekanan dan ketukan dekat dengan bahasa Inggris, jadi logatnya bersembunyi di bunyi-bunyi tertentu."
+				]
+			]
+		],
+		"german": [
+			"W menjadi V, TH menjadi S dan Z, dan akhir yang mengeras.",
+			[
+				[
+					"W menjadi V",
+					"“we will” menjadi “ve vill”, “with” menjadi “vith”, “Wednesday” menjadi “Vednesday”."
+				],
+				[
+					"TH menjadi S dan Z",
+					"“things” menjadi “sings”, “these” menjadi “zeez”, “three” menjadi “sree”."
+				],
+				[
+					"S ke arah Z dan SH",
+					"S sebelum vokal berdengung: “six” menjadi “zix”, “also” menjadi “alzo”. Sebagian orang mengatakan “Shtella” dan “shpoons”."
+				],
+				[
+					"R tenggorokan",
+					"R dibuat di belakang tenggorokan dan memudar sesudah vokal: “her” menjadi “heah”."
+				]
+			]
+		],
+		"dutch": [
+			"Lebih lembut daripada Jerman: TH menjadi T dan D, S yang berdesis, dan W di antara V dan W.",
+			[
+				[
+					"TH menjadi T dan D",
+					"“these things” menjadi “dese tings”, “three” menjadi “tree”. Orang Jerman di sini mengatakan S dan Z."
+				],
+				[
+					"S yang berdesis",
+					"S dibuat lebih ke belakang dan terdengar sedikit seperti “sh”."
+				],
+				[
+					"W di antara V dan W",
+					"W dibuat dengan bibir dan gigi, lebih lembut daripada V Jerman."
+				],
+				[
+					"Akhir mengeras",
+					"“bags” menjadi “backs”, “kids” menjadi “kits”, “five” menjadi “fife”."
+				]
+			]
+		],
+		"dutch-netherlands": [
+			"R tebal mirip Amerika di akhir kata, dan vokal panjang yang meluncur.",
+			[
+				[
+					"R menggumpal di akhir",
+					"“her”, “store”, dan “brother” berakhir dengan R tebal yang terdengar seperti Amerika."
+				],
+				[
+					"Vokal panjang meluncur",
+					"“snow”, “go”, dan “maybe” meluncur dengan jelas."
+				],
+				[
+					"S paling berdesis",
+					"S yang mirip “sh” paling kuat di Belanda."
+				]
+			]
+		],
+		"dutch-belgium": [
+			"R ketuk di ujung lidah, vokal yang lebih murni, dan S yang lebih bersih.",
+			[
+				[
+					"R ketuk",
+					"R adalah ketukan atau getaran singkat ujung lidah."
+				],
+				[
+					"Vokal panjang lebih stabil",
+					"“snow”, “go”, dan “maybe” ditahan dengan sedikit luncuran."
+				],
+				[
+					"Cara bicara lebih lembut",
+					"Secara umum lebih halus, dengan S yang lebih bersih daripada di Belanda."
+				]
+			]
+		],
+		"scandinavian": [
+			"Swedia, Norwegia, Denmark: nada seperti bernyanyi, tanpa Z, dan CH menjadi SH.",
+			[
+				[
+					"Nada seperti bernyanyi",
+					"Nada melompat naik turun di setiap kata bertekanan, paling terasa di Swedia dan Norwegia."
+				],
+				[
+					"Tanpa Z",
+					"“please”, “these”, “peas”, dan “cheese” berakhir dengan S yang mendesis."
+				],
+				[
+					"CH menjadi SH",
+					"“cheese” condong ke “sheese”."
+				],
+				[
+					"W ke arah V",
+					"“we”, “will”, dan “Wednesday” bisa dimulai dengan V."
+				],
+				[
+					"TH menjadi T dan D",
+					"“things” menjadi “tings”, “these” menjadi “dese”."
+				]
+			]
+		],
+		"slavic": [
+			"Rusia, Polandia, dan tetangganya: R getar, W menjadi V, dan akhir yang mengeras.",
+			[
+				[
+					"W menjadi V",
+					"“we will” menjadi “ve vill”, “with” menjadi “vit”."
+				],
+				[
+					"R getar",
+					"R berupa ketukan atau getaran, dan diucapkan sesudah vokal."
+				],
+				[
+					"I pendek menjadi “ee”",
+					"“six” menjadi “seeks”, “big” menjadi “beeg”; dan “snack” naik menjadi “snek”."
+				],
+				[
+					"Akhir mengeras",
+					"“bags” menjadi “backs”, “frog” menjadi “frock”, “Bob” menjadi “Bop”."
+				]
+			]
+		],
+		"russian": [
+			"H sebagai “kh” yang kasar, konsonan melunak sebelum “ee”, dan L yang berat dan gelap.",
+			[
+				[
+					"H menjadi “kh”",
+					"“her” dimulai dengan bunyi kasar dari belakang mulut: “kher”."
+				],
+				[
+					"Terselip “y”",
+					"Konsonan melunak sebelum “ee”: “need” menjadi “nyeed”, “meet” menjadi “myeet”, “peas” menjadi “pyeez”."
+				],
+				[
+					"L berat dan gelap",
+					"L tebal dan gelap di mana-mana: “please”, “blue”, “plastic”."
+				],
+				[
+					"NG berakhir dengan K",
+					"“things” menjadi “sinks”, “bring” menjadi “brink”."
+				],
+				[
+					"TH menjadi S dan Z, atau T dan D",
+					"“things” menjadi “sings”, “these” menjadi “zeez”."
+				],
+				[
+					"Melodi berat yang turun",
+					"Tekanan kuat, dan nada turun tajam sesudah masing-masing."
+				]
+			]
+		],
+		"ukrainian": [
+			"Dekat dengan Rusia, tetapi dengan H berdesah yang sungguhan dan bunyi yang lebih lembut secara keseluruhan.",
+			[
+				[
+					"H yang sungguhan",
+					"“her” punya H yang lembut dan bersuara, bukan “kh” Rusia."
+				],
+				[
+					"V ke arah W di akhir",
+					"V di akhir melunak ke arah W: “five” menjadi “fi-w”."
+				],
+				[
+					"Vokal tak bertekanan lebih penuh",
+					"Vokal tak bertekanan tetap berwarna, tidak mengabur."
+				]
+			]
+		],
+		"polish": [
+			"Tekanan di suku kata kedua dari akhir, L yang jernih, dan NG yang berakhir dengan K atau G.",
+			[
+				[
+					"NG berakhir dengan K atau G",
+					"“bring” menjadi “brink”, “things” menjadi “tinks”."
+				],
+				[
+					"L jernih",
+					"L ringan, tanpa kegelapan berat bahasa Rusia."
+				],
+				[
+					"TH menjadi T, D, atau F",
+					"“things” menjadi “tings” atau “fings”, “these” menjadi “dese”."
+				],
+				[
+					"I pendek yang tumpul",
+					"Sesudah konsonan keras, I pendek menjadi tumpul dan di tengah: “six”, “with”."
+				],
+				[
+					"Tekanan tetap di suku kedua dari akhir",
+					"Tekanan jatuh di suku kata kedua dari akhir, memberi ketukan yang teratur."
+				]
+			]
+		],
+		"czech-slovak": [
+			"Tekanan selalu di suku kata pertama, dan H yang sungguhan.",
+			[
+				[
+					"Tekanan di suku kata pertama",
+					"Setiap kata diberi tekanan di suku kata pertama, dengan vokal panjang dan pendek yang jelas berbeda."
+				],
+				[
+					"H yang sungguhan",
+					"“her” punya H bersuara, bukan “kh”."
+				],
+				[
+					"Akhir mengeras",
+					"“bags” menjadi “backs”, “kids” menjadi “kits”."
+				]
+			]
+		],
+		"bulgarian": [
+			"Lebih ringan daripada Rusia, dengan vokal “uh” yang kuat dan vokal tak bertekanan yang mengabur.",
+			[
+				[
+					"“uh” yang kuat",
+					"Vokal netral penuh dan gelap, dan vokal tak bertekanan mengabur ke arahnya."
+				],
+				[
+					"Akhir mengeras",
+					"“bags” menjadi “backs”, “frog” menjadi “frock”."
+				],
+				[
+					"Sedikit pelunakan",
+					"Konsonan tetap keras sebelum “ee”: tidak ada “nyeed”."
+				]
+			]
+		],
+		"macedonian": [
+			"Vokal jelas yang tidak menyusut, dengan tekanan ditarik ke awal kata.",
+			[
+				[
+					"Tekanan ditarik ke depan",
+					"Pada kata yang lebih panjang, tekanan jatuh lebih awal, di suku kata ketiga dari akhir."
+				],
+				[
+					"Vokal jelas",
+					"Lima vokal bersih, masing-masing diucapkan utuh, tanpa mengabur."
+				],
+				[
+					"Akhir mengeras",
+					"“bags” menjadi “backs”, “kids” menjadi “kits”."
+				]
+			]
+		],
+		"serbo-croatian": [
+			"Logat Slavia yang akhirnya tetap bersuara, dengan nada yang melodis.",
+			[
+				[
+					"Akhir tetap bersuara",
+					"“bags”, “kids”, dan “frog” mempertahankan akhir bersuara. Penutur bahasa Rusia, Polandia, dan Bulgaria mengeraskannya."
+				],
+				[
+					"Nada melodis",
+					"Nada naik atau turun di setiap suku kata bertekanan."
+				],
+				[
+					"Lima vokal jelas",
+					"Vokal tak bertekanan tidak mengabur."
+				]
+			]
+		],
+		"middle-eastern": [
+			"Arab, Persia, Turki, Ibrani: R getar atau tenggorokan, dan vokal yang memecah gugus konsonan.",
+			[
+				[
+					"Gugus dipecah",
+					"Sebuah vokal terselip di depan atau di dalam sekelompok konsonan: “Stella”, “spoons”, “plastic”, “three”."
+				],
+				[
+					"R yang kuat",
+					"R berupa ketukan, getaran, atau dibuat di tenggorokan, dan diucapkan di mana-mana."
+				]
+			]
+		],
+		"arabic": [
+			"P menjadi B, V menjadi F, R getar, serta I dan E pendek yang bertukar tempat.",
+			[
+				[
+					"P menjadi B",
+					"“please” menjadi “blease”, “peas” menjadi “beas”, “plastic” menjadi “blastic”, “scoop” menjadi “scoob”."
+				],
+				[
+					"V menjadi F",
+					"“five” menjadi “fife”."
+				],
+				[
+					"I dan E bertukar",
+					"“six” ke arah “sex”, “big” ke arah “beg”, “red” ke arah “rid”."
+				],
+				[
+					"Vokal di dalam gugus",
+					"“spoons” menjadi “sipoons”, “plastic” menjadi “bilastic”, “three” menjadi “thiree”."
+				],
+				[
+					"R getar, selalu diucapkan",
+					"Ketukan atau getaran yang mantap, juga sesudah vokal."
+				],
+				[
+					"G keras sesudah NG",
+					"“things” menjadi “thing-gz”, “bring” menjadi “bring-g”."
+				]
+			]
+		],
+		"arabic-gulf": [
+			"TH tetap utuh, dan P menjadi B paling kuat.",
+			[
+				[
+					"TH yang bagus",
+					"Dialek Teluk punya TH, jadi “these”, “things”, dan “three” biasanya benar."
+				],
+				[
+					"P menjadi B yang kuat",
+					"“blease”, “blastic”, “sboons”."
+				],
+				[
+					"Ketukan berat dan tenang",
+					"Konsonan dalam yang ditekankan dan tempo yang terukur."
+				]
+			]
+		],
+		"arabic-levant": [
+			"Logat yang lebih ringan dan melodis. Orang kota mengubah TH menjadi S dan Z.",
+			[
+				[
+					"TH menjadi S dan Z",
+					"Di Beirut, Damaskus, dan Amman, “things” menjadi “sings” dan “these” menjadi “zeez”. Orang Irak biasanya mempertahankan TH."
+				],
+				[
+					"P tidak terlalu jadi masalah",
+					"Bahasa Arab Irak punya P, jadi “please” dan “peas” sering keluar dengan benar."
+				],
+				[
+					"Melodi lebih ringan",
+					"Konsonan lebih lembut dan garis yang lebih musikal daripada di Teluk."
+				]
+			]
+		],
+		"arabic-north-africa": [
+			"Orang Mesir mengatakan S dan Z untuk TH; orang Maroko memotong vokal dan mudah menangani gugus.",
+			[
+				[
+					"Mesir: TH menjadi S dan Z",
+					"“things” menjadi “sings”, “these” menjadi “zeez”, “three” menjadi “sree”."
+				],
+				[
+					"Maroko: gugus yang bersih",
+					"Bahasa Arab Maroko penuh gugus konsonan, jadi “spoons” dan “plastic” tidak mendapat vokal tambahan dan vokal pendek dipotong."
+				],
+				[
+					"Maroko: kadang R Prancis",
+					"Sekolah berbahasa Prancis bisa membawa R tenggorokan dan tekanan di suku kata terakhir."
+				]
+			]
+		],
+		"persian": [
+			"Vokal sebelum gugus S seperti Spanyol, W menjadi V, serta P dan V yang baik, tidak seperti Arab.",
+			[
+				[
+					"“eStella”, “pelastic”",
+					"“e” sebelum gugus S (“espoons”, “estore”) dan di dalam gugus lain: “pelastic”, “bolu”, “teree”, “terain”."
+				],
+				[
+					"W menjadi V",
+					"“we will” menjadi “ve vill”, “Wednesday” menjadi “Vednesday”."
+				],
+				[
+					"P dan V tidak bermasalah",
+					"“please” dan “five” keluar dengan benar. Penutur bahasa Arab mengatakan “blease” dan “fife”."
+				],
+				[
+					"“aw” yang bulat",
+					"“call”, “small”, dan “also”, dan sering juga “Bob” dan “frog”, mendapat vokal yang dalam dan bulat."
+				],
+				[
+					"TH menjadi T dan D",
+					"“things” menjadi “tings”, “these” menjadi “dese”."
+				],
+				[
+					"Tekanan di suku kata terakhir",
+					"Garis lembut yang naik menjelang akhir setiap frasa."
+				]
+			]
+		],
+		"turkish": [
+			"Vokal diselipkan di setiap gugus (“sipoons”), W menjadi V, dan akhir yang mengeras.",
+			[
+				[
+					"Vokal di dalam gugus",
+					"“spoons” menjadi “sipoons”, “snow” menjadi “sinow”, “Stella” menjadi “Sitella”, “plastic” menjadi “pilastic”, “train” menjadi “tiren”. Spanyol dan Persia menaruh vokalnya di depan."
+				],
+				[
+					"W menjadi V",
+					"“we will” menjadi “ve vill”."
+				],
+				[
+					"Akhir mengeras",
+					"“Bob” menjadi “Bop”, “bags” menjadi “backs”, “red” menjadi “ret”."
+				],
+				[
+					"R berbisik di akhir",
+					"R berupa ketukan, dan di akhir kata berubah menjadi desis berdesah."
+				],
+				[
+					"Datar dan rata",
+					"Nada rata dengan tekanan ringan di suku kata terakhir."
+				]
+			]
+		],
+		"hebrew": [
+			"R tenggorokan seperti Prancis, lima vokal sederhana, dan cara bicara yang lugas dan turun.",
+			[
+				[
+					"R tenggorokan",
+					"R dibuat di belakang tenggorokan, dan juga diucapkan sesudah vokal."
+				],
+				[
+					"Lima vokal sederhana",
+					"“six” menjadi “seeks”, “snack” menjadi “snek”."
+				],
+				[
+					"H yang lemah",
+					"“her” punya H yang lemah atau tidak ada sama sekali."
+				],
+				[
+					"TH menjadi T dan D, atau S dan Z",
+					"“these things” menjadi “dese tings” atau “zeez sings”."
+				],
+				[
+					"Lugas dan turun",
+					"Tekanan di akhir kata dan garis datar yang turun di akhir."
+				]
+			]
+		],
+		"kurdish": [
+			"Dekat dengan Persia, tetapi punya W sendiri.",
+			[
+				[
+					"W yang bagus",
+					"“we will” mempertahankan W. Penutur bahasa Persia dan Turki mengatakan V."
+				],
+				[
+					"R getar",
+					"Getaran yang mantap."
+				],
+				[
+					"Vokal di dalam gugus",
+					"“spoons” dan “plastic” mendapat vokal tambahan."
+				]
+			]
+		],
+		"south-asian": [
+			"India, Pakistan, Bangladesh, Nepal: T dan D dengan lidah melengkung ke belakang, serta V dan W sebagai satu bunyi.",
+			[
+				[
+					"T dan D retrofleks",
+					"T dan D dibuat dengan ujung lidah melengkung ke belakang ke langit-langit mulut, sehingga bunyinya hampa dan keras. Inilah cirinya."
+				],
+				[
+					"V dan W satu bunyi",
+					"“five”, “we”, “will”, dan “Wednesday” berbagi satu bunyi di antara V dan W."
+				],
+				[
+					"TH di gigi",
+					"“things” dan “three” dimulai dengan T beraspirasi di gigi; “these” dan “brother” dengan D."
+				],
+				[
+					"Vokal panjang dan murni",
+					"“snake”, “maybe”, dan “train” adalah “eh” yang stabil; “snow”, “go”, dan “also” adalah “oh” yang stabil."
+				],
+				[
+					"R ketuk, selalu diucapkan",
+					"R adalah ketukan ringan dan diucapkan sesudah vokal."
+				],
+				[
+					"Lagu bicara yang naik",
+					"Suku kata rata dengan nada yang naik pada kata bertekanan."
+				]
+			]
+		],
+		"hindi-urdu": [
+			"Bunyi Asia Selatan yang menjadi acuan, sering dengan vokal sebelum gugus S.",
+			[
+				[
+					"“iStella”",
+					"“i” pendek sebelum S plus konsonan: “ispoons”, “ismall”, “istore”, “istation”."
+				],
+				[
+					"Z ke arah J",
+					"Sebagian penutur Hindi mengatakan “pleaj” dan “cheej”. Penutur Urdu mempertahankan Z."
+				],
+				[
+					"A ke arah E",
+					"“snack” dan “bags” naik ke arah “snek” dan “begs”."
+				]
+			]
+		],
+		"bengali": [
+			"S ke arah SH, F dan V sebagai P dan B beraspirasi, dan vokal yang lebih bulat.",
+			[
+				[
+					"S menjadi SH",
+					"“six” menjadi “shix”, “Stella” menjadi “Shtella”, “small” menjadi “shmall”, “also” menjadi “olsho”."
+				],
+				[
+					"F dan V menjadi PH dan BH",
+					"“five” menjadi “phibe”, “fresh” menjadi “phresh”, “frog” menjadi “phrog”."
+				],
+				[
+					"Z menjadi J",
+					"“please” menjadi “pleej”, “cheese” menjadi “cheej”, “these” menjadi “deej”."
+				],
+				[
+					"Vokal lebih bulat",
+					"A pendek membulat ke arah “aw”, dan vokal panjang dan pendek terdengar sama: “six” dan “seeks”."
+				],
+				[
+					"T dan D lebih lembut",
+					"Lebih sedikit melengkung daripada Hindi."
+				]
+			]
+		],
+		"nepali": [
+			"SH memipih menjadi S, F dan V menjadi PH dan B, dan melodinya datar.",
+			[
+				[
+					"SH menjadi S",
+					"“she” menjadi “see”, “fresh” menjadi “fres”, “station” menjadi “stesan”."
+				],
+				[
+					"F dan V menjadi PH dan B",
+					"“five” menjadi “phibe”."
+				],
+				[
+					"Z menjadi J",
+					"“please” menjadi “pleej”."
+				],
+				[
+					"Melodi datar",
+					"Rata dan datar, dengan kenaikan lebih sedikit daripada Hindi."
+				]
+			]
+		],
+		"punjabi": [
+			"Nada yang melompat dari bahasa bernada, dan “sa-” sebelum gugus S.",
+			[
+				[
+					"Nada yang melompat",
+					"Punjabi adalah bahasa bernada: nada turun dan naik tajam di suku kata bertekanan."
+				],
+				[
+					"“sa-poons”",
+					"Vokal tambahan datang sesudah S: “sapoons”, “satore”. Penutur Hindi menaruhnya di depan: “ispoons”."
+				],
+				[
+					"Konsonan berat",
+					"T dan D yang sangat melengkung, dan konsonan yang ditahan lama."
+				]
+			]
+		],
+		"gujarati": [
+			"Suara berdesah, Z ke arah J, dan F sebagai P beraspirasi.",
+			[
+				[
+					"Z menjadi J",
+					"“please” menjadi “pleej”, “cheese” menjadi “cheej”."
+				],
+				[
+					"F menjadi PH",
+					"“five” menjadi “phive”, “fresh” menjadi “phresh”."
+				],
+				[
+					"Suara berdesah",
+					"Warna suara lembut seperti bergumam pada banyak vokal."
+				]
+			]
+		],
+		"dravidian": [
+			"Tamil, Telugu, Malayalam, Kannada: bahkan L dan N melengkung, dan temponya cepat dan rata.",
+			[
+				[
+					"L dan N retrofleks",
+					"L dan N juga dibuat dengan lidah melengkung."
+				],
+				[
+					"“u” tambahan",
+					"“u” pendek mengikuti konsonan akhir: “and-u”, “big-u”, “Bob-u”."
+				],
+				[
+					"Terselip “y” atau “w”",
+					"Kata yang diawali vokal bisa mendapat bunyi luncur: “ask” dan “and” dengan “y” samar, “also” dengan “w” samar."
+				],
+				[
+					"Cepat dan rata",
+					"Suku kata cepat dan terputus-putus dengan panjang yang sama."
+				]
+			]
+		],
+		"pashto": [
+			"Afganistan dan Pakistan barat laut: F menjadi P, dengan T dan D retrofleks.",
+			[
+				[
+					"F menjadi P",
+					"“five” menjadi “pive”, “fresh” menjadi “presh”, “frog” menjadi “prog”."
+				],
+				[
+					"T dan D retrofleks",
+					"T dan D dibuat dengan ujung lidah melengkung ke belakang, seperti Hindi."
+				],
+				[
+					"TH menjadi T dan D",
+					"“things” menjadi “tings”."
+				]
+			]
+		],
+		"east-asian": [
+			"Tionghoa, Jepang, Korea: suku kata diucapkan satu per satu. L dan R memisahkan ketiganya.",
+			[
+				[
+					"Suku kata demi suku kata",
+					"Setiap suku kata panjangnya mirip dan punya nada sendiri, dan kata-kata tidak menyambung."
+				],
+				[
+					"L dan R",
+					"Setiap bahasa menangani L dan R secara berbeda, jadi bandingkan “Stella”, “red”, “bring”, dan “call”."
+				],
+				[
+					"Akhir yang lemah",
+					"Konsonan di akhir kata dihilangkan, dipotong, atau diberi vokal."
+				]
+			]
+		],
+		"chinese": [
+			"Suku kata bernada dan terputus-putus, akhir yang hilang, dan TH menjadi S.",
+			[
+				[
+					"Akhir hilang",
+					"Konsonan akhir lenyap atau melemah: “big” menjadi “bi”, “frog” menjadi “fro”, “need” menjadi “nee”, “and” menjadi “an”."
+				],
+				[
+					"TH menjadi S dan Z",
+					"“things” menjadi “sings”, “thick” menjadi “sick”, “three” menjadi “sree”, “these” menjadi “zeez”."
+				],
+				[
+					"L akhir menjadi “o”",
+					"“call” menjadi “caw”, “small” menjadi “smaw”, “will” menjadi “wiw”."
+				],
+				[
+					"Nada di setiap suku kata",
+					"Setiap suku kata membawa nadanya sendiri, sehingga garisnya terputus dan bertingkat."
+				]
+			]
+		],
+		"mandarin": [
+			"Akhir hilang, TH menjadi S, V menjadi W, dan di utara R yang sangat melengkung.",
+			[
+				[
+					"V menjadi W",
+					"“five” berakhir dengan W atau tanpa apa-apa: “fi-w”."
+				],
+				[
+					"R melengkung sesudah vokal",
+					"Penutur utara punya R sendiri, jadi “her”, “store”, dan “brother” melengkung kuat."
+				],
+				[
+					"N dan NG tertukar",
+					"“things” menjadi “thins”, “bring” menjadi “brin”."
+				],
+				[
+					"N dan L tertukar",
+					"Penutur dari selatan dan tengah mengatakan “need” sebagai “leed” dan “snow” sebagai “slow”."
+				],
+				[
+					"A ke arah E",
+					"“snack” menjadi “snek”, “bags” menjadi “begs”."
+				]
+			]
+		],
+		"mandarin-mainland": [
+			"R yang melengkung serta SH, CH, dan S yang jelas.",
+			[
+				[
+					"R melengkung",
+					"“her”, “store”, dan “brother” berakhir dengan R yang berat, paling kuat di Beijing dan utara."
+				],
+				[
+					"SH dan S tetap terpisah",
+					"“she” dan “fresh” punya SH yang jelas; “six” dan “snow” punya S yang jelas."
+				]
+			]
+		],
+		"mandarin-taiwan": [
+			"Tanpa R melengkung, SH memipih menjadi S, dan garis yang lebih ringan dan lembut.",
+			[
+				[
+					"Tanpa R sesudah vokal",
+					"“her”, “store”, dan “brother” berakhir tanpa R."
+				],
+				[
+					"SH menjadi S",
+					"“she” menjadi “see”, “fresh” menjadi “fres”, “station” menjadi “stasion”."
+				],
+				[
+					"F ke arah HW",
+					"Orang yang di rumah berbahasa Hokkien Taiwan mungkin mengucapkan “five” sebagai “hwive”."
+				],
+				[
+					"Melodi lebih lembut",
+					"Lebih ringan dan halus daripada utara daratan."
+				]
+			]
+		],
+		"cantonese": [
+			"Akhir yang dipotong pendek, R menjadi L atau W, N menjadi L, dan vokal gaya Inggris.",
+			[
+				[
+					"Akhir dipotong",
+					"P, T, atau K di akhir dipotong tanpa dilepas: “thick”, “snack”, “big”, “meet”, dan “red” berhenti mendadak."
+				],
+				[
+					"R menjadi L atau W",
+					"“red” menjadi “wed”, “bring” menjadi “bling”, “fresh” menjadi “flesh”, “frog” menjadi “fog”, “train” menjadi “chain”."
+				],
+				[
+					"N menjadi L",
+					"“need” menjadi “leed”, “snow” menjadi “slow”, “snake” menjadi “slake”."
+				],
+				[
+					"TH menjadi F dan D",
+					"“things” menjadi “fings”, “three” menjadi “free”, “thick” menjadi “fick”."
+				],
+				[
+					"Z menjadi S, SH menjadi S",
+					"“please” dan “cheese” berakhir dengan S; “she” menjadi “see”."
+				],
+				[
+					"Tanpa R sesudah vokal",
+					"Bahasa Inggris Hong Kong mengikuti bahasa Inggris Britania: “her” dan “store” tanpa R, dan “ask” menjadi “ahsk”."
+				]
+			]
+		],
+		"japanese": [
+			"L dan R melebur jadi satu ketukan, vokal sesudah setiap konsonan, dan garis yang datar dan rata.",
+			[
+				[
+					"L dan R satu ketukan",
+					"“Stella” menjadi “Sutera”, “please” menjadi “purizu”, “blue” menjadi “buru”, “call” menjadi “koru”."
+				],
+				[
+					"Vokal sesudah setiap konsonan",
+					"“snack” menjadi “su-na-kku”, “big” menjadi “bi-ggu”, “frog” menjadi “fu-ro-ggu”, “and” menjadi “an-do”."
+				],
+				[
+					"TH menjadi S dan Z",
+					"“things” menjadi “sings”, “thick” menjadi “sick”, “these” menjadi “zeez”, “brother” menjadi “buraza”."
+				],
+				[
+					"V menjadi B, F ditiup",
+					"“five” menjadi “faibu”, dengan F lembut yang ditiup lewat kedua bibir."
+				],
+				[
+					"“si” menjadi “shi”",
+					"“six” menjadi “shikkusu”."
+				],
+				[
+					"Datar dan rata",
+					"Ketukan yang sama, anak tangga nada yang kecil, dan hampir tanpa tekanan."
+				]
+			]
+		],
+		"korean": [
+			"F menjadi P, V menjadi B, Z menjadi J, dan B yang mengeras menjadi P di awal kata.",
+			[
+				[
+					"F menjadi P, V menjadi B",
+					"“five” menjadi “pibe”, “fresh” menjadi “presh”, “frog” menjadi “prog”, “for” menjadi “por”."
+				],
+				[
+					"Z menjadi J",
+					"“please” menjadi “pleej”, “cheese” menjadi “cheej”, “these” menjadi “deej”."
+				],
+				[
+					"B mengeras menjadi P",
+					"B, D, dan G di awal kata kehilangan suaranya: “Bob” ke arah “Pop”, “big” ke arah “pig”, “bags” ke arah “pags”."
+				],
+				[
+					"“uh” tambahan",
+					"“uh” pendek mengikuti sebagian akhir: “cheese-uh”, “snake-uh”, “fresh-ee”."
+				],
+				[
+					"L akhir yang jelas",
+					"L di akhir kuat dan ringan: “call”, “small”, “will”. Di antara vokal, L dan R melebur menjadi satu ketukan."
+				],
+				[
+					"Datar, suku kata terakhir panjang",
+					"Suku kata rata dan naik atau turun yang ditarik panjang di akhir setiap frasa."
+				]
+			]
+		],
+		"mongolian": [
+			"R getar, L berdesah dan mendesis, dan tekanan di suku kata pertama.",
+			[
+				[
+					"L yang mendesis",
+					"L dibuat dengan udara yang lolos di sisi lidah, dekat dengan “hl” atau “shl”."
+				],
+				[
+					"R getar",
+					"Getaran yang mantap, diucapkan sesudah vokal."
+				],
+				[
+					"Tekanan di suku kata pertama",
+					"Tekanan di suku kata pertama, dengan vokal berikutnya dipotong pendek."
+				]
+			]
+		],
+		"southeast-asian": [
+			"Vietnam, Thai, Filipina, Indonesia: akhir kata hilang dan setiap suku kata pendek.",
+			[
+				[
+					"Akhir yang hilang",
+					"Konsonan akhir, terutama gugus akhir, dihilangkan atau dipotong: “six” menjadi “sik”, “kids” menjadi “kit”, “things” menjadi “ting”."
+				],
+				[
+					"TH menjadi T dan D",
+					"“things” menjadi “tings”, “these” menjadi “dese”, “three” menjadi “tree”."
+				],
+				[
+					"Suku kata pendek dan terpisah",
+					"Setiap suku kata singkat dan berdiri sendiri."
+				]
+			]
+		],
+		"vietnamese": [
+			"Akhir kata lenyap, L akhir menjadi N, dan setiap suku kata punya nadanya sendiri.",
+			[
+				[
+					"Akhir kata lenyap",
+					"“six” menjadi “sik”, “five” menjadi “fi”, “please” menjadi “plea”, “kids” menjadi “kit”, “snake” menjadi “sney”."
+				],
+				[
+					"L akhir menjadi N",
+					"“call” menjadi “cawn”, “small” menjadi “smawn”, “will” menjadi “win”."
+				],
+				[
+					"P di awal ke arah B",
+					"Bahasa Vietnam tidak punya P di awal kata: “please” menjadi “blease”, “peas” menjadi “bea”."
+				],
+				[
+					"TR menjadi CH",
+					"“train” menjadi “chain”, “three” menjadi “chee”."
+				],
+				[
+					"Nada di setiap suku kata",
+					"Suku kata pendek dan terpotong, masing-masing dengan nadanya, tanpa sambungan antar kata."
+				]
+			]
+		],
+		"thai": [
+			"R menjadi L, akhir disederhanakan menjadi P, T, K, atau N, “sa-” sebelum gugus S, dan tekanan di suku kata terakhir.",
+			[
+				[
+					"R menjadi L, atau hilang",
+					"“red” menjadi “led”, “bring” menjadi “bing”, “fresh” menjadi “fet”, “three” menjadi “tee”, “frog” menjadi “fog”, “blue” menjadi “boo”."
+				],
+				[
+					"Akhir disederhanakan",
+					"Hanya sedikit bunyi yang bisa mengakhiri kata Thai: “call” menjadi “cawn”, “fresh” menjadi “fret”, “cheese” menjadi “cheet”, “bags” menjadi “bak”."
+				],
+				[
+					"“sa-poon”",
+					"Vokal sesudah S: “sa-poon”, “sa-now”, “sa-tella”, “sa-nack”, “sa-mall”."
+				],
+				[
+					"SH menjadi CH",
+					"“she” menjadi “chee”, “station” menjadi “stay-chan”."
+				],
+				[
+					"Tekanan di suku kata terakhir",
+					"Suku kata terakhir setiap kata panjang dan membawa naik atau turun: “Stel-LA”, “plas-TIC”."
+				]
+			]
+		],
+		"filipino": [
+			"R gaya Amerika tetapi diketuk; F menjadi P, V menjadi B, dan vokal “ah” yang terbuka.",
+			[
+				[
+					"F menjadi P, V menjadi B",
+					"“five” menjadi “pibe”, “fresh” menjadi “presh”, “frog” menjadi “prog”. Penutur muda sering menghindarinya."
+				],
+				[
+					"R ketuk, selalu diucapkan",
+					"R diucapkan di mana-mana seperti bahasa Inggris Amerika, tetapi dengan ketukan atau getaran singkat."
+				],
+				[
+					"“ah” terbuka",
+					"“snack”, “bags”, “plastic”, dan “ask” punya “ah” yang lebar: “snahk”, “bahgs”."
+				],
+				[
+					"TH menjadi T dan D",
+					"“things” menjadi “tings”, “these” menjadi “dese”, “brother” menjadi “brader”."
+				],
+				[
+					"Z menjadi S",
+					"“please” menjadi “pleass”, “cheese” menjadi “chiss”."
+				],
+				[
+					"Tegas dan rata",
+					"Suku kata bersih dan berketukan rata, tanpa embusan udara pada P, T, dan K."
+				]
+			]
+		],
+		"indonesian-malay": [
+			"Letupan akhir dipotong di tenggorokan, F dan V ke arah P, dan R getar.",
+			[
+				[
+					"Akhir dipotong di tenggorokan",
+					"P, T, K, B, D, atau G di akhir menjadi hambatan glotal: “big”, “snack”, “frog”, “Bob”, “red”."
+				],
+				[
+					"F dan V ke arah P",
+					"“five” menjadi “pife” atau “faif”."
+				],
+				[
+					"R getar",
+					"Orang Indonesia menggetarkan setiap R. Orang Malaysia sering mengikuti bahasa Inggris Britania dan menghilangkannya sesudah vokal."
+				],
+				[
+					"SH menjadi S, Z menjadi S atau J",
+					"“she” menjadi “see”, “please” menjadi “pleass”."
+				],
+				[
+					"Rata, suku kata terakhir panjang",
+					"Tekanan datar dan suku kata terakhir yang ditarik."
+				]
+			]
+		],
+		"african": [
+			"Afrika Barat dan Timur: sedikit vokal murni, TH menjadi T dan D, dan setiap suku kata berbobot penuh.",
+			[
+				[
+					"Sedikit vokal murni",
+					"“her” menjadi “heh” atau “ha”, “brother” menjadi “broda”, “snake” dengan “eh” yang stabil, “snow” dengan “oh” yang stabil."
+				],
+				[
+					"TH menjadi T dan D",
+					"“things” menjadi “tings”, “these” menjadi “dese”, “three” menjadi “tree”."
+				],
+				[
+					"Bobot penuh dari awal sampai akhir",
+					"Tidak ada suku kata yang diremas, dan nada bergerak bertingkat seperti bahasa bernada."
+				]
+			]
+		],
+		"west-african": [
+			"Nigeria, Ghana, Sierra Leone: tanpa R sesudah vokal, vokal “ah” terbuka, dan nada bertingkat yang bersifat tonal.",
+			[
+				[
+					"Tanpa R sesudah vokal",
+					"“store” menjadi “sto”, “for” menjadi “fo”, “brother” menjadi “broda”."
+				],
+				[
+					"“ah” terbuka",
+					"“snack”, “bags”, “ask”, dan “plastic” semuanya punya “ah” yang lebar, dan “six” terdengar seperti “seeks”."
+				],
+				[
+					"Gugus akhir dipangkas",
+					"“kids” menjadi “kid”, “things” menjadi “ting”, “slabs” menjadi “slab”."
+				],
+				[
+					"Nada bertingkat yang tonal",
+					"Nada tinggi dan rendah bergantian dari suku kata ke suku kata."
+				]
+			]
+		],
+		"ethiopian-eritrean": [
+			"Amhara dan Tigrinya: R getar, vokal diselipkan ke dalam gugus, dan konsonan ganda.",
+			[
+				[
+					"R getar, selalu diucapkan",
+					"Getaran yang jelas, juga sesudah vokal. Penutur Afrika Barat dan Timur biasanya menghilangkan R itu."
+				],
+				[
+					"Vokal di dalam gugus",
+					"“spoons” menjadi “sipoons” atau “ispoons”, “plastic” menjadi “pilastic”, “three” menjadi “tiree”."
+				],
+				[
+					"TH menjadi S dan Z, atau T dan D",
+					"“these” menjadi “zeez”, “things” menjadi “sings”."
+				],
+				[
+					"Konsonan tajam yang meletup",
+					"P, T, dan K bisa keluar dengan letupan keras, dan konsonan di tengah ditahan lama."
+				]
+			]
+		],
+		"east-african": [
+			"Kenya, Uganda, Tanzania: lima vokal murni, L dan R yang tertukar, dan tempo yang tenang dan rata.",
+			[
+				[
+					"Lima vokal murni",
+					"“her” menjadi “ha”, “brother” menjadi “bratha”, “six” menjadi “seeks”, “call” menjadi “col”."
+				],
+				[
+					"L dan R tertukar",
+					"Penutur Kikuyu dan bahasa Bantu lainnya mungkin mengucapkan “red” sebagai “led”, “please” sebagai “prease”, “frog” sebagai “flog”."
+				],
+				[
+					"Vokal tambahan",
+					"Vokal kecil sesudah konsonan akhir: “big-i”, “and-i”."
+				],
+				[
+					"SH dan S tertukar",
+					"“she” menjadi “see”, “fresh” menjadi “fres”, atau “cheese” menjadi “sheese”."
+				],
+				[
+					"Tenang dan rata",
+					"Tempo terukur dengan tekanan di suku kata kedua dari akhir."
+				]
+			]
+		]
+	},
+	"tips": {
+		"australian|new-zealand": "Dengarkan “six” dan “kids”. “seex” yang tegang itu Australia; “sux” dan “kuds” itu Selandia Baru. Lalu “red”: “rid” itu Selandia Baru.",
+		"american|canadian": "Perhatikan A. “plastic” dan “ask” orang Kanada terbuka ke arah “ah”, dan “bags” naik menjadi “baygs”. Paragraf ini tidak punya “about”, jadi kamu hanya punya vokal.",
+		"north-american|irish": "Keduanya mengucapkan setiap R. “things” dan “three” orang Irlandia dimulai dengan T di gigi, dan “snow” serta “snake” tidak meluncur.",
+		"north-american|scottish": "Keduanya mengucapkan setiap R, tetapi R Skotlandia diketuk atau digetarkan, dan “snow” serta “go” adalah “oh” yang ringkas.",
+		"english-england|australian": "Keduanya tanpa R sesudah vokal. “snake” Australia terbuka menjadi “snike” dan “five” menjadi “foive”, dan kalimat berita naik di akhir.",
+		"scottish|irish": "R Skotlandia diketuk dan keras, dan vokalnya pendek dan ringkas. R Irlandia halus, dan TH menjadi T: “tings”, “tree”.",
+		"scottish|northern-irish": "Kalimat berita Irlandia Utara naik di akhir dan R-nya melengkung, bukan diketuk. “snake” terbelah menjadi “snee-uk”.",
+		"irish|northern-irish": "Irlandia Utara naik di akhir kalimat berita dan mempertahankan TH sungguhan. Di Republik, TH menjadi T dan D.",
+		"england-south|england-north": "Dua kata yang menentukan. “ask”: “ahsk” panjang itu Selatan, “ask” pendek dan datar itu Utara. “brother”: “uh” terbuka itu Selatan, vokal “put” itu Utara.",
+		"english-england|south-african": "“with” dan “will” Afrika Selatan turun ke arah “wuth” dan “wull”, “red” naik ke arah “rid”, dan “ask” punya “ah” yang sangat dalam.",
+		"us-south|us-midwest": "“five” adalah ujiannya: “fahv” itu Selatan. “snee-ack” yang naik untuk “snack” menunjuk ke Danau-Danau Besar.",
+		"us-new-england|us-new-york": "Keduanya bisa menghilangkan R. New York menaikkan “call” dan “small” menjadi “caw-ul” yang sempit; Boston membuka “Bob” ke arah “Bawb” dan menjaga “call” lebih rendah.",
+		"us-west|us-midwest": "Dengarkan A yang naik di “snack” dan “ask” (Danau-Danau Besar) atau “oh” panjang yang stabil di “snow” (Midwest utara). Kalau tidak ada keduanya, pikirkan Barat.",
+		"spanish|portuguese": "Spanyol menambah vokal di depan: “eStella”, “espoons”. Portugis menambah di akhir: “biggy”, “froggy”, dan mengubah L akhir menjadi W: “caw” untuk “call”.",
+		"spanish|italian": "Spanyol menambah vokal sebelum gugus S (“eStella”) dan tidak punya Z. Italia menambah sesudah konsonan akhir (“big-a”) dan menghilangkan H.",
+		"spanish|french": "R yang menentukan: diketuk di ujung lidah itu Spanyol, dikumur di tenggorokan itu Prancis. Prancis juga menghilangkan H dan mengatakan “ze” untuk “the”.",
+		"french|italian": "Keduanya menghilangkan H. R Prancis di tenggorokan dan TH menjadi Z dan S; R Italia digetarkan, TH menjadi T dan D, dan sebuah vokal mengekor sesudah “big” dan “frog”.",
+		"italian|portuguese": "Keduanya menambah vokal di akhir. Portugis mengubah “meet” menjadi “meechy” dan “call” menjadi “caw”, dan mendengungkan vokalnya lewat hidung.",
+		"italian|romanian": "Rumania mempertahankan H yang kuat di “her” dan tidak menambah vokal sesudah “big” atau “frog”.",
+		"spanish|romanian": "Tidak ada “eStella” dalam bahasa Rumania, dan Z tidak bermasalah: “please” dan “cheese” berdengung di akhir.",
+		"german|dutch": "TH: Jerman mengatakan S dan Z (“sings”, “zeez”), Belanda mengatakan T dan D (“tings”, “dese”). W: V yang keras dalam bahasa Jerman, lebih lembut dalam bahasa Belanda. S Belanda berdesis.",
+		"german|scandinavian": "Nada Skandinavia melompat naik turun dan “cheese” condong ke “sheese”. Jerman lebih datar, dengan “ve vill” dan R tenggorokan.",
+		"dutch|scandinavian": "Belanda punya S yang berdesis dan akhir yang keras (“backs” untuk “bags”). Skandinavia punya nada seperti bernyanyi.",
+		"dutch-netherlands|dutch-belgium": "R di akhir “her” dan “store”: tebal dan terdengar Amerika di Belanda, diketuk di Flandria.",
+		"russian|polish": "H Rusia adalah “kh” (“kher”), L berat dan gelap, dan “y” terselip ke dalam “need”. Polandia punya L yang jernih dan tekanan tetap di suku kedua dari akhir.",
+		"russian|serbo-croatian": "Rusia mengeraskan akhir (“backs” untuk “bags”) dan melunakkan konsonan (“nyeed”). Serbia dan Kroasia menjaga akhir tetap bersuara dan konsonan tetap keras.",
+		"russian|bulgarian": "Bulgaria hanya sedikit memakai “y” Rusia di “need” dan “meet”, dan punya “uh” yang penuh dan gelap pada kata-kata kecil.",
+		"bulgarian|macedonian": "Bulgaria mengaburkan vokal tak bertekanan ke arah “uh”. Makedonia menjaga setiap vokal tetap jelas dan menarik tekanan ke awal kata.",
+		"arabic|persian": "P dan V. Arab: “blease”, “fife”. Persia punya kedua bunyi itu, tetapi mengubah W menjadi V (“ve vill”) dan mengatakan “eStella”.",
+		"arabic|turkish": "Arab mengubah P menjadi B dan V menjadi F. Turki mempertahankannya, mengubah W menjadi V, dan mengeraskan akhir: “Bop” untuk “Bob”.",
+		"persian|turkish": "Di mana vokal tambahannya. Persia menaruhnya di depan (“eStella”, “espoons”); Turki menyelipkannya ke dalam (“Sitella”, “sipoons”). Turki juga mengeraskan akhir.",
+		"arabic|hebrew": "R: digetarkan di ujung lidah dalam bahasa Arab, di tenggorokan dalam bahasa Ibrani. Bahasa Ibrani tidak kesulitan dengan P.",
+		"hindi-urdu|bengali": "Dalam bahasa Bengali, S menjadi SH (“shix”) dan F menjadi P beraspirasi (“phibe”). Hindi mempertahankan S dan F dan melengkungkan T dan D lebih kuat.",
+		"hindi-urdu|dravidian": "Logat India Selatan lebih cepat dan juga melengkungkan L dan N. Dengarkan “u” sesudah “and” dan “big”.",
+		"hindi-urdu|punjabi": "Nada Punjabi melompat tajam, dan vokal tambahan datang sesudah S: “sapoons” dibanding “ispoons” Hindi.",
+		"hindi-urdu|nepali": "Nepali memipihkan SH menjadi S (“see” untuk “she”, “fres” untuk “fresh”) dan nadanya lebih datar.",
+		"south-asian|middle-eastern": "T dan D. Melengkung dan hampa itu Asia Selatan. Kalau T dan D biasa tetapi R digetarkan keras atau P menjadi B, pikirkan Timur Tengah.",
+		"mandarin|cantonese": "Kanton memotong akhir dengan mendadak (“thick”, “snack”), mengubah R menjadi L atau W dan N menjadi L, dan tanpa R sesudah vokal. Mandarin utara melengkungkan R yang berat di “her”.",
+		"mandarin|japanese": "Jepang menaruh vokal sesudah setiap konsonan (“su-na-kku”) dan meleburkan L dan R menjadi satu ketukan. Mandarin menghilangkan akhir alih-alih menambahinya.",
+		"mandarin|korean": "F dan Z. Korea: “pibe” untuk “five”, “cheej” untuk “cheese”, dan “Bob” dimulai seperti “Pop”. Mandarin mempertahankan F dan mengubah TH menjadi S.",
+		"japanese|korean": "Jepang: L dan R satu ketukan, dan vokal ditambahkan di mana-mana (“fu-ro-ggu”). Korea: F menjadi P, Z menjadi J, dan L akhir jelas.",
+		"chinese|vietnamese": "Vietnam kehilangan lebih banyak akhir lagi (“fi” untuk “five”, “plea” untuk “please”) dan mengubah L akhir menjadi N: “cawn” untuk “call”.",
+		"mandarin-mainland|mandarin-taiwan": "R sesudah vokal: berat dan melengkung di daratan, tidak ada di Taiwan. Taiwan juga memipihkan SH menjadi S: “see” untuk “she”.",
+		"vietnamese|thai": "Thai mengubah R menjadi L (“led” untuk “red”), menambah “sa-” sebelum gugus S, dan menekan suku kata terakhir. Vietnam hanya menghilangkan akhir.",
+		"filipino|vietnamese": "Bahasa Inggris Filipina mempertahankan akhirnya, mengucapkan setiap R dengan ketukan, dan mungkin mengatakan “pibe” untuk “five”. Dalam bahasa Vietnam, akhirnya hilang.",
+		"filipino|indonesian-malay": "Bahasa Inggris Filipina punya “ah” terbuka di “snack” dan “bags”. Bahasa Indonesia memotong “big” dan “frog” dengan hambatan glotal.",
+		"thai|indonesian-malay": "R Thai menjadi L dan suku kata terakhir panjang dan bertekanan. R Indonesia digetarkan.",
+		"west-african|east-african": "Logat Afrika Timur lebih tenang, mungkin menukar L dan R (“led” untuk “red”), dan menambah vokal sesudah “big”. Afrika Barat punya nada bertingkat yang tonal.",
+		"west-african|ethiopian-eritrean": "R sesudah vokal: tidak ada di Afrika Barat (“sto” untuk “store”), digetarkan di Etiopia. Penutur Etiopia juga memecah gugus: “sipoons”.",
+		"arabic-gulf|arabic-levant": "TH: penutur Teluk mempertahankannya. Orang kota dari Lebanon, Suriah, dan Yordania mengatakan “sings” dan “zeez”.",
+		"spanish-spain|spanish-latam": "TH dan S. Spanyol: TH yang bagus di “things” dan S yang tebal dan berdesis. Amerika Latin: “tings” atau “sings”, dan S yang ringan.",
+		"french-france|french-canada": "TH: “ze” dan “sings” di Prancis, “de” dan “tings” di Quebec.",
+		"romance|slavic": "W dan H. Penutur Slavia mengatakan “ve vill” dan H yang kasar; penutur bahasa Roman mempertahankan W dan melemahkan H. Akhir Slavia mengeras: “backs” untuk “bags”.",
+		"germanic|slavic": "Keduanya mengeraskan akhir dan mengatakan V untuk W. R Slavia digetarkan dan I pendek menjadi “ee” (“seeks”). Irama Jermanik lebih dekat ke bahasa Inggris.",
+		"romance|middle-eastern": "Dengarkan bunyi tenggorokan dan R getar yang keras (Timur Tengah) dibanding vokal bersih dan P, T, K yang lembut (Roman). “blease” untuk “please” itu Arab.",
+		"east-asian|southeast-asian": "Keduanya kehilangan akhir. Asia Tenggara kehilangan lebih banyak dan memotong setiap suku kata lebih pendek; Jepang dan Korea justru menambah vokal.",
+		"east-asian|south-asian": "Logat Asia Selatan mempertahankan akhirnya, melengkungkan T dan D, dan mengalir seperti bernyanyi. Logat Asia Timur lebih terputus-putus dan menghilangkan atau mengubah akhirnya."
+	}
+}

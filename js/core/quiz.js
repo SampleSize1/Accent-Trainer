@@ -1,3 +1,4 @@
+// @ts-check
 /* Tests: a fixed list of questions on voices never used in practice, and the scoring of it. */
 import { shuffle } from './rng.js';
 
@@ -56,6 +57,7 @@ function spread(questions) {
  *            misses: { index: number, truth: string, guess: string|null }[] }}
  */
 export function scoreTest(questions, answers) {
+	/** @type {Record<string, { n: number, ok: number }>} */
 	const byOption = {};
 	const misses = [];
 	let score = 0;

@@ -1,0 +1,2189 @@
+{
+	"ui": {
+		"home_aria": "A SampleSize_1 kezdőlapja",
+		"sub": "Tanítsd meg a füled megkülönböztetni az akcentusokat",
+		"modes_aria": "Mód",
+		"mode.progress": "Haladás",
+		"stat_acc": "Pontosság",
+		"stat_streak": "Sorozat",
+		"stat_heard": "Hallott hangok",
+		"course": "Tananyag",
+		"settings": "Beállítások",
+		"clean_exit": "Kilépés a tiszta nézetből",
+		"done": "Kész",
+		"level_n": "{n}. szint",
+		"level_yours": "Saját szint",
+		"your_own": "Saját",
+		"change_set": "A készlet módosítása",
+		"pick_yourself": "Válassz akcentusokat magad",
+		"clip_length": "Részlet hossza",
+		"help.learn": "Hallgasd meg az egyes akcentusokat, és nézd meg, mi árulja el őket. Tegyél kettőt egymás mellé, hogy halld a különbséget.",
+		"help.practice": "Hallgass meg egy hangot, és válaszd ki az akcentusát. Minden alkalommal látod a választ, és amelyiket elvéted, az gyakrabban visszatér.",
+		"clip.short": "Rövid",
+		"clip.medium": "Közepes",
+		"clip.full": "Teljes",
+		"clip_note.short": "Rövid részlet",
+		"clip_note.medium": "Közepes részlet",
+		"clip_note.full": "Teljes részlet",
+		"clips.short": "rövid részletek",
+		"clips.medium": "közepes részletek",
+		"clips.full": "teljes részletek",
+		"length_hint_phrase": "A rövidebb részletek nehezebbek. A rövid részlet egyetlen mondatrész, a felolvasás bármely pontjáról.",
+		"length_hint_start": "A rövidebb részletek nehezebbek. A rövid részlet a felolvasás első hat másodperce.",
+		"hints_label": "Tippek a válaszoknál",
+		"hints_title": "Minden akcentus egysoros leírása a neve alatt (H)",
+		"autoplay_label": "Automatikus lejátszás",
+		"autoplay_title": "Minden felvétel elindul, amint megjelenik a kérdése",
+		"this_set": "Ez a készlet",
+		"open_in_learn": "Megnyitás a Felfedezésban: {name}",
+		"dropped": {
+			"one": "Egyelőre kimarad: {names}. Az archívumban kevesebb mint {min} hang van ({counts}).",
+			"other": "Egyelőre kimaradnak: {names}. Az archívumban kevesebb mint {min} hang van ({counts})."
+		},
+		"best_at": "Legjobb teszt ({clips}): {score}/{total}",
+		"no_best": "Ezzel a részlethosszal még nem volt teszt",
+		"clean_view": "Tiszta nézet",
+		"keys_hint": "<kbd>Space</kbd> lejátszás · <kbd>1</kbd>–<kbd>9</kbd> válasz · <kbd>Enter</kbd> tovább · <kbd>H</kbd> tippek · <kbd>C</kbd> tiszta nézet",
+		"credit": "Felvételek: {archive}, Steven H. Weinberger, George Mason University, {licence}. Mindenki ugyanazt a bekezdést olvassa fel. Készítette: @samplesize_1.",
+		"mastery.mastered": "Elsajátítva",
+		"mastery.strong": "Erős",
+		"mastery.learning": "Tanulja",
+		"mastery.started": "Elkezdve",
+		"mastery.new": "Új",
+		"play_recording": "A felvétel lejátszása",
+		"passage_aria": "A bekezdés, amelyet minden beszélő felolvas",
+		"shared_by": "Közös ezekben az akcentusokban: {name}",
+		"sex_f": "Nő",
+		"sex_m": "Férfi",
+		"born_in": "születési hely: {place}",
+		"speaker_native": "{who}.",
+		"speaker_l2": "{who}. Anyanyelv: {l1}{onset}.",
+		"onset_birth": ", angol születése óta",
+		"onset_age": ", angol {n} éves kora óta",
+		"l2_english": "Angol második nyelvként",
+		"pair_name": "{a} vagy {b}?",
+		"your_own_set": "A saját készleted",
+		"custom_blurb": "Az akcentusok, amelyeket magad választottál.",
+		"cancel": "Mégse",
+		"compare": "Összehasonlítás",
+		"full_reading": "Teljes felolvasás",
+		"varieties": "Változatok",
+		"any_accent": "Bármely akcentus",
+		"compare_with": "Összehasonlítás ezzel",
+		"nothing": "Semmi",
+		"accents_group": "Akcentusok",
+		"languages_group": "További nyelvek, meghallgatásra",
+		"no_recordings": "Ehhez az akcentushoz még nincs felvétel.",
+		"play_opening": "Az első sorok lejátszása: {name}",
+		"play_voice": "Ennek a hangnak a lejátszása: {name}",
+		"voice_n": "{i}/{n}. hang",
+		"next_voice": "Következő hang",
+		"previous": "Előző",
+		"listen_for": "Mire figyelj",
+		"no_notes_language": "Ehhez a nyelvhez még nincsenek hallgatási jegyzetek. Hallgass meg több hangot, és keresd, mi a közös bennük.",
+		"cue_hint": "Válassz egy jegyet, hogy kivilágítsa a szavakat, ahol hallható. Ezek hajlamok: egy folyékonyan beszélő talán csak egyet-kettőt mutat.",
+		"keys_learn": "A <kbd>Space</kbd> lejátszik, az <kbd>N</kbd> a következő hangra lép.",
+		"compare_hint": "Minden kerek gomb ugyanazokat az első sorokat játssza le, így oda-vissza válthatsz ugyanazokon a szavakon. A <kbd>←</kbd> az elsőt, a <kbd>→</kbd> a másodikat játssza.",
+		"quickest_test": "A leggyorsabb teszt",
+		"side_by_side": "Egymás mellett",
+		"no_notes_pair": "Az egyikhez nincsenek hallgatási jegyzetek, így nincs mit egymás mellé tenni. Hasonlítsd össze őket füllel.",
+		"answers_aria": "Válaszok",
+		"need_two": "Válassz legalább két akcentust, hogy gyakorold a megkülönböztetésüket.",
+		"need_voices": "Ehhez a készlethez két akcentus kell, mindkettőhöz legalább {min} hanggal, és az elérhető felvételek ezt még nem fedik le.",
+		"pick_accents": "Akcentusok választása",
+		"which_accent": "Melyik akcentus ez?",
+		"play_space": "A felvétel lejátszása (Space)",
+		"listen_choose": "Hallgasd meg, aztán válassz.",
+		"question_n": "{n}. kérdés",
+		"second_try": "újra, második próbálkozásra",
+		"practice_intro": "Meghallgatsz egy felvételt, és választasz ezek közül: {names}. Minden válasz után látod, ki beszélt, és mi árulja el az akcentust. Az elrontott akcentusok gyakrabban jönnek, és egy elrontott felvétel néhány kérdés múlva visszajön.",
+		"fact.accents": "akcentus",
+		"fact.practice_voices": "gyakorló hang",
+		"fact.recent": "friss pontosság",
+		"fact.level": "a szinted",
+		"carry_on": "Gyakorlás folytatása",
+		"start_practising": "Gyakorlás indítása",
+		"learn_first": "Előbb fedezd fel ezeket az akcentusokat",
+		"right_name": "Helyes: {name}",
+		"it_was": "Ez volt: {name}",
+		"hear_again": "Hallgasd meg újra (Space)",
+		"you_chose": "ezt választottad: {name}",
+		"tell_apart": "Különböztesd meg őket",
+		"next": "Tovább",
+		"hear_voice": "Hallgass meg egy hangot ezzel az akcentussal: {name}",
+		"compare_two": "A kettő összehasonlítása",
+		"flag_aria": "A felvétel megjelölése",
+		"flag_title": "Ez a felvétel ezentúl maradjon ki",
+		"flag_pick": "Megjelölés…",
+		"flag.unclear": "Az akcentus nehezen hallható",
+		"flag.mislabelled": "Más akcentusnak hangzik",
+		"flag.bad audio": "Rossz hangminőség",
+		"gives_away": "Mi árulja el: {name}",
+		"trouble_title": "A felvételek nem töltődnek be",
+		"trouble_text": "Több felvételt egymás után nem sikerült lejátszani. Ellenőrizd a kapcsolatot; ha van internet, a Speech Accent Archive oldala lehet, hogy épp nem elérhető.",
+		"try_again": "Újra",
+		"test_lede": "Hangok, amelyekkel még sosem gyakoroltál, és a végéig nincs visszajelzés.",
+		"test_intro": "Mindegyik akcentusról ({names}) {n} kérdés jön. Minden negyedik hangot kihagyunk a Tanulásból ehhez, így a pontszám azt mutatja, hogy az akcentust ismered-e, nem az embereket.",
+		"fact.questions": "kérdés",
+		"fact.clip_length": "részlethossz",
+		"fact.best": "eddigi legjobb",
+		"fact.best_time": "legjobb idő",
+		"start_test": "A teszt indítása",
+		"question_of": "{i}/{n}. kérdés",
+		"end_test": "A teszt befejezése",
+		"result_eyebrow": "Teszteredmény · {set}",
+		"fact.guessing": "találgatással",
+		"borrowed": "{n} hang a Tanulásban is szerepel, mert az egyik akcentushoz kevés felvétel van.",
+		"th_accent": "Akcentus",
+		"th_right": "Helyes",
+		"practise_set": "Ennek a készletnek a gyakorlása",
+		"missed": {
+			"=1": "Amit elrontottál",
+			"other": "A {n} elrontott"
+		},
+		"play": "Lejátszás",
+		"chose": "Ezt választottad: {name}",
+		"not_answered": "Nincs válasz",
+		"end_title": "Befejezed a tesztet?",
+		"end_yes": "A teszt befejezése",
+		"end_no": "Folytatom",
+		"end_message": "Eddig {n}/{total} kérdésre válaszoltál. A korán befejezett teszt nem kap pontszámot.",
+		"how_doing": "Hogy áll a füled",
+		"nothing_yet": "Még nincs mit mutatni",
+		"nothing_text": "Gyakorolj egy készletet, és itt gyűlik a pontosságod, a gyenge pontjaid és a teszteredményeid. Minden csak ebben a böngészőben marad: nincs fiók, semmi sem megy el sehova.",
+		"fact.answers": "gyakorló válasz",
+		"fact.right": "helyes összesen",
+		"heard_of": "{n}/{total}",
+		"fact.heard": "hallott hang",
+		"fact.sets": "elkezdett készlet",
+		"sets": "Készletek",
+		"th_set": "Készlet",
+		"th_mastery": "Elsajátítás",
+		"th_recent": "Friss",
+		"th_best": "Legjobb teszt",
+		"mixups": "Akcentusok, amelyeket összekeversz",
+		"mixups_text": "Gyakorolj egy párt külön: két válasz, sok hang, amíg a különbség nyilvánvaló nem lesz.",
+		"heard_as": "{truth}, amit így hallottál: {guess}",
+		"mix_count": {
+			"one": "{n} alkalommal, a kérdezett {name} felvételek {pct}-ánál",
+			"other": "{n} alkalommal, a kérdezett {name} felvételek {pct}-ánál"
+		},
+		"drill_pair": "Ennek a párnak a gyakorlása",
+		"flagged": "Megjelölt felvételek",
+		"flagged_text": "Ezek kimaradnak a Felfedezésból, a Tanulásból és a Tesztből. Másold ki a listát, hogy mindenkinél kikerüljenek az eszközből (a build mappa kizárási fájljába kerül).",
+		"put_back": "Visszarakás",
+		"copy_list": "Lista másolása",
+		"start_over": "Újrakezdés",
+		"start_over_text": "Törli a válaszaidat, a teszteredményeidet és a hallott hangok listáját. A beállítások és a megjelölt felvételek maradnak.",
+		"clear_mine": "A haladásom törlése",
+		"reset_title": "Törlöd a haladásodat?",
+		"reset_yes": "Törlés",
+		"reset_no": "Megtartom",
+		"reset_message": "A válaszaid, a teszteredményeid és a hallott hangok listája törlődik ebből a böngészőből. Ez nem vonható vissza.",
+		"custom_intro": "Jelöld be az akcentusokat, amelyeket meg akarsz különböztetni: kettőt egy gyakorláshoz, többet kihívásnak. Egy akcentushoz {min} hang kell; a mellette álló szám mutatja, mennyi van.",
+		"tick_two": "Jelölj be legalább kettőt.",
+		"n_accents": {
+			"one": "{n} akcentus",
+			"other": "{n} akcentus"
+		},
+		"use_these": "Ezek használata",
+		"toast_replaced": "Ez a felvétel nem töltődött be, itt egy másik hang.",
+		"toast_dropped": "Ez a felvétel nem töltődött be, ezért a kérdés kimaradt.",
+		"toast_failed": "Ez a felvétel nem töltődött be.",
+		"toast_flagged": "Megjelölve. Ez a felvétel ezentúl kimarad.",
+		"toast_clip_locked": "A részlethossz a teszt végéig nem változik.",
+		"toast_copied": "Kimásolva. Illeszd be a source/exclude.json fájlba a \"speakers\" alá.",
+		"toast_copy_failed": "Nem sikerült másolni. Jelöld ki a listát, és másold kézzel.",
+		"toast_no_copy": "Ebben a böngészőben nem lehet másolni."
+	},
+	"levels": {
+		"1": [
+			"A világ részei",
+			"A legdurvább felosztás. Kezdd itt."
+		],
+		"2": [
+			"Országok és nyelvek",
+			"Egy lépéssel finomabb: melyik nyelv vagy melyik ország."
+		],
+		"3": [
+			"Közeli szomszédok",
+			"Akcentusok, amelyeknek a hangjai nagyrészt közösek."
+		],
+		"4": [
+			"Régiók",
+			"Változatok egy országon vagy egy nyelven belül."
+		]
+	},
+	"decks": {
+		"world-english": [
+			"Angol szerte a világon",
+			"Akik angolul beszélve nőttek fel. Honnan valók?"
+		],
+		"world-regions": [
+			"A világ melyik része?",
+			"Akik második nyelvként tanultak angolul. Melyik régióból valók?"
+		],
+		"europe-west": [
+			"Nyugat-Európa",
+			"Nyugat-Európa hat nagy nyelve."
+		],
+		"asia": [
+			"Ázsián át",
+			"Az Öböltől Japánig."
+		],
+		"world-regions-all": [
+			"Mind a nyolc régió",
+			"A teljes térkép, Délkelet-Ázsiával és Afrikával."
+		],
+		"famous-ten": [
+			"Tíz híres akcentus",
+			"Azok a második nyelvi akcentusok, amelyeket a legtöbben próbálnak kitalálni."
+		],
+		"east-asia": [
+			"Kelet-Ázsia",
+			"Kínai, japán vagy koreai, és melyik kínai."
+		],
+		"southeast-asia": [
+			"Délkelet-Ázsia",
+			"Négy akcentus, amely mind elnyeli a szóvégeket, mindegyik a maga módján."
+		],
+		"romance": [
+			"Újlatin nyelvek",
+			"Öt akcentus ugyanazzal az egyenletes ritmussal."
+		],
+		"germanic": [
+			"Germán nyelvek",
+			"Enyhe akcentusok, amelyek egy-egy hangban rejtőznek."
+		],
+		"slavic": [
+			"Szláv nyelvek",
+			"Az orosz és szomszédai."
+		],
+		"middle-east": [
+			"Közel-Kelet",
+			"Négy nem rokon nyelv, amelyeket gyakran egy kalap alá vesznek."
+		],
+		"south-asia": [
+			"Dél-Ázsia",
+			"A legnehezebb szomszédok: szinte mindenük közös."
+		],
+		"africa": [
+			"Afrika",
+			"Nyugat, Kelet és az Afrika szarva."
+		],
+		"britain-ireland": [
+			"Nagy-Britannia és Írország",
+			"Észak- vagy Dél-Anglia, Skócia, Wales vagy az ír határ egyik oldala."
+		],
+		"north-america": [
+			"Amerikai vagy kanadai?",
+			"Hírhedten nehéz páros."
+		],
+		"down-under": [
+			"Ausztrál vagy új-zélandi?",
+			"Egy magánhangzó dönti el."
+		],
+		"us-regions": [
+			"Az Egyesült Államok régiói",
+			"Öt régió. A fiatalabbaknál kicsik a különbségek."
+		],
+		"spanish-varieties": [
+			"Spanyolország vagy Latin-Amerika?",
+			"Spanyolul beszélők az Atlanti-óceán két partjáról."
+		],
+		"arabic-varieties": [
+			"Arab: három régió",
+			"Az Öböl, a Levante és Irak, vagy Észak-Afrika."
+		],
+		"dutch-varieties": [
+			"Hollandia vagy Flandria?",
+			"Hollandul beszélők a határ két oldaláról."
+		],
+		"french-varieties": [
+			"Franciaország vagy Québec?",
+			"Franciául beszélők Európából vagy Kanadából."
+		],
+		"mandarin-varieties": [
+			"Szárazföldi Kína vagy Tajvan?",
+			"Mandarinul beszélők a szárazföldről vagy Tajvanról."
+		]
+	},
+	"accents": {
+		"native": "Angol anyanyelvűek",
+		"north-american": "Észak-amerikai",
+		"american": "Amerikai",
+		"us-south": "Az USA déli része",
+		"us-new-england": "Új-Anglia",
+		"us-new-york": "New York",
+		"us-midwest": "Középnyugat és a Nagy-tavak",
+		"us-west": "Az USA nyugati része",
+		"canadian": "Kanadai",
+		"british-irish": "Brit és ír",
+		"scottish": "Skót",
+		"welsh": "Walesi",
+		"northern-irish": "Észak-ír",
+		"english-england": "Angol (Anglia)",
+		"england-south": "Dél-Anglia",
+		"england-north": "Észak-Anglia és Midlands",
+		"irish": "Ír",
+		"australasian": "Ausztrál és új-zélandi",
+		"australian": "Ausztrál",
+		"new-zealand": "Új-zélandi",
+		"caribbean": "Karibi",
+		"south-african": "Dél-afrikai",
+		"l2": "Angol mint második nyelv",
+		"romance": "Újlatin",
+		"spanish": "Spanyol",
+		"spanish-spain": "Spanyol (Spanyolország)",
+		"spanish-latam": "Spanyol (Latin-Amerika)",
+		"portuguese": "Portugál",
+		"french": "Francia",
+		"french-france": "Francia (Európa)",
+		"french-canada": "Francia (Kanada)",
+		"italian": "Olasz",
+		"romanian": "Román",
+		"germanic": "Germán",
+		"german": "Német",
+		"dutch": "Holland",
+		"dutch-netherlands": "Holland (Hollandia)",
+		"dutch-belgium": "Holland (Flandria)",
+		"scandinavian": "Skandináv",
+		"slavic": "Szláv",
+		"russian": "Orosz",
+		"ukrainian": "Ukrán",
+		"polish": "Lengyel",
+		"czech-slovak": "Cseh és szlovák",
+		"bulgarian": "Bolgár",
+		"macedonian": "Macedón",
+		"serbo-croatian": "Szerb, horvát és bosnyák",
+		"middle-eastern": "Közel-keleti",
+		"arabic": "Arab",
+		"arabic-gulf": "Öböl-menti arab",
+		"arabic-levant": "Levante és Irak",
+		"arabic-north-africa": "Észak-afrikai arab",
+		"persian": "Perzsa",
+		"turkish": "Török",
+		"hebrew": "Héber",
+		"kurdish": "Kurd",
+		"south-asian": "Dél-ázsiai",
+		"hindi-urdu": "Hindi és urdu",
+		"bengali": "Bengáli",
+		"nepali": "Nepáli",
+		"punjabi": "Pandzsábi",
+		"gujarati": "Gudzsaráti",
+		"dravidian": "Dél-indiai",
+		"pashto": "Pastu",
+		"east-asian": "Kelet-ázsiai",
+		"chinese": "Kínai",
+		"mandarin": "Mandarin",
+		"mandarin-mainland": "Mandarin (szárazföldi Kína)",
+		"mandarin-taiwan": "Mandarin (Tajvan)",
+		"cantonese": "Kantoni",
+		"japanese": "Japán",
+		"korean": "Koreai",
+		"mongolian": "Mongol",
+		"southeast-asian": "Délkelet-ázsiai",
+		"vietnamese": "Vietnámi",
+		"thai": "Thai",
+		"filipino": "Filippínó",
+		"indonesian-malay": "Indonéz és maláj",
+		"african": "Afrikai",
+		"west-african": "Nyugat-afrikai",
+		"ethiopian-eritrean": "Etióp és eritreai",
+		"east-african": "Kelet-afrikai"
+	},
+	"kinds": {
+		"r": "R hang",
+		"th": "TH hang",
+		"vowel": "Magánhangzók",
+		"l": "L hang",
+		"t": "T hang",
+		"final": "Szóvégek",
+		"cluster": "Mássalhangzó-torlódás",
+		"vw": "V és W",
+		"stops": "P, T, K, B, D, G",
+		"sib": "S, Z, SH, CH",
+		"h": "H",
+		"ng": "NG",
+		"rhythm": "Ritmus és dallam"
+	},
+	"notes": {
+		"native": [
+			"Anyanyelvi angol. A kis szavak összezsugorodnak, a hangsúlyosak viszik a ritmust.",
+			[
+				[
+					"A kis szavak szinte eltűnnek",
+					"Az anyanyelvi beszélők összenyomják a kis szavakat: a “to”, “of”, “and”, “a”, “for”, “at” gyors, semleges “uh”-vá válik. Aki második nyelvként beszél angolul, általában teljes súllyal mondja őket."
+				]
+			]
+		],
+		"north-american": [
+			"Minden R hallatszik, és a magánhangzók közti T gyors D-vé válik.",
+			[
+				[
+					"Minden R hallatszik",
+					"A magánhangzó utáni R teljesen hallatszik, felgöngyölt vagy hátrahajlított nyelvvel."
+				],
+				[
+					"A T gyors D lesz",
+					"A “meet her” “meeder”-ré olvad: a T csak egy puha koppintás, nem éles T."
+				],
+				[
+					"Egy lapos A",
+					"Az “ask”, “plastic”, “snack” és “bags” mind a “cat” lapos A-ját kapja. Az “ask”-ben nincs hosszú “ah”."
+				],
+				[
+					"Nyílt “ah” a rövid O helyén",
+					"A “Bob” úgy szól, mint “Bahb”, a “frog” pedig nyílt, ajakkerekítés nélkül."
+				]
+			]
+		],
+		"american": [
+			"Az észak-amerikai alap. A régió főleg a magánhangzókban hallatszik.",
+			[
+				[
+					"Az A alacsony marad G előtt",
+					"Az északi Középnyugaton kívül a “bags” ugyanazt az A-t tartja, mint a “snack”. A kanadai “bags” gyakran “baygs” felé csúszik."
+				],
+				[
+					"A régió a magánhangzókban van",
+					"A mássalhangzók alig változnak az USA-ban. Ha egy amerikait el akarsz helyezni, figyeld a “five”, “call”, “Bob”, “bags” és “spoons” szavakat."
+				]
+			]
+		],
+		"us-south": [
+			"Lassabb, vontatott beszéd: a “five” “fahv”-vá laposodik, a rövid magánhangzók kettéhúzódnak.",
+			[
+				[
+					"A “five” ellaposodik",
+					"A “five” kettőshangzója eltűnik: “fahv”. Ez a Dél legmegbízhatóbb jele."
+				],
+				[
+					"A vontatás",
+					"A rövid magánhangzók megnyúlnak és kettéválnak: a “red” “ray-ud”, a “kids” “kee-uds”, a “bags” “bay-ugs” felé."
+				],
+				[
+					"Az E I lesz N előtt",
+					"A “Wednesday” úgy kezdődik, mint “Win-”; a “things” és “bring” a “thangs” és “brang” felé hajlik."
+				],
+				[
+					"Előretolt OO és OH",
+					"A “spoons”, “blue” és “scoop” a száj elején kezdődik, a “snow” és “go” pedig “eh” színezettel indul."
+				],
+				[
+					"Ráérős dallam",
+					"Lassabb tempó hosszú hangsúlyos szótagokkal és nagy fel-le mozgással."
+				]
+			]
+		],
+		"us-new-england": [
+			"Kelet-Új-Angliában elmaradhat az R, és a “Bob” magánhangzója kerek lehet.",
+			[
+				[
+					"Az R elmaradhat",
+					"Boston körül és a parton a “store” “stoah” lesz, a “her” elveszíti az R-t. Sok fiatal megtartja, így a hiánya többet mond, mint a jelenléte."
+				],
+				[
+					"A “Bob” és a “call” egyforma",
+					"A “Bob”, “frog”, “call” és “small” egy kerek magánhangzón osztozik, így a “Bob” a “Bawb” felé hajlik."
+				],
+				[
+					"Széles A az “ask”-ben",
+					"A hagyományos beszélők hosszabb, nyíltabb “ah”-t adnak az “ask”-nek."
+				]
+			]
+		],
+		"us-new-york": [
+			"Felemelt, kerek “aw” a “call” és “small” szavakban, és kettéváló rövid A.",
+			[
+				[
+					"Felemelt “aw”",
+					"A “call”, “small”, “also” és “store” magas, kerek, befelé csúszó magánhangzót kap: “caw-ul”, “smaw-ul”."
+				],
+				[
+					"Két különböző rövid A",
+					"Az “ask”, “bags” és “slabs” feszes és felemelt (“eh-uhsk”), a “snack” viszont lapos marad. Ha egy beszélőnél mindkettőt hallod, az New York ujjlenyomata."
+				],
+				[
+					"Az R elmaradhat",
+					"A hagyományos New York-i beszéd elhagyja a magánhangzó utáni R-t: a “brother” “bruthuh” lesz. Ugyanannál a beszélőnél hol megvan, hol nincs."
+				],
+				[
+					"A TH D és T felé",
+					"A “these” és “the” D-szerű hanggal kezdődhet, a “things” T-szerűvel."
+				]
+			]
+		],
+		"us-midwest": [
+			"A Nagy-tavak városai felemelik a “snack” A-ját; az északi Középnyugat hosszú, tiszta O-t tart.",
+			[
+				[
+					"Felemelt A",
+					"Chicago, Detroit és Cleveland környékén a “snack”, “ask” és “plastic” A-ja “ee-ah” felé mászik: “snee-ack”."
+				],
+				[
+					"A “Bob” előrébb kerül",
+					"Ugyanezekben a városokban a “Bob” a “Bab” felé csúszik."
+				],
+				[
+					"Hosszú, tiszta O",
+					"Minnesota és Wisconsin a “snow”, “go” és “also” szavakat egy hosszú, egyenletes “oh”-ként tartja, a “bags” pedig “baygs”-re emelkedik."
+				],
+				[
+					"Erős R",
+					"Teljesen kimondva, gyakran kicsit keményebben, mint a partokon."
+				]
+			]
+		],
+		"us-west": [
+			"A legkevésbé jellegzetes amerikai hangzás. A “Bob” és a “call” egy magánhangzón osztozik, az OO elöl kezdődik.",
+			[
+				[
+					"A “Bob” és a “call” egyforma",
+					"A “call”, “small”, “Bob” és “frog” mind egy nyílt, kerekítetlen “ah”-n osztozik."
+				],
+				[
+					"Előretolt OO",
+					"Főleg Kaliforniában a “spoons”, “blue” és “scoop” elöl kezdődik, közel a “spewns”-hoz."
+				],
+				[
+					"Az A lejjebb kerül, kivéve N előtt",
+					"Az “ask” és “snack” “ahsk” felé nyílik, az “and” és “can” viszont feszes marad."
+				],
+				[
+					"Semmi sem tűnik ki",
+					"Nincs elhagyott R, nincs vontatás, nincs felemelt magánhangzó. Az egyéb jelek hiánya maga a jel."
+				]
+			]
+		],
+		"canadian": [
+			"Közel az USA nyugatához, alacsonyabb, hátrébb húzott A-val és “baygs”-re emelkedő “bags”-szel.",
+			[
+				[
+					"A “bags” emelkedik",
+					"G előtt az A felmászik: a “bags” a “baygs” felé."
+				],
+				[
+					"Hátrahúzott A",
+					"Az “ask”, “snack” és “plastic” “ah” felé nyílik: “plahstic”. Ez a Canadian Shift."
+				],
+				[
+					"A “Bob” és a “call” egyforma",
+					"A “Bob”, “frog”, “call”, “small” és “also” egy enyhén kerek magánhangzón osztozik."
+				],
+				[
+					"Egyenletesebb hosszú magánhangzók",
+					"A prérin a “snow”, “go” és “maybe” kevésbé csúszik, mint az USA nagy részén."
+				],
+				[
+					"A híres jel hiányzik",
+					"A szövegben nincs “about” vagy “house”, így a kanadaiakat elárulni szokott felemelt OU soha nem jön elő. Az A magánhangzóknak kell dolgozniuk."
+				]
+			]
+		],
+		"british-irish": [
+			"Éles T a “meet her”-ben. Az R, az “ask” A-ja és a “brother” magánhangzója választja szét a régiókat.",
+			[
+				[
+					"A T T marad",
+					"A “meet her” valódi T-t vagy gégezárat kap, soha nem az amerikai D-t."
+				],
+				[
+					"Rövid, kerek O",
+					"A “Bob” és a “frog” rövid, kerek O-t kap, előretolt ajkakkal."
+				]
+			]
+		],
+		"scottish": [
+			"Pergetett R minden R helyén, és rövid, tiszta, csúszás nélküli magánhangzók.",
+			[
+				[
+					"Pergetett R mindenhol",
+					"Minden R hallatszik, gyors koppintásként vagy rövid pergésként, magánhangzó után is."
+				],
+				[
+					"Tiszta, kurta magánhangzók",
+					"A “snow” és a “go” sima “oh”; a “snake” és a “train” sima “eh”. A végén nincs csúszás."
+				],
+				[
+					"Előretolt OO",
+					"A “spoons”, “blue” és “scoop” egészen elöl képződik, mint a francia “u”."
+				],
+				[
+					"Egy rövid A",
+					"Az “ask”, “plastic”, “snack” és “bags” egy rövid, nyílt A-n osztozik."
+				],
+				[
+					"Sötét L mindenhol",
+					"Az L vastag a szótag elején is."
+				]
+			]
+		],
+		"welsh": [
+			"Éneklő dallam, amely a hangsúlyos szótagon emelkedik, és hosszú, tiszta magánhangzók.",
+			[
+				[
+					"Az éneklés",
+					"A hangmagasság felugrik a hangsúlyos szótagon és ott marad, éneklő vonalat adva."
+				],
+				[
+					"Hosszú, tiszta magánhangzók",
+					"A “snow”, “go”, “snake” és “train” egyenletesen, csúszás nélkül szól."
+				],
+				[
+					"Megnyújtott belső mássalhangzók",
+					"A szó közepén álló mássalhangzó kitartott: “Stel-la”."
+				],
+				[
+					"Magánhangzó után nincs R, máshol pergetett",
+					"A “her” és a “store” elveszíti az R-t; a “three” és a “red” könnyű koppintást kap."
+				]
+			]
+		],
+		"northern-irish": [
+			"Kemény R, a száj elején képzett OO, és a végén emelkedő kijelentések.",
+			[
+				[
+					"Emelkedő kijelentések",
+					"Az egyszerű kijelentések felfelé végződnek, ahol a legtöbb akcentus lefelé megy."
+				],
+				[
+					"Nagyon előretolt OO",
+					"A “spoons”, “blue” és “scoop” szinte úgy szól, mint “spyoons”."
+				],
+				[
+					"A “snake” kettéválik",
+					"A “snake”, “train” és “station” a “snee-uk”, “tree-un” felé mozdul."
+				],
+				[
+					"Kemény R",
+					"Minden R hallatszik, erősen hátrahajlítva, közelebb az amerikaihoz, mint a skóthoz."
+				],
+				[
+					"Lesüllyedt rövid I",
+					"A “six”, “big” és “kids” a “sex”, “beg”, “keds” felé süllyed."
+				]
+			]
+		],
+		"english-england": [
+			"Magánhangzó után eltűnik az R, és a “snow” semleges “uh”-ból indul.",
+			[
+				[
+					"Magánhangzó után nincs R",
+					"A “her” “huh”, a “store” “staw”, a “brother” “-uh”-ra végződik."
+				],
+				[
+					"A “snow” középről indul",
+					"A “snow”, “go” és “also” semleges “uh”-ból indul és felfelé csúszik."
+				],
+				[
+					"Éles vagy lenyelt T",
+					"A “meet her” T-je vagy tisztán hallatszik, vagy gégezár váltja fel."
+				]
+			]
+		],
+		"england-south": [
+			"“ask” hosszú “ah”-val, és “brother” nyílt “uh”-val.",
+			[
+				[
+					"Hosszú “ah” az “ask”-ben",
+					"Az “ask” “ahsk”, a “father” magánhangzójával."
+				],
+				[
+					"Nyílt “uh” a “brother”-ben",
+					"A “brother” tiszta, nyílt “uh”-t kap, eltérőt a “put” magánhangzójától."
+				],
+				[
+					"London: lenyelt T",
+					"Londonban és környékén a “meet her” és “at” T-je gégezárrá válik."
+				],
+				[
+					"London: TH F és V felé",
+					"A “things” “fings”, a “three” “free”, a “brother” “bruvver”, a “with” “wiv” lesz."
+				],
+				[
+					"London: L W felé",
+					"A szótag végi L “w” lesz: a “call” “caw-w”, és így a “small”, “will” is."
+				],
+				[
+					"London: széles “ay”",
+					"A “snake”, “train” és “station” a “snike”, “trine” felé nyílik."
+				]
+			]
+		],
+		"england-north": [
+			"“ask” a “cat” rövid A-jával, és “brother” a “put” magánhangzójával.",
+			[
+				[
+					"Rövid A az “ask”-ben",
+					"Az “ask” a “cat” rövid, lapos A-ját kapja, soha nem “ahsk”."
+				],
+				[
+					"A “brother” mint a “put”",
+					"A “brother” közel van a “broother”-hez: nincs külön nyílt “uh”."
+				],
+				[
+					"Tiszta hosszú magánhangzók",
+					"Yorkshire-ben és Lancashire-ben a “snow” és “go” egyenletes “oh”, a “snake” és “train” egyenletes “eh”."
+				],
+				[
+					"Liverpool: sziszegő K és T",
+					"Merseyside-on a szó végi K és T sziszeg: a “snack” “snakh”, a “thick” “thikh” lesz."
+				],
+				[
+					"Birmingham: “five” mint “foive”",
+					"A West Midlandsben a “five” kerekítve indul, a “please” pedig a “pleyz” felé csúszik."
+				]
+			]
+		],
+		"irish": [
+			"Puha R minden R helyén, és a TH T-ként vagy D-ként a fogaknál.",
+			[
+				[
+					"A TH T és D",
+					"A “things” “tings”, a “three” “tree”, a “thick” “tick”, a “these” “dese” lesz."
+				],
+				[
+					"Puha R mindenhol",
+					"Minden R hallatszik, simán és puhán."
+				],
+				[
+					"Sziszegő T a végén",
+					"A “meet” vagy “at” végi T puha sziszegés, közel az “sh”-hoz."
+				],
+				[
+					"Tiszta hosszú magánhangzók",
+					"A “snow”, “go”, “snake” és “train” egyenletes, csúszás nélkül."
+				],
+				[
+					"Világos L mindenhol",
+					"Az L könnyű a végén is: “call”, “small”, “will”."
+				],
+				[
+					"Dublin: “five” mint “foive”",
+					"A helyi dublini beszéd kerekíti a “five” elejét, és a “brother”-nek a “put” magánhangzóját adja."
+				]
+			]
+		],
+		"australasian": [
+			"Magánhangzó után nincs R, és a “snake” szélesen nyílik a “snike” felé.",
+			[
+				[
+					"A “snake” szélesen nyílik",
+					"A “snake”, “maybe”, “train” és “station” alacsonyan és nyíltan indul: “snike”, “mybe”."
+				],
+				[
+					"A “five” hátul indul",
+					"A “five” a “foive” felé mozdul."
+				],
+				[
+					"Magánhangzó után nincs R",
+					"A “her” “huh”, a “store” “staw”, mint Angliában."
+				],
+				[
+					"A T gyors D lesz",
+					"A “meet her” “meeder”-ré olvadhat, mint Észak-Amerikában."
+				],
+				[
+					"Emelkedő végződés",
+					"A kijelentések gyakran felfelé végződnek."
+				]
+			]
+		],
+		"australian": [
+			"A rövid I “ee” felé feszül: a “six” a “seex” felé hajlik.",
+			[
+				[
+					"Feszes rövid I",
+					"A “six”, “thick”, “big” és “kids” feszes és magas, a “seex” és “keeds” felé hajlik."
+				],
+				[
+					"Hosszú “ah” az “ask”-ben",
+					"Az “ask” “ahsk”; a “plastic” általában megtartja a rövid A-t."
+				],
+				[
+					"Az A E felé",
+					"A “snack” és a “bags” a “sneck” és “begs” felé hajlik, de kevésbé, mint Új-Zélandon."
+				],
+				[
+					"Előretolt OO",
+					"A “spoons”, “blue” és “scoop” elöl indul és csúszik."
+				]
+			]
+		],
+		"new-zealand": [
+			"A rövid I “uh”-vá omlik, a rövid E “i”-vé emelkedik: a “six red kids” “sux rid kuds” lesz.",
+			[
+				[
+					"A “six” mint “sux”",
+					"A “six”, “thick”, “big” és “kids” semleges “uh”-ra süllyed: “sux”, “thuck”, “bug”, “kuds”. Ausztrália az ellenkező irányba megy, a “seex” felé."
+				],
+				[
+					"A “red” mint “rid”",
+					"A “red”, “fresh”, “Stella” és “Wednesday” a “rid”, “frish”, “Stilla”, “Widnesday” felé emelkedik."
+				],
+				[
+					"A “snack” mint “sneck”",
+					"A “snack”, “bags” és “plastic” a “sneck”, “begs”, “plestic” felé emelkedik."
+				]
+			]
+		],
+		"caribbean": [
+			"A TH T és D, tiszta magánhangzók, és minden szótag teljes súlyt kap.",
+			[
+				[
+					"A TH T és D",
+					"A “these” “dese”, a “things” “tings”, a “three” “tree”, a “brother” “brudda” lesz."
+				],
+				[
+					"Tiszta magánhangzók",
+					"A “snake”, “maybe” és “train” egyenletes “eh” vagy “ie”; a “snow” és “go” egyenletes “oh”."
+				],
+				[
+					"A “Bob” mint “Bab”",
+					"A rövid O kerekítetlen és nyílt: “Bab”, “frag”."
+				],
+				[
+					"Egyenletes súly, széles hangtartomány",
+					"A szótagok egyenletes ütemben jönnek, a kis szavak nem nyomódnak össze, a hangmagasság szélesen mozog."
+				]
+			]
+		],
+		"south-african": [
+			"Magánhangzó után nincs R, mély, hátsó “ah” az “ask”-ben, és “i” felé emelkedő rövid E.",
+			[
+				[
+					"A rövid I kettéválik",
+					"A “with” és “will” a “wuth” és “wull” felé süllyed, de K vagy G mellett az I éles marad: “six”, “kids”, “big”, “thick”."
+				],
+				[
+					"Mély “ah” az “ask”-ben",
+					"Az “ask” hosszú, nagyon hátul képzett “ah”-t kap, közel az “awsk”-hoz."
+				],
+				[
+					"A “red” “rid” felé",
+					"A “red”, “fresh” és “Stella” emelkedik, a “snack” és a “bags” pedig a “sneck”, “begs” felé hajlik."
+				],
+				[
+					"A “five” ellaposodik",
+					"Erősebb akcentusban a “five” elveszíti a kettőshangzóját: “fahv”."
+				],
+				[
+					"Magánhangzó után nincs R",
+					"Mint Angliában; a magánhangzó előtti R lehet pergetett."
+				]
+			]
+		],
+		"l2": [
+			"Egy első nyelv hangjai és ritmusa, átvíve az angolba.",
+			[
+				[
+					"Egyforma súly minden szótagon",
+					"A legtöbb nyelv minden szótagnak nagyjából egyforma időt ad. Figyeld, hogy a “to”, “of”, “and” és “for” teljesen elhangzik-e, ahol egy anyanyelvi beszélő összenyomná."
+				]
+			]
+		],
+		"romance": [
+			"Spanyol, portugál, francia, olasz, román: öt tiszta magánhangzó és egyenletes ütemű szótagok.",
+			[
+				[
+					"A rövid I “ee” lesz",
+					"A “six”, “thick”, “big” és “kids” a “seeks”, “theek”, “beeg”, “keeds” felé nyúlik."
+				],
+				[
+					"Nincs levegőfújás",
+					"A P, T és K a kis levegőlöket nélkül indul: a “please”, “call”, “toy” lágyabban szól, közel a B, D, G-hez."
+				],
+				[
+					"Géppuska-ritmus",
+					"A szótagok egyenletes ütemben jönnek, a kis szavak teljesen elhangzanak."
+				]
+			]
+		],
+		"spanish": [
+			"Magánhangzó az S-es torlódások előtt (“eStella”), nincs zöngés Z, és pergetett R.",
+			[
+				[
+					"“eStella”",
+					"Rövid “e” jelenik meg az S + mássalhangzó előtt: “eStella”, “espoons”, “esnow”, “esmall”, “estore”, “estation”."
+				],
+				[
+					"Nincs Z",
+					"A Z sziszegő S-ként jön ki: a “please”, “these”, “peas”, “cheese” és “bags” mind “ss”-re végződik."
+				],
+				[
+					"Koppintott vagy pergetett R",
+					"Az R gyors nyelvhegy-koppintás, a szó elején pergetett."
+				],
+				[
+					"A V B felé",
+					"A “five” a “fibe” felé hajlik: a spanyolban a V és a B egy hang."
+				],
+				[
+					"Az SH és a CH helyet cserél",
+					"A “she” “chee”-ként, a “cheese” “sheese”-ként jöhet ki."
+				],
+				[
+					"A szóvégi mássalhangzók elhalványulnak",
+					"A szóvégi torlódások lerövidülnek: az “and” “an”, a “kids” “kis” lesz."
+				]
+			]
+		],
+		"spanish-spain": [
+			"Spanyolországban van TH, az S vastag és selypítős, a H kapar.",
+			[
+				[
+					"Jó TH",
+					"A kasztíliai spanyolnak saját TH-ja van, így a “things”, “thick” és “three” általában jól sikerül."
+				],
+				[
+					"Vastag S",
+					"Az S a nyelvheggyel képződik, és kicsit “sh”-szerűen szól."
+				],
+				[
+					"Kaparó H",
+					"A “her” érdes hanggal indul a száj hátsó részéből."
+				]
+			]
+		],
+		"spanish-latam": [
+			"A TH T vagy S, az S könnyű, szó végén néha eltűnik.",
+			[
+				[
+					"A TH T vagy S",
+					"A “things” “tings” vagy “sings”, a “three” “tree”, a “these” “dese” lesz."
+				],
+				[
+					"Könnyű S",
+					"Az S vékony és tiszta. A karibi beszélők gyakran elhagyják a szó végén: “peas”, “kids”, “slabs”."
+				],
+				[
+					"Puha H",
+					"A “her” könnyű kilégzéssel indul, puhábban, mint Spanyolországban."
+				]
+			]
+		],
+		"portuguese": [
+			"“ee” a szóvégi mássalhangzók után, W-vé váló L, és orrhangú magánhangzók.",
+			[
+				[
+					"Egy hozzátett “ee”",
+					"Kis “ee” követi a szóvégi mássalhangzót: a “big” “biggy”, a “Bob” “Bobby”, a “frog” “froggy”, a “snack” “snacky” lesz."
+				],
+				[
+					"A T és D CH és J lesz",
+					"Azzal az “ee”-vel utána a T “ch”, a D “j” lesz: a “meet” “meechy”, a “red” “hedgy”, a “plastic” “plaschic”."
+				],
+				[
+					"A szóvégi L W lesz",
+					"A “call” “caw”, a “small” “smaw”, a “will” “wiw” lesz."
+				],
+				[
+					"A szó eleji R mint H",
+					"A brazilok a szó eleji R-t H-ként ejtik: a “red” “hed” lesz."
+				],
+				[
+					"Orrhangú magánhangzók",
+					"Az N vagy M előtti magánhangzó az orron át zümmög, maga az N elhalványul: “and”, “can”, “train”, “station”, “from”."
+				]
+			]
+		],
+		"french": [
+			"Nincs H, a TH Z és S, torokhangú R, és a hangsúly az utolsó szótagra kerül.",
+			[
+				[
+					"A TH Z és S",
+					"A “these” “zeez”, a “the” “ze”, a “things” “sings”, a “three” “sree”, a “brother” “brozzer” lesz."
+				],
+				[
+					"Elmarad a H",
+					"A “her” elveszíti a H-t: “’er”."
+				],
+				[
+					"Torokhangú R",
+					"Az R a torok hátsó részében képződik, mint egy halk gargarizálás."
+				],
+				[
+					"Hangsúly az utolsó szótagon",
+					"“StelLA”, “plasTIC”, “WednesDAY”, “staTION”: minden szó és mondatrész vége a nehéz rész."
+				],
+				[
+					"A rövid I “ee” lesz",
+					"A “six” “seeks”, a “big” “beeg” lesz."
+				]
+			]
+		],
+		"french-france": [
+			"Franciaország, Belgium, Svájc. A tankönyvi francia akcentus: a TH Z és S.",
+			[
+				[
+					"Z és S a TH helyett",
+					"A “the” “ze”, a “things” “sings” lesz."
+				]
+			]
+		],
+		"french-canada": [
+			"A TH D és T a Z és S helyett, észak-amerikaibb magánhangzókkal.",
+			[
+				[
+					"D és T a TH helyett",
+					"A québeci beszélők “dese tings”-et és “tree”-t mondanak, ahol Franciaország “zeez sings”-et."
+				],
+				[
+					"Sziszegő T és D",
+					"Az “ee” előtti T és D S-t vagy Z-t kap: egy kis “ts” a “plastic”-ban."
+				],
+				[
+					"Észak-amerikai magánhangzók",
+					"A “snack”, “Bob” és “call” magánhangzói közelebb állnak a kanadai angolhoz."
+				]
+			]
+		],
+		"italian": [
+			"Magánhangzó a szóvégi mássalhangzók után (“big-a”), kettőzött mássalhangzók és pergetett R.",
+			[
+				[
+					"Egy hozzátett “uh”",
+					"Kis magánhangzó követi a szóvégi mássalhangzót: “big-a”, “frog-a”, “Bob-a”, “and-a”, “red-a”."
+				],
+				[
+					"Kettőzött mássalhangzók",
+					"A szó közepén álló mássalhangzó kitartott: “Stel-la”."
+				],
+				[
+					"Pergetett R",
+					"Az R nyelvheggyel pergetett."
+				],
+				[
+					"Elmarad a H",
+					"A “her” “’er” lesz."
+				],
+				[
+					"A TH T és D",
+					"A “things” “tings”, a “three” “tree”, a “these” “dese” lesz."
+				],
+				[
+					"Ugráló dallam",
+					"A hangsúlyos magánhangzók megnyúlnak, a hangmagasság mindegyiken emelkedik és esik."
+				]
+			]
+		],
+		"romanian": [
+			"Újlatin akcentus, amely megtartja a H-t: pergetett R, tiszta magánhangzók, nincs hozzátett magánhangzó.",
+			[
+				[
+					"A H megmarad, erősen",
+					"A “her” tiszta, kissé érdes H-t kap. A francia, olasz és spanyol beszélők gyengítik vagy elhagyják."
+				],
+				[
+					"Pergetett R",
+					"Határozott pergés, magánhangzó után is."
+				],
+				[
+					"Tiszta szóvégek",
+					"A “big” vagy “frog” után nem jön magánhangzó, ez választja el az olasztól és a portugáltól."
+				],
+				[
+					"A TH T, D, S vagy Z",
+					"A “things” “tings” vagy “sings” lesz."
+				]
+			]
+		],
+		"germanic": [
+			"Német, holland, skandináv: angolhoz hasonló ritmus, zöngétlenné váló zöngés szóvégekkel.",
+			[
+				[
+					"A szóvégek zöngétlenednek",
+					"A szó végi zöngés mássalhangzó elveszíti a zöngéjét: a “bags” “backs”, a “kids” “kits”, a “frog” “frock”, a “Bob” “Bop”, a “red” “ret”, a “five” “fife” lesz."
+				],
+				[
+					"Az A E felé",
+					"A “snack” és a “bags” a “sneck” és “begs” felé emelkedik."
+				],
+				[
+					"Közel az anyanyelvi ritmushoz",
+					"A hangsúly és az időzítés közel áll az angolhoz, így az akcentus egyes hangokban rejtőzik."
+				]
+			]
+		],
+		"german": [
+			"A W V, a TH S és Z, és zöngétlen szóvégek.",
+			[
+				[
+					"A W V lesz",
+					"A “we will” “ve vill”, a “with” “vith”, a “Wednesday” “Vednesday” lesz."
+				],
+				[
+					"A TH S és Z",
+					"A “things” “sings”, a “these” “zeez”, a “three” “sree” lesz."
+				],
+				[
+					"Az S Z és SH felé",
+					"A magánhangzó előtti S zümmög: a “six” “zix”, az “also” “alzo” lesz. Van, aki “Shtella”-t és “shpoons”-t mond."
+				],
+				[
+					"Torokhangú R",
+					"Az R a torok hátsó részében képződik, és magánhangzó után elhalványul: a “her” “heah” lesz."
+				]
+			]
+		],
+		"dutch": [
+			"Lágyabb a németnél: a TH T és D, selypítős S, és a W félúton a V felé.",
+			[
+				[
+					"A TH T és D",
+					"A “these things” “dese tings”, a “three” “tree” lesz. A németek itt S-t és Z-t mondanak."
+				],
+				[
+					"Selypítős S",
+					"Az S hátrébb képződik, és kicsit “sh”-szerűen szól."
+				],
+				[
+					"A W félúton a V felé",
+					"A W ajakkal és fogakkal képződik, lágyabban, mint a német V."
+				],
+				[
+					"A szóvégek zöngétlenednek",
+					"A “bags” “backs”, a “kids” “kits”, a “five” “fife” lesz."
+				]
+			]
+		],
+		"dutch-netherlands": [
+			"Vastag, amerikaias R a szavak végén, és csúszó hosszú magánhangzók.",
+			[
+				[
+					"Felgöngyölt R a végén",
+					"A “her”, “store” és “brother” vastag, amerikaias R-re végződik."
+				],
+				[
+					"Csúszó hosszú magánhangzók",
+					"A “snow”, “go” és “maybe” egyértelműen csúszik."
+				],
+				[
+					"A legselypítősebb S",
+					"Az “sh”-szerű S Hollandiában a legerősebb."
+				]
+			]
+		],
+		"dutch-belgium": [
+			"Nyelvheggyel koppintott R, tisztább magánhangzók és tisztább S.",
+			[
+				[
+					"Koppintott R",
+					"Az R nyelvhegy-koppintás vagy rövid pergés."
+				],
+				[
+					"Egyenletesebb hosszú magánhangzók",
+					"A “snow”, “go” és “maybe” kevés csúszással szól."
+				],
+				[
+					"Lágyabb ejtés",
+					"Összességében szelídebb, tisztább S-sel, mint Hollandiában."
+				]
+			]
+		],
+		"scandinavian": [
+			"Svéd, norvég, dán: éneklő hangmagasság, nincs Z, és a CH SH lesz.",
+			[
+				[
+					"Éneklő hangmagasság",
+					"A hangmagasság minden hangsúlyos szónál fel-le ugrál, leginkább a svédben és a norvégban."
+				],
+				[
+					"Nincs Z",
+					"A “please”, “these”, “peas” és “cheese” sziszegő S-re végződik."
+				],
+				[
+					"A CH SH lesz",
+					"A “cheese” a “sheese” felé hajlik."
+				],
+				[
+					"A W V felé",
+					"A “we”, “will” és “Wednesday” V-vel kezdődhet."
+				],
+				[
+					"A TH T és D",
+					"A “things” “tings”, a “these” “dese” lesz."
+				]
+			]
+		],
+		"slavic": [
+			"Orosz, lengyel és szomszédaik: pergetett R, a W V, és zöngétlen szóvégek.",
+			[
+				[
+					"A W V lesz",
+					"A “we will” “ve vill”, a “with” “vit” lesz."
+				],
+				[
+					"Pergetett R",
+					"Az R koppintott vagy pergetett, és magánhangzó után is hallatszik."
+				],
+				[
+					"A rövid I “ee” lesz",
+					"A “six” “seeks”, a “big” “beeg” lesz; a “snack” pedig “snek”-re emelkedik."
+				],
+				[
+					"A szóvégek zöngétlenednek",
+					"A “bags” “backs”, a “frog” “frock”, a “Bob” “Bop” lesz."
+				]
+			]
+		],
+		"russian": [
+			"A H érdes “kh”, “ee” előtt lágyuló mássalhangzók, és nehéz, sötét L.",
+			[
+				[
+					"A H “kh” lesz",
+					"A “her” érdes hanggal indul a száj hátsó részéből: “kher”."
+				],
+				[
+					"Becsúszik egy “y”",
+					"A mássalhangzók “ee” előtt meglágyulnak: a “need” “nyeed”, a “meet” “myeet”, a “peas” “pyeez” lesz."
+				],
+				[
+					"Nehéz, sötét L",
+					"Az L mindenhol vastag és sötét: “please”, “blue”, “plastic”."
+				],
+				[
+					"Az NG K-ra végződik",
+					"A “things” “sinks”, a “bring” “brink” lesz."
+				],
+				[
+					"A TH S és Z, vagy T és D",
+					"A “things” “sings”, a “these” “zeez” lesz."
+				],
+				[
+					"Nehéz, eső dallam",
+					"Erős hangsúlyok, mindegyik után meredeken eső hangmagassággal."
+				]
+			]
+		],
+		"ukrainian": [
+			"Közel az oroszhoz, de valódi, leheletes H-val és összességében lágyabb hangzással.",
+			[
+				[
+					"Valódi H",
+					"A “her” puha, zöngés H-t kap, nem az orosz “kh”-t."
+				],
+				[
+					"A V W felé a végén",
+					"A szóvégi V W felé lágyul: a “five” “fi-w” lesz."
+				],
+				[
+					"Teltebb hangsúlytalan magánhangzók",
+					"A hangsúlytalan magánhangzók megtartják a színüket, nem mosódnak el."
+				]
+			]
+		],
+		"polish": [
+			"Hangsúly az utolsó előtti szótagon, világos L, és K-ra vagy G-re végződő NG.",
+			[
+				[
+					"Az NG K-ra vagy G-re végződik",
+					"A “bring” “brink”, a “things” “tinks” lesz."
+				],
+				[
+					"Világos L",
+					"Az L könnyű, az orosz nehéz sötétsége nélkül."
+				],
+				[
+					"A TH T, D vagy F",
+					"A “things” “tings” vagy “fings”, a “these” “dese” lesz."
+				],
+				[
+					"Tompa rövid I",
+					"Kemény mássalhangzó után a rövid I tompa és középső lesz: “six”, “with”."
+				],
+				[
+					"Rögzített hangsúly az utolsó előttin",
+					"A hangsúly az utolsó előtti szótagra esik, egyenletes ütemet adva."
+				]
+			]
+		],
+		"czech-slovak": [
+			"A hangsúly mindig az első szótagon, és valódi H.",
+			[
+				[
+					"Hangsúly az első szótagon",
+					"Minden szó az első szótagon hangsúlyos, a hosszú és rövid magánhangzók világosan különböznek."
+				],
+				[
+					"Valódi H",
+					"A “her” zöngés H-t kap, nem “kh”-t."
+				],
+				[
+					"A szóvégek zöngétlenednek",
+					"A “bags” “backs”, a “kids” “kits” lesz."
+				]
+			]
+		],
+		"bulgarian": [
+			"Könnyebb az orosznál, erős “uh” magánhangzóval és elmosódó hangsúlytalan magánhangzókkal.",
+			[
+				[
+					"Erős “uh”",
+					"A semleges magánhangzó telt és sötét, a hangsúlytalan magánhangzók felé mosódnak."
+				],
+				[
+					"A szóvégek zöngétlenednek",
+					"A “bags” “backs”, a “frog” “frock” lesz."
+				],
+				[
+					"Kevés lágyítás",
+					"A mássalhangzók “ee” előtt kemények maradnak: nincs “nyeed”."
+				]
+			]
+		],
+		"macedonian": [
+			"Tiszta, nem gyengülő magánhangzók, a hangsúly a szó eleje felé húzva.",
+			[
+				[
+					"A hangsúly előrébb kerül",
+					"Hosszabb szavakban a hangsúly korán jön, a hátulról harmadik szótagon."
+				],
+				[
+					"Tiszta magánhangzók",
+					"Öt tiszta magánhangzó, mindegyik teljesen kimondva, elmosódás nélkül."
+				],
+				[
+					"A szóvégek zöngétlenednek",
+					"A “bags” “backs”, a “kids” “kits” lesz."
+				]
+			]
+		],
+		"serbo-croatian": [
+			"Az a szláv akcentus, amelynek szóvégei zöngések maradnak, dallamos hangmagassággal.",
+			[
+				[
+					"A szóvégek zöngések maradnak",
+					"A “bags”, “kids” és “frog” megtartja a zöngés végét. Az orosz, lengyel és bolgár beszélők zöngétlenítik."
+				],
+				[
+					"Dallamos hangmagasság",
+					"A hangmagasság minden hangsúlyos szótagon emelkedik vagy esik."
+				],
+				[
+					"Öt tiszta magánhangzó",
+					"A hangsúlytalan magánhangzók nem mosódnak el."
+				]
+			]
+		],
+		"middle-eastern": [
+			"Arab, perzsa, török, héber: pergetett vagy torokhangú R, és mássalhangzó-torlódásokat feloldó magánhangzók.",
+			[
+				[
+					"A torlódások feloldódnak",
+					"Egy magánhangzó csúszik be a mássalhangzócsoport elé vagy közé: “Stella”, “spoons”, “plastic”, “three”."
+				],
+				[
+					"Erős R",
+					"Az R koppintott, pergetett vagy a torokban képzett, és mindenhol hallatszik."
+				]
+			]
+		],
+		"arabic": [
+			"A P B, a V F, pergetett R, és helyet cserélő rövid I és E.",
+			[
+				[
+					"A P B lesz",
+					"A “please” “blease”, a “peas” “beas”, a “plastic” “blastic”, a “scoop” “scoob” lesz."
+				],
+				[
+					"A V F lesz",
+					"A “five” “fife” lesz."
+				],
+				[
+					"Az I és az E helyet cserél",
+					"A “six” a “sex”, a “big” a “beg”, a “red” a “rid” felé."
+				],
+				[
+					"Magánhangzó a torlódásban",
+					"A “spoons” “sipoons”, a “plastic” “bilastic”, a “three” “thiree” lesz."
+				],
+				[
+					"Pergetett R, mindig kimondva",
+					"Határozott koppintás vagy pergés, magánhangzó után is."
+				],
+				[
+					"Kemény G az NG után",
+					"A “things” “thing-gz”, a “bring” “bring-g” lesz."
+				]
+			]
+		],
+		"arabic-gulf": [
+			"A TH ép marad, és itt a legerősebb a P-ből B.",
+			[
+				[
+					"Jó TH",
+					"Az öböl menti nyelvjárásokban van TH, így a “these”, “things” és “three” általában jól sikerül."
+				],
+				[
+					"Erős P-ből B",
+					"“blease”, “blastic”, “sboons”."
+				],
+				[
+					"Nehéz, kimért ütem",
+					"Mély, hangsúlyos mássalhangzók és kimért tempó."
+				]
+			]
+		],
+		"arabic-levant": [
+			"Könnyebb, dallamosabb akcentus. A városiak a TH-t S-sé és Z-vé teszik.",
+			[
+				[
+					"A TH S és Z",
+					"Bejrútban, Damaszkuszban és Ammánban a “things” “sings”, a “these” “zeez”. Az irakiak általában megtartják a TH-t."
+				],
+				[
+					"A P kisebb gond",
+					"Az iraki arabban van P, így a “please” és a “peas” gyakran jól jön ki."
+				],
+				[
+					"Könnyebb dallam",
+					"Lágyabb mássalhangzók és zeneibb vonal, mint az Öbölben."
+				]
+			]
+		],
+		"arabic-north-africa": [
+			"Az egyiptomiak S-t és Z-t mondanak TH helyett; a marokkóiak rövidítik a magánhangzókat és könnyen kezelik a torlódásokat.",
+			[
+				[
+					"Egyiptom: a TH S és Z",
+					"A “things” “sings”, a “these” “zeez”, a “three” “sree” lesz."
+				],
+				[
+					"Marokkó: tiszta torlódások",
+					"A marokkói arab tele van mássalhangzó-torlódással, így a “spoons” és a “plastic” nem kap plusz magánhangzót, a rövid magánhangzók pedig elkopnak."
+				],
+				[
+					"Marokkó: néha francia R",
+					"A francia nyelvű iskolázás torokhangú R-t és az utolsó szótagi hangsúlyt hozhatja."
+				]
+			]
+		],
+		"persian": [
+			"Magánhangzó az S-es torlódások előtt, mint a spanyolban, a W V, és jó P és V, az arabbal ellentétben.",
+			[
+				[
+					"“eStella”, “pelastic”",
+					"Egy “e” az S-es torlódások előtt (“espoons”, “estore”) és a többiben: “pelastic”, “bolu”, “teree”, “terain”."
+				],
+				[
+					"A W V lesz",
+					"A “we will” “ve vill”, a “Wednesday” “Vednesday” lesz."
+				],
+				[
+					"A P és a V rendben van",
+					"A “please” és a “five” jól jön ki. Egy arab beszélő “blease”-t és “fife”-ot mond."
+				],
+				[
+					"Kerek “aw”",
+					"A “call”, “small” és “also”, és gyakran a “Bob” és a “frog” is mély, kerek magánhangzót kap."
+				],
+				[
+					"A TH T és D",
+					"A “things” “tings”, a “these” “dese” lesz."
+				],
+				[
+					"Hangsúly az utolsó szótagon",
+					"Lágy vonal, amely minden mondatrész vége felé emelkedik."
+				]
+			]
+		],
+		"turkish": [
+			"Minden torlódásba betoldott magánhangzó (“sipoons”), a W V, és zöngétlen szóvégek.",
+			[
+				[
+					"Magánhangzó a torlódásban",
+					"A “spoons” “sipoons”, a “snow” “sinow”, a “Stella” “Sitella”, a “plastic” “pilastic”, a “train” “tiren” lesz. A spanyol és a perzsa elé teszi a magánhangzót."
+				],
+				[
+					"A W V lesz",
+					"A “we will” “ve vill” lesz."
+				],
+				[
+					"A szóvégek zöngétlenednek",
+					"A “Bob” “Bop”, a “bags” “backs”, a “red” “ret” lesz."
+				],
+				[
+					"Suttogó R a végén",
+					"Az R koppintott, a szó végén pedig leheletes sziszegéssé válik."
+				],
+				[
+					"Lapos és egyenletes",
+					"Egyenletes hangmagasság, enyhe hangsúllyal az utolsó szótagon."
+				]
+			]
+		],
+		"hebrew": [
+			"Torokhangú R, mint a franciában, öt egyszerű magánhangzó, és egyenes, eső beszéd.",
+			[
+				[
+					"Torokhangú R",
+					"Az R a torok hátsó részében képződik, és magánhangzó után is hallatszik."
+				],
+				[
+					"Öt egyszerű magánhangzó",
+					"A “six” “seeks”, a “snack” “snek” lesz."
+				],
+				[
+					"Gyenge H",
+					"A “her” H-ja gyenge vagy teljesen hiányzik."
+				],
+				[
+					"A TH T és D, vagy S és Z",
+					"A “these things” “dese tings” vagy “zeez sings” lesz."
+				],
+				[
+					"Egyenes és eső",
+					"Késői hangsúly a szóban, és a végén eső lapos vonal."
+				]
+			]
+		],
+		"kurdish": [
+			"Közel a perzsához, de saját W-vel.",
+			[
+				[
+					"Jó W",
+					"A “we will” megtartja a W-t. A perzsa és török beszélők V-t mondanak."
+				],
+				[
+					"Pergetett R",
+					"Határozott pergés."
+				],
+				[
+					"Magánhangzó a torlódásokban",
+					"A “spoons” és a “plastic” plusz magánhangzót kap."
+				]
+			]
+		],
+		"south-asian": [
+			"India, Pakisztán, Banglades, Nepál: hátrahajlított nyelvvel képzett T és D, és a V meg a W egy hang.",
+			[
+				[
+					"Retroflex T és D",
+					"A T és a D hátrahajlított nyelvheggyel, a szájpadlás felé képződik, üreges, kemény hangot adva. Ez a védjegye."
+				],
+				[
+					"A V és a W egy hang",
+					"A “five”, “we”, “will” és “Wednesday” egy, a V és a W közötti hangon osztozik."
+				],
+				[
+					"A TH a fogaknál",
+					"A “things” és a “three” hehezetes, fogaknál képzett T-vel indul; a “these” és a “brother” D-vel."
+				],
+				[
+					"Hosszú, tiszta magánhangzók",
+					"A “snake”, “maybe” és “train” egyenletes “eh”; a “snow”, “go” és “also” egyenletes “oh”."
+				],
+				[
+					"Koppintott R, mindig kimondva",
+					"Az R könnyű koppintás, és magánhangzó után is hallatszik."
+				],
+				[
+					"Emelkedő éneklés",
+					"Egyenletes szótagok, a hangsúlyos szón emelkedő hangmagassággal."
+				]
+			]
+		],
+		"hindi-urdu": [
+			"A dél-ázsiai alaphangzás, gyakran magánhangzóval az S-es torlódások előtt.",
+			[
+				[
+					"“iStella”",
+					"Rövid “i” az S + mássalhangzó előtt: “ispoons”, “ismall”, “istore”, “istation”."
+				],
+				[
+					"A Z J felé",
+					"Egyes hindi beszélők “pleaj”-t és “cheej”-t mondanak. Az urdu beszélők megtartják a Z-t."
+				],
+				[
+					"Az A E felé",
+					"A “snack” és a “bags” a “snek” és “begs” felé emelkedik."
+				]
+			]
+		],
+		"bengali": [
+			"Az S SH felé, az F és a V hehezetes P és B, és kerekebb magánhangzók.",
+			[
+				[
+					"Az S SH lesz",
+					"A “six” “shix”, a “Stella” “Shtella”, a “small” “shmall”, az “also” “olsho” lesz."
+				],
+				[
+					"Az F és a V PH és BH",
+					"A “five” “phibe”, a “fresh” “phresh”, a “frog” “phrog” lesz."
+				],
+				[
+					"A Z J lesz",
+					"A “please” “pleej”, a “cheese” “cheej”, a “these” “deej” lesz."
+				],
+				[
+					"Kerekebb magánhangzók",
+					"A rövid A “aw” felé kerekedik, a hosszú és rövid magánhangzók egyformán szólnak: “six” és “seeks”."
+				],
+				[
+					"Lágyabb T és D",
+					"Kevésbé hátrahajlított, mint a hindiben."
+				]
+			]
+		],
+		"nepali": [
+			"Az SH S-sé laposodik, az F és a V PH és B lesz, a dallam egyenletes.",
+			[
+				[
+					"Az SH S lesz",
+					"A “she” “see”, a “fresh” “fres”, a “station” “stesan” lesz."
+				],
+				[
+					"Az F és a V PH és B",
+					"A “five” “phibe” lesz."
+				],
+				[
+					"A Z J lesz",
+					"A “please” “pleej” lesz."
+				],
+				[
+					"Egyenletes dallam",
+					"Egyenletes és lapos, kevesebb emelkedéssel, mint a hindi."
+				]
+			]
+		],
+		"punjabi": [
+			"Tonális nyelvből jövő, ugráló hangmagasság, és “sa-” az S-es torlódások előtt.",
+			[
+				[
+					"Ugráló hangmagasság",
+					"A pandzsábi tonális nyelv: a hangmagasság élesen lebukik és felmászik a hangsúlyos szótagokon."
+				],
+				[
+					"“sa-poons”",
+					"A plusz magánhangzó az S után jön: “sapoons”, “satore”. A hindi beszélők elé teszik: “ispoons”."
+				],
+				[
+					"Nehéz mássalhangzók",
+					"Erősen hátrahajlított T és D, és hosszan kitartott mássalhangzók."
+				]
+			]
+		],
+		"gujarati": [
+			"Leheletes hang, a Z J felé, és az F hehezetes P.",
+			[
+				[
+					"A Z J lesz",
+					"A “please” “pleej”, a “cheese” “cheej” lesz."
+				],
+				[
+					"Az F PH lesz",
+					"A “five” “phive”, a “fresh” “phresh” lesz."
+				],
+				[
+					"Leheletes hang",
+					"Sok magánhangzón lágy, mormogó hangszín."
+				]
+			]
+		],
+		"dravidian": [
+			"Tamil, telugu, malajálam, kannada: még az L és az N is hátrahajlik, a tempó gyors és egyenletes.",
+			[
+				[
+					"Retroflex L és N",
+					"Az L és az N is hátrahajlított nyelvvel képződik."
+				],
+				[
+					"Egy hozzátett “u”",
+					"Rövid “u” követi a szóvégi mássalhangzót: “and-u”, “big-u”, “Bob-u”."
+				],
+				[
+					"Becsúszik egy “y” vagy “w”",
+					"A magánhangzóval kezdődő szó siklóhangot kaphat: az “ask” és az “and” halvány “y”-t, az “also” halvány “w”-t."
+				],
+				[
+					"Gyors és egyenletes",
+					"Gyors, staccato szótagok, egyforma hosszal."
+				]
+			]
+		],
+		"pashto": [
+			"Afganisztán és északnyugat-Pakisztán: az F P, retroflex T-vel és D-vel.",
+			[
+				[
+					"Az F P lesz",
+					"A “five” “pive”, a “fresh” “presh”, a “frog” “prog” lesz."
+				],
+				[
+					"Retroflex T és D",
+					"A T és a D hátrahajlított nyelvheggyel képződik, mint a hindiben."
+				],
+				[
+					"A TH T és D",
+					"A “things” “tings” lesz."
+				]
+			]
+		],
+		"east-asian": [
+			"Kínai, japán, koreai: a szótagok egyenként érkeznek. Az L és az R választja szét a hármat.",
+			[
+				[
+					"Szótagról szótagra",
+					"Minden szótag nagyjából egyforma hosszú és saját hangmagasságú, a szavak nem kapcsolódnak egymáshoz."
+				],
+				[
+					"L és R",
+					"Mindegyik nyelv máshogy kezeli az L-t és az R-t, így a “Stella”, “red”, “bring” és “call” szavakat érdemes összevetni."
+				],
+				[
+					"Gyenge szóvégek",
+					"A szóvégi mássalhangzók elmaradnak, elvágódnak vagy magánhangzót kapnak."
+				]
+			]
+		],
+		"chinese": [
+			"Tonális, szaggatott szótagok, elmaradó szóvégek, és a TH S.",
+			[
+				[
+					"A szóvégek elmaradnak",
+					"A szóvégi mássalhangzók eltűnnek vagy elgyengülnek: a “big” “bi”, a “frog” “fro”, a “need” “nee”, az “and” “an” lesz."
+				],
+				[
+					"A TH S és Z",
+					"A “things” “sings”, a “thick” “sick”, a “three” “sree”, a “these” “zeez” lesz."
+				],
+				[
+					"A szóvégi L “o” lesz",
+					"A “call” “caw”, a “small” “smaw”, a “will” “wiw” lesz."
+				],
+				[
+					"Hangmagasság minden szótagon",
+					"Minden szótag saját hangmagasságot visz, szaggatott, lépcsőzetes vonalat adva."
+				]
+			]
+		],
+		"mandarin": [
+			"Elmaradó szóvégek, a TH S, a V W, és északon erősen hátrahajlított R.",
+			[
+				[
+					"A V W lesz",
+					"A “five” W-re vagy semmire végződik: “fi-w”."
+				],
+				[
+					"Hátrahajlított R magánhangzó után",
+					"Az északi beszélőknek saját R-jük van, így a “her”, “store” és “brother” erősen hátrahajlik."
+				],
+				[
+					"Az N és az NG helyet cserél",
+					"A “things” “thins”, a “bring” “brin” lesz."
+				],
+				[
+					"Az N és az L helyet cserél",
+					"A déli és középső beszélők a “need”-et “leed”-nek, a “snow”-t “slow”-nak mondják."
+				],
+				[
+					"Az A E felé",
+					"A “snack” “snek”, a “bags” “begs” lesz."
+				]
+			]
+		],
+		"mandarin-mainland": [
+			"Hátrahajlított R, és tiszta SH, CH és S.",
+			[
+				[
+					"Hátrahajlított R",
+					"A “her”, “store” és “brother” nehéz R-re végződik, leginkább Pekingben és északon."
+				],
+				[
+					"Az SH és az S külön marad",
+					"A “she” és a “fresh” tiszta SH-t kap; a “six” és a “snow” tiszta S-t."
+				]
+			]
+		],
+		"mandarin-taiwan": [
+			"Nincs hátrahajlított R, az SH S-sé laposodik, a vonal könnyebb és lágyabb.",
+			[
+				[
+					"Magánhangzó után nincs R",
+					"A “her”, “store” és “brother” R nélkül végződik."
+				],
+				[
+					"Az SH S lesz",
+					"A “she” “see”, a “fresh” “fres”, a “station” “stasion” lesz."
+				],
+				[
+					"Az F HW felé",
+					"Aki otthon tajvani hokkient beszél, a “five”-ot “hwive”-nak mondhatja."
+				],
+				[
+					"Lágyabb dallam",
+					"Könnyebb és szelídebb, mint a szárazföldi észak."
+				]
+			]
+		],
+		"cantonese": [
+			"Röviden elvágott szóvégek, az R L vagy W, az N L, és brit típusú magánhangzók.",
+			[
+				[
+					"Elvágott szóvégek",
+					"A szóvégi P, T vagy K elvágódik, felpattanás nélkül: a “thick”, “snack”, “big”, “meet” és “red” hirtelen megáll."
+				],
+				[
+					"Az R L vagy W lesz",
+					"A “red” “wed”, a “bring” “bling”, a “fresh” “flesh”, a “frog” “fog”, a “train” “chain” lesz."
+				],
+				[
+					"Az N L lesz",
+					"A “need” “leed”, a “snow” “slow”, a “snake” “slake” lesz."
+				],
+				[
+					"A TH F és D",
+					"A “things” “fings”, a “three” “free”, a “thick” “fick” lesz."
+				],
+				[
+					"A Z S, az SH S",
+					"A “please” és a “cheese” S-re végződik; a “she” “see” lesz."
+				],
+				[
+					"Magánhangzó után nincs R",
+					"A hongkongi angol a brit angolt követi: a “her” és a “store” R nélkül, az “ask” “ahsk”."
+				]
+			]
+		],
+		"japanese": [
+			"Egy koppintássá olvadó L és R, magánhangzó minden mássalhangzó után, és lapos, egyenletes vonal.",
+			[
+				[
+					"Az L és az R egy koppintás",
+					"A “Stella” “Sutera”, a “please” “purizu”, a “blue” “buru”, a “call” “koru” lesz."
+				],
+				[
+					"Magánhangzó minden mássalhangzó után",
+					"A “snack” “su-na-kku”, a “big” “bi-ggu”, a “frog” “fu-ro-ggu”, az “and” “an-do” lesz."
+				],
+				[
+					"A TH S és Z",
+					"A “things” “sings”, a “thick” “sick”, a “these” “zeez”, a “brother” “buraza” lesz."
+				],
+				[
+					"A V B, az F fújt",
+					"A “five” “faibu” lesz, lágy F-fel, amelyet a két ajak között fújnak."
+				],
+				[
+					"A “si” “shi” lesz",
+					"A “six” “shikkusu” lesz."
+				],
+				[
+					"Lapos és egyenletes",
+					"Egyforma ütemek, kis hangmagasság-lépcsők, szinte hangsúly nélkül."
+				]
+			]
+		],
+		"korean": [
+			"Az F P, a V B, a Z J, és a szó eleji B P-vé keményedik.",
+			[
+				[
+					"Az F P, a V B lesz",
+					"A “five” “pibe”, a “fresh” “presh”, a “frog” “prog”, a “for” “por” lesz."
+				],
+				[
+					"A Z J lesz",
+					"A “please” “pleej”, a “cheese” “cheej”, a “these” “deej” lesz."
+				],
+				[
+					"A B P-vé keményedik",
+					"A szó eleji B, D és G elveszíti zöngéjét: a “Bob” a “Pop”, a “big” a “pig”, a “bags” a “pags” felé."
+				],
+				[
+					"Egy hozzátett “uh”",
+					"Rövid “uh” követ egyes szóvégeket: “cheese-uh”, “snake-uh”, “fresh-ee”."
+				],
+				[
+					"Tiszta szóvégi L",
+					"A szóvégi L erős és világos: “call”, “small”, “will”. Magánhangzók között az L és az R egy koppintássá olvad."
+				],
+				[
+					"Lapos, hosszú utolsó szótaggal",
+					"Egyenletes szótagok, és minden mondatrész végén elnyújtott emelkedés vagy esés."
+				]
+			]
+		],
+		"mongolian": [
+			"Pergetett R, leheletes, sziszegő L, és hangsúly az első szótagon.",
+			[
+				[
+					"Sziszegő L",
+					"Az L úgy képződik, hogy a levegő a nyelv mellett áramlik ki, közel a “hl”-hez vagy “shl”-hez."
+				],
+				[
+					"Pergetett R",
+					"Határozott pergés, magánhangzó után is."
+				],
+				[
+					"Hangsúly az első szótagon",
+					"Hangsúly az első szótagon, a későbbi magánhangzók elkurtítva."
+				]
+			]
+		],
+		"southeast-asian": [
+			"Vietnami, thai, filippínó, indonéz: a szóvégek elmaradnak, és minden szótag rövid.",
+			[
+				[
+					"Hiányzó szóvégek",
+					"A szóvégi mássalhangzók, főleg a szóvégi torlódások, elmaradnak vagy lerövidülnek: a “six” “sik”, a “kids” “kit”, a “things” “ting” lesz."
+				],
+				[
+					"A TH T és D",
+					"A “things” “tings”, a “these” “dese”, a “three” “tree” lesz."
+				],
+				[
+					"Rövid, különálló szótagok",
+					"Minden szótag rövid és önállóan áll."
+				]
+			]
+		],
+		"vietnamese": [
+			"A szóvégek eltűnnek, a szóvégi L N lesz, és minden szótagnak saját hangmagassága van.",
+			[
+				[
+					"A szóvégek eltűnnek",
+					"A “six” “sik”, a “five” “fi”, a “please” “plea”, a “kids” “kit”, a “snake” “sney” lesz."
+				],
+				[
+					"A szóvégi L N lesz",
+					"A “call” “cawn”, a “small” “smawn”, a “will” “win” lesz."
+				],
+				[
+					"A szó eleji P B felé",
+					"A vietnamiban nincs szó eleji P: a “please” “blease”, a “peas” “bea” lesz."
+				],
+				[
+					"A TR CH lesz",
+					"A “train” “chain”, a “three” “chee” lesz."
+				],
+				[
+					"Hangmagasság minden szótagon",
+					"Rövid, elvágott szótagok, mindegyik saját hangmagassággal, a szavak között nincs kapcsolódás."
+				]
+			]
+		],
+		"thai": [
+			"Az R L, a szóvégek P-re, T-re, K-ra vagy N-re egyszerűsödnek, “sa-” az S-es torlódások előtt, és hangsúly az utolsó szótagon.",
+			[
+				[
+					"Az R L lesz, vagy elmarad",
+					"A “red” “led”, a “bring” “bing”, a “fresh” “fet”, a “three” “tee”, a “frog” “fog”, a “blue” “boo” lesz."
+				],
+				[
+					"Egyszerűsített szóvégek",
+					"Csak néhány hang zárhat thai szót: a “call” “cawn”, a “fresh” “fret”, a “cheese” “cheet”, a “bags” “bak” lesz."
+				],
+				[
+					"“sa-poon”",
+					"Magánhangzó az S után: “sa-poon”, “sa-now”, “sa-tella”, “sa-nack”, “sa-mall”."
+				],
+				[
+					"Az SH CH lesz",
+					"A “she” “chee”, a “station” “stay-chan” lesz."
+				],
+				[
+					"Hangsúly az utolsó szótagon",
+					"Minden szó utolsó szótagja hosszú, és emelkedést vagy esést visz: “Stel-LA”, “plas-TIC”."
+				]
+			]
+		],
+		"filipino": [
+			"Amerikai R, de koppintva; az F P, a V B, és nyílt “ah” magánhangzók.",
+			[
+				[
+					"Az F P, a V B",
+					"A “five” “pibe”, a “fresh” “presh”, a “frog” “prog” lesz. A fiatalabb beszélők gyakran kerülik."
+				],
+				[
+					"Koppintott R, mindig kimondva",
+					"Az R mindenhol hallatszik, mint az amerikai angolban, de koppintással vagy rövid pergéssel."
+				],
+				[
+					"Nyílt “ah”",
+					"A “snack”, “bags”, “plastic” és “ask” széles “ah”-t kap: “snahk”, “bahgs”."
+				],
+				[
+					"A TH T és D",
+					"A “things” “tings”, a “these” “dese”, a “brother” “brader” lesz."
+				],
+				[
+					"A Z S lesz",
+					"A “please” “pleass”, a “cheese” “chiss” lesz."
+				],
+				[
+					"Pattogó és egyenletes",
+					"Tiszta, egyenletes ütemű szótagok, levegőfújás nélkül a P-n, T-n és K-n."
+				]
+			]
+		],
+		"indonesian-malay": [
+			"A torokban elvágott szóvégi zárhangok, az F és a V P felé, és pergetett R.",
+			[
+				[
+					"A torokban elvágott szóvégek",
+					"A szóvégi P, T, K, B, D vagy G gégezárrá válik: “big”, “snack”, “frog”, “Bob”, “red”."
+				],
+				[
+					"Az F és a V P felé",
+					"A “five” “pife” vagy “faif” lesz."
+				],
+				[
+					"Pergetett R",
+					"Az indonézek minden R-t pergetnek. A malajziaiak gyakran a brit angolt követik, és magánhangzó után elhagyják."
+				],
+				[
+					"Az SH S, a Z S vagy J",
+					"A “she” “see”, a “please” “pleass” lesz."
+				],
+				[
+					"Egyenletes, hosszú utolsó szótaggal",
+					"Lapos hangsúly és elnyújtott utolsó szótag."
+				]
+			]
+		],
+		"african": [
+			"Nyugat- és Kelet-Afrika: kevés, tiszta magánhangzó, a TH T és D, és minden szótag teljes súlyú.",
+			[
+				[
+					"Kevés, tiszta magánhangzó",
+					"A “her” “heh” vagy “ha”, a “brother” “broda” lesz, a “snake” egyenletes “eh”-val, a “snow” egyenletes “oh”-val."
+				],
+				[
+					"A TH T és D",
+					"A “things” “tings”, a “these” “dese”, a “three” “tree” lesz."
+				],
+				[
+					"Teljes súly végig",
+					"Egyik szótag sem nyomódik össze, a hangmagasság lépcsőkben mozog, mint egy tonális nyelvben."
+				]
+			]
+		],
+		"west-african": [
+			"Nigéria, Ghána, Sierra Leone: magánhangzó után nincs R, nyílt “ah” magánhangzók, és lépcsőzetes, tonális hangmagasság.",
+			[
+				[
+					"Magánhangzó után nincs R",
+					"A “store” “sto”, a “for” “fo”, a “brother” “broda” lesz."
+				],
+				[
+					"Nyílt “ah”",
+					"A “snack”, “bags”, “ask” és “plastic” mind széles “ah”-t kap, a “six” pedig úgy szól, mint “seeks”."
+				],
+				[
+					"Lerövidült szóvégi torlódások",
+					"A “kids” “kid”, a “things” “ting”, a “slabs” “slab” lesz."
+				],
+				[
+					"Lépcsőzetes, tonális hangmagasság",
+					"Magas és mély hangok váltakoznak szótagról szótagra."
+				]
+			]
+		],
+		"ethiopian-eritrean": [
+			"Amhara és tigrinya: pergetett R, a torlódásokba betoldott magánhangzó, és kettőzött mássalhangzók.",
+			[
+				[
+					"Pergetett R, mindig kimondva",
+					"Tiszta pergés, magánhangzó után is. A nyugat- és kelet-afrikai beszélők általában elhagyják ezt az R-t."
+				],
+				[
+					"Magánhangzó a torlódásokban",
+					"A “spoons” “sipoons” vagy “ispoons”, a “plastic” “pilastic”, a “three” “tiree” lesz."
+				],
+				[
+					"A TH S és Z, vagy T és D",
+					"A “these” “zeez”, a “things” “sings” lesz."
+				],
+				[
+					"Éles, pattanó mássalhangzók",
+					"A P, T és K kemény pattanással jöhet ki, a szó közepi mássalhangzók pedig hosszan kitartottak."
+				]
+			]
+		],
+		"east-african": [
+			"Kenya, Uganda, Tanzánia: öt tiszta magánhangzó, helyet cserélő L és R, és nyugodt, egyenletes tempó.",
+			[
+				[
+					"Öt tiszta magánhangzó",
+					"A “her” “ha”, a “brother” “bratha”, a “six” “seeks”, a “call” “col” lesz."
+				],
+				[
+					"Az L és az R helyet cserél",
+					"A kikuju és más bantu nyelvek beszélői a “red”-et “led”-nek, a “please”-t “prease”-nek, a “frog”-ot “flog”-nak mondhatják."
+				],
+				[
+					"Egy hozzátett magánhangzó",
+					"Kis magánhangzó a szóvégi mássalhangzó után: “big-i”, “and-i”."
+				],
+				[
+					"Az SH és az S helyet cserél",
+					"A “she” “see”, a “fresh” “fres”, vagy a “cheese” “sheese” lesz."
+				],
+				[
+					"Nyugodt és egyenletes",
+					"Kimért tempó, hangsúly az utolsó előtti szótagon."
+				]
+			]
+		]
+	},
+	"tips": {
+		"australian|new-zealand": "Figyeld a “six” és “kids” szavakat. A feszes “seex” ausztrál; a “sux” és “kuds” új-zélandi. Aztán a “red”: a “rid” Új-Zéland.",
+		"american|canadian": "Figyeld az A-t. A kanadai “plastic” és “ask” “ah” felé nyílik, a “bags” pedig “baygs”-re emelkedik. A szövegben nincs “about”, így csak a magánhangzók maradnak.",
+		"north-american|irish": "Mindkettő kimond minden R-t. Az ír “things” és “three” fogaknál képzett T-vel indul, a “snow” és a “snake” pedig nem csúszik.",
+		"north-american|scottish": "Mindkettő kimond minden R-t, de a skót R koppintott vagy pergetett, a “snow” és a “go” pedig kurta “oh”.",
+		"english-england|australian": "Egyikben sincs R magánhangzó után. Az ausztrál “snake” “snike”-ra, a “five” “foive”-ra nyílik, a kijelentések pedig a végén emelkednek.",
+		"scottish|irish": "A skót R koppintott és kemény, a magánhangzók kurták. Az ír R sima, a TH pedig T lesz: “tings”, “tree”.",
+		"scottish|northern-irish": "Az északír kijelentések a végén emelkednek, az R hátrahajlított, nem koppintott. A “snake” “snee-uk”-ra válik szét.",
+		"irish|northern-irish": "Észak-Írország a kijelentések végén emelkedik, és valódi TH-t tart. A Köztársaságban a TH T és D lesz.",
+		"england-south|england-north": "Két szó dönt. “ask”: a hosszú “ahsk” dél, a rövid, lapos “ask” észak. “brother”: a nyílt “uh” dél, a “put” magánhangzója észak.",
+		"english-england|south-african": "A dél-afrikai “with” és “will” a “wuth” és “wull” felé süllyed, a “red” a “rid” felé emelkedik, az “ask” pedig nagyon mély “ah”-t kap.",
+		"us-south|us-midwest": "A “five” a próba: a “fahv” dél. A “snack” helyén felemelt “snee-ack” a Nagy-tavak felé mutat.",
+		"us-new-england|us-new-york": "Mindkettő elhagyhatja az R-t. New York a “call” és “small” szavakat szűk “caw-ul”-ra emeli; Boston a “Bob”-ot “Bawb” felé nyitja, és a “call”-t lejjebb tartja.",
+		"us-west|us-midwest": "Figyelj a felemelt A-ra a “snack” és “ask” szavakban (Nagy-tavak) vagy a hosszú, egyenletes “oh”-ra a “snow”-ban (északi Középnyugat). Ha egyik sincs, gondolj a Nyugatra.",
+		"spanish|portuguese": "A spanyol elé tesz magánhangzót: “eStella”, “espoons”. A portugál a végére: “biggy”, “froggy”, és a szóvégi L-t W-vé teszi: “caw” a “call” helyett.",
+		"spanish|italian": "A spanyol az S-es torlódások elé tesz magánhangzót (“eStella”), és nincs benne Z. Az olasz a szóvégi mássalhangzók után tesz (“big-a”), és elhagyja a H-t.",
+		"spanish|french": "Az R dönt: nyelvheggyel koppintva spanyol, a torokban gargarizálva francia. A francia ráadásul elhagyja a H-t, és “ze”-t mond a “the” helyett.",
+		"french|italian": "Mindkettő elhagyja a H-t. A francia R a torokban szól, a TH Z és S; az olasz R pergetett, a TH T és D, és a “big” meg a “frog” után magánhangzó jön.",
+		"italian|portuguese": "Mindkettő magánhangzót tesz a végére. A portugál a “meet”-ből “meechy”-t, a “call”-ból “caw”-t csinál, és az orron át zümmögteti a magánhangzókat.",
+		"italian|romanian": "A román erős H-t tart a “her”-ben, és nem tesz magánhangzót a “big” vagy a “frog” után.",
+		"spanish|romanian": "A románban nincs “eStella”, és a Z rendben van: a “please” és a “cheese” a végén zümmög.",
+		"german|dutch": "TH: a német S-t és Z-t mond (“sings”, “zeez”), a holland T-t és D-t (“tings”, “dese”). W: kemény V a németben, lágyabb a hollandban. A holland S selypítős.",
+		"german|scandinavian": "A skandináv hangmagasság fel-le ugrál, a “cheese” a “sheese” felé hajlik. A német laposabb, “ve vill”-lel és torokhangú R-rel.",
+		"dutch|scandinavian": "A hollandban selypítős S és zöngétlen szóvégek vannak (“backs” a “bags” helyett). A skandinávban éneklő hangmagasság.",
+		"dutch-netherlands|dutch-belgium": "Az R a “her” és “store” végén: vastag és amerikaias Hollandiában, koppintott Flandriában.",
+		"russian|polish": "Az orosz H “kh” (“kher”), az L nehéz és sötét, és egy “y” csúszik a “need”-be. A lengyelben világos L és rögzített, utolsó előtti hangsúly van.",
+		"russian|serbo-croatian": "Az orosz zöngétleníti a szóvégeket (“backs” a “bags” helyett) és lágyítja a mássalhangzókat (“nyeed”). A szerb és a horvát zöngésen tartja a végeket és keményen a mássalhangzókat.",
+		"russian|bulgarian": "A bolgárban kevés van az orosz “y”-ból a “need” és “meet” szavakban, és telt, sötét “uh” szól a kis szavakban.",
+		"bulgarian|macedonian": "A bolgár a hangsúlytalan magánhangzókat “uh” felé mossa. A macedón minden magánhangzót tisztán tart, és a hangsúlyt a szó eleje felé húzza.",
+		"arabic|persian": "P és V. Arab: “blease”, “fife”. A perzsában mindkét hang megvan, de a W-ből V lesz (“ve vill”), és “eStella”-t mond.",
+		"arabic|turkish": "Az arab a P-ből B-t, a V-ből F-et csinál. A török megtartja őket, a W-ből V-t csinál, és zöngétleníti a szóvégeket: “Bop” a “Bob” helyett.",
+		"persian|turkish": "Hová kerül a plusz magánhangzó. A perzsa elé teszi (“eStella”, “espoons”); a török betoldja (“Sitella”, “sipoons”). A török ráadásul zöngétleníti a szóvégeket.",
+		"arabic|hebrew": "Az R: nyelvheggyel pergetett az arabban, a torokban képzett a héberben. A hébernek nincs gondja a P-vel.",
+		"hindi-urdu|bengali": "A bengáliban az S SH lesz (“shix”), az F hehezetes P (“phibe”). A hindi megtartja az S-t és az F-et, és erősebben hajlítja hátra a T-t és a D-t.",
+		"hindi-urdu|dravidian": "A dél-indiai beszéd gyorsabb, és az L-t meg az N-t is hátrahajlítja. Figyelj az “and” és “big” utáni “u”-ra.",
+		"hindi-urdu|punjabi": "A pandzsábi hangmagasság élesen ugrál, a plusz magánhangzó az S után jön: “sapoons” a hindi “ispoons” helyett.",
+		"hindi-urdu|nepali": "A nepáli az SH-t S-sé laposítja (“see” a “she” helyett, “fres” a “fresh” helyett), és egyenletesebb hangmagasságú.",
+		"south-asian|middle-eastern": "T és D. Hátrahajlított és üreges: dél-ázsiai. Ha a T és a D sima, de az R erősen pergetett vagy a P-ből B lesz, gondolj a Közel-Keletre.",
+		"mandarin|cantonese": "A kantoni hirtelen vágja el a szóvégeket (“thick”, “snack”), az R-ből L-t vagy W-t, az N-ből L-t csinál, és magánhangzó után nincs R. Az északi mandarin nehéz R-t hajlít a “her”-ben.",
+		"mandarin|japanese": "A japán minden mássalhangzó után magánhangzót tesz (“su-na-kku”), és az L-t meg az R-t egy koppintássá olvasztja. A mandarin elhagyja a szóvégeket ahelyett, hogy hozzátenne.",
+		"mandarin|korean": "F és Z. Koreai: “pibe” a “five” helyett, “cheej” a “cheese” helyett, és a “Bob” úgy indul, mint “Pop”. A mandarin megtartja az F-et, a TH-ból S-t csinál.",
+		"japanese|korean": "Japán: az L és az R egy koppintás, magánhangzók mindenhol hozzátéve (“fu-ro-ggu”). Koreai: az F P, a Z J, a szóvégi L tiszta.",
+		"chinese|vietnamese": "A vietnami még több szóvéget veszít (“fi” a “five” helyett, “plea” a “please” helyett), és a szóvégi L-ből N lesz: “cawn” a “call” helyett.",
+		"mandarin-mainland|mandarin-taiwan": "A magánhangzó utáni R: nehéz és hátrahajlított a szárazföldön, nincs Tajvanon. Tajvan ráadásul az SH-t S-sé laposítja: “see” a “she” helyett.",
+		"vietnamese|thai": "A thai az R-ből L-t csinál (“led” a “red” helyett), “sa-”-t tesz az S-es torlódások elé, és az utolsó szótagot hangsúlyozza. A vietnami egyszerűen elhagyja a szóvégeket.",
+		"filipino|vietnamese": "A filippínó angol megtartja a szóvégeket, minden R-t koppintva mond, és “pibe”-t mondhat a “five” helyett. A vietnamiban a szóvégek eltűnnek.",
+		"filipino|indonesian-malay": "A filippínó angolban nyílt “ah” van a “snack” és “bags” szavakban. Az indonéz gégezárral vágja el a “big”-et és a “frog”-ot.",
+		"thai|indonesian-malay": "A thai R-ből L lesz, az utolsó szótag hosszú és hangsúlyos. Az indonéz R pergetett.",
+		"west-african|east-african": "A kelet-afrikai beszéd nyugodtabb, felcserélheti az L-t és az R-t (“led” a “red” helyett), és magánhangzót tesz a “big” után. A nyugat-afrikaiban lépcsőzetes, tonális hangmagasság van.",
+		"west-african|ethiopian-eritrean": "A magánhangzó utáni R: nincs Nyugat-Afrikában (“sto” a “store” helyett), pergetett Etiópiában. Az etióp beszélők ráadásul feloldják a torlódásokat: “sipoons”.",
+		"arabic-gulf|arabic-levant": "TH: az öböl menti beszélők megtartják. A libanoni, szíriai és jordániai városiak “sings”-et és “zeez”-t mondanak.",
+		"spanish-spain|spanish-latam": "TH és S. Spanyolország: jó TH a “things”-ben és vastag, selypítős S. Latin-Amerika: “tings” vagy “sings”, és könnyű S.",
+		"french-france|french-canada": "TH: “ze” és “sings” Franciaországban, “de” és “tings” Québecben.",
+		"romance|slavic": "W és H. A szláv beszélők “ve vill”-t és érdes H-t mondanak; az újlatin beszélők megtartják a W-t és gyengítik a H-t. A szláv szóvégek zöngétlenednek: “backs” a “bags” helyett.",
+		"germanic|slavic": "Mindkettő zöngétleníti a szóvégeket, és V-t mond W helyett. A szláv R pergetett, a rövid I “ee” lesz (“seeks”). A germán ritmus közelebb áll az angolhoz.",
+		"romance|middle-eastern": "Figyelj a torokhangokra és az erősen pergetett R-re (Közel-Kelet), szemben a tiszta magánhangzókkal és a lágy P, T, K-val (újlatin). A “blease” a “please” helyett arab.",
+		"east-asian|southeast-asian": "Mindkettő elhagy szóvégeket. Délkelet-Ázsia többet hagy el, és minden szótagot rövidebbre vág; a japán és a koreai inkább magánhangzókat tesz hozzá.",
+		"east-asian|south-asian": "A dél-ázsiai beszéd megtartja a szóvégeket, hátrahajlítja a T-t és a D-t, és éneklően gördül. A kelet-ázsiai szaggatottabb, és elhagyja vagy megváltoztatja a szóvégeket."
+	}
+}

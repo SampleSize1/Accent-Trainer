@@ -1,3 +1,4 @@
+// @ts-check
 /* Which voices can be used for which answer, and which of them are held back for tests.
  *
  * Practice and Test never share voices: a test asks whether you can recognise an accent in someone

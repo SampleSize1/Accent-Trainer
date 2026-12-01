@@ -1,3 +1,4 @@
+// @ts-check
 /* Practice (feedback after every answer) and Test (a score at the end, on voices never practised with). */
 import { h, pct, clock } from '../dom.js';
 import { cuesFor } from '../core/tree.js';
@@ -31,7 +32,7 @@ function clipNote(store) {
 }
 
 function unplayable(deck, model) {
-	return h('section', { class: 'card start' },
+	return h('section', { class: 'acard start' },
 		h('h1', null, deck.name),
 		h('p', null, deck.accents.length < 2 ? t('need_two') : t('need_voices', { min: model.MIN_VOICES })),
 		h('div', { class: 'row' }, h('button', { class: 'btn primary', type: 'button', 'data-act': 'custom-open' }, t('pick_accents'))),
@@ -50,8 +51,8 @@ export function practiceView(ctx) {
 
 	const q = p.q;
 	if (q.guess !== null) return [answeredCard(ctx, deck, q), cuesAfter(ctx, q)];
-	return [h('section', { class: 'card' },
-		h('div', { class: 'eyebrow' }, t('practice_eyebrow', { set: deck.name })),
+	return [h('section', { class: 'acard' },
+		h('div', { class: 'eyebrow' }, t('shell.mode_practice') + ' · ' + deck.name),
 		h('h1', null, t('which_accent')),
 		h('div', { class: 'listen' },
 			playButton('q', { label: t('play_space') }),
@@ -68,8 +69,8 @@ function practiceStart({ model, store }, deck) {
 	const stats = store.stats(deck.key);
 	const mastery = setMastery(stats, deck.options);
 	const voices = deck.options.reduce((n, id) => n + deck.pools.get(id).train.length, 0);
-	return h('section', { class: 'card start' },
-		h('div', { class: 'eyebrow' }, t('practice_eyebrow', { set: levelOf(deck) })),
+	return h('section', { class: 'acard start' },
+		h('div', { class: 'eyebrow' }, t('shell.mode_practice') + ' · ' + levelOf(deck)),
 		h('h1', null, deck.name),
 		h('p', { class: 'lede' }, deck.blurb),
 		h('p', null, t('practice_intro', { names: listOf(deck.options.map(model.name)) })),
@@ -89,8 +90,8 @@ function answeredCard(ctx, deck, q) {
 	const { model, state, store } = ctx;
 	const right = q.guess === q.option;
 	const tip = right ? null : findContrast(model.contrasts, model.tree, q.option, q.guess);
-	return h('section', { class: right ? 'card is-ok' : 'card is-bad', 'aria-live': 'polite' },
-		h('div', { class: 'eyebrow' }, t('practice_eyebrow', { set: deck.name })),
+	return h('section', { class: right ? 'acard is-ok' : 'acard is-bad', 'aria-live': 'polite' },
+		h('div', { class: 'eyebrow' }, t('shell.mode_practice') + ' · ' + deck.name),
 		h('h1', { class: right ? 'verdict ok' : 'verdict bad' }, t(right ? 'right_name' : 'it_was', { name: model.name(q.option) })),
 		h('div', { class: 'listen' },
 			playButton('q', { label: t('hear_again') }),
@@ -123,7 +124,7 @@ function cuesAfter({ model, state }, q) {
 	const first = cues.find((c) => c.w.length);
 	const words = chosen ? chosen.w : tip ? tip.w : first ? first.w : [];
 	const active = chosen ? state.focus : tip ? null : first ? cueId(first) : null;
-	return h('section', { class: 'card' },
+	return h('section', { class: 'acard' },
 		h('h2', null, t('gives_away', { name: model.name(q.option) })),
 		passage(words),
 		cueList(cues, { active, nameOf: model.name }),
@@ -131,7 +132,7 @@ function cuesAfter({ model, state }, q) {
 }
 
 function audioTrouble() {
-	return h('section', { class: 'card is-bad' },
+	return h('section', { class: 'acard is-bad' },
 		h('h1', null, t('trouble_title')),
 		h('p', null, t('trouble_text')),
 		h('div', { class: 'row' }, h('button', { class: 'btn primary big', type: 'button', 'data-act': 'practice-start' }, t('try_again'))),
@@ -155,8 +156,8 @@ function testStart({ model, store }, deck) {
 	const best = stats.best[store.settings.clip];
 	const fewest = Math.min(...deck.options.map((id) => deck.pools.get(id).test.length));
 	const perAnswer = Math.max(4, Math.min(questionsPerAnswer(deck.options.length), fewest));
-	return h('section', { class: 'card start' },
-		h('div', { class: 'eyebrow' }, t('test_eyebrow', { set: levelOf(deck) })),
+	return h('section', { class: 'acard start' },
+		h('div', { class: 'eyebrow' }, t('shell.mode_test') + ' · ' + levelOf(deck)),
 		h('h1', null, deck.name),
 		h('p', { class: 'lede' }, t('test_lede')),
 		h('p', null, t('test_intro', { names: listOf(deck.options.map(model.name)), n: perAnswer })),
@@ -166,8 +167,8 @@ function testStart({ model, store }, deck) {
 }
 
 function testQuestion(ctx, deck, run) {
-	return h('section', { class: 'card' },
-		h('div', { class: 'eyebrow' }, t('test_eyebrow', { set: deck.name })),
+	return h('section', { class: 'acard' },
+		h('div', { class: 'eyebrow' }, t('shell.mode_test') + ' · ' + deck.name),
 		h('h1', null, t('which_accent')),
 		h('div', { class: 'listen' },
 			playButton('q', { label: t('play_space') }),
@@ -184,11 +185,34 @@ function testQuestion(ctx, deck, run) {
 
 function testResult({ model, store }, deck, run) {
 	const r = run.result;
-	const summary = h('section', { class: 'card', 'aria-live': 'polite' },
+	// The result as every tool shows one (../shell/: the score, big; Time, Accuracy and Streak beside it; a New best pill;
+	// Go again; the key to the colours), then what is this tool's own: the clip length, the table, the misses to hear.
+	let streak = 0, longest = 0;
+	run.questions.forEach((q, i) => { streak = run.answers[i] === q.option ? streak + 1 : 0; longest = Math.max(longest, streak); });
+	const tile = (value, label) => h('div', null, h('b', null, value), h('span', null, label));
+	const key = (cls, n, word) => h('span', { class: 'key ' + cls }, h('i'), h('b', null, String(n)), ' ', h('span', null, word));
+	const summary = h('section', { class: 'acard result', 'aria-live': 'polite' },
 		h('div', { class: 'eyebrow' }, t('result_eyebrow', { set: deck.name })),
-		h('div', { class: 'score' }, `${r.score}/${r.total} `, h('small', null, pct(r.total ? r.score / r.total : 0))),
-		run.isBest ? h('p', { class: 'lede' }, t('your_best')) : null,
-		facts([[clock(run.endedAt - run.startedAt), t('fact.time')], [t('clip.' + run.clip), t('fact.clip_length')], [`${Math.round(100 / deck.options.length)}%`, t('fact.guessing')]]),
+		run.isBest ? h('span', { class: 'pill' }, t('shell.new_best')) : null,
+		h('div', { class: 'review' },
+			h('div', { class: 'res-main' },
+				h('div', { class: 'res-score' }, h('b', null, String(r.score)), h('span', null, '/ ' + r.total)),
+				h('div', { class: 'res-tiles' },
+					tile(clock(run.endedAt - run.startedAt), t('shell.time')),
+					tile(pct(r.total ? r.score / r.total : 0), t('shell.acc')),
+					tile(String(longest), t('shell.streak')),
+				),
+			),
+			h('div', { class: 'res-actions' },
+				h('button', { class: 'btn primary', type: 'button', 'data-act': 'test-start' }, t('shell.go_again')),
+				h('button', { class: 'btn', type: 'button', 'data-act': 'mode', 'data-arg': 'practice' }, t('practise_set')),
+			),
+			h('div', { class: 'res-foot' },
+				key('ok', r.score, t('shell.correct', { n: r.score })),
+				key('bad', r.total - r.score, t('shell.missed', { n: r.total - r.score })),
+			),
+		),
+		facts([[t('clip.' + run.clip), t('fact.clip_length')], [`${Math.round(100 / deck.options.length)}%`, t('fact.guessing')]]),
 		run.borrowed ? h('p', { class: 'hint' }, t('borrowed', { n: run.borrowed })) : null,
 		h('div', { class: 'table' },
 			h('div', { class: 'trow head' }, h('span', { class: 'label' }, t('th_accent')), h('span'), h('span', { class: 'label num' }, t('th_right')), h('span')),
@@ -202,13 +226,9 @@ function testResult({ model, store }, deck, run) {
 				);
 			}),
 		),
-		h('div', { class: 'row' },
-			h('button', { class: 'btn primary big', type: 'button', 'data-act': 'test-start' }, t('take_again')),
-			h('button', { class: 'btn big', type: 'button', 'data-act': 'mode', 'data-arg': 'practice' }, t('practise_set')),
-		),
 	);
 	if (!r.misses.length) return [summary];
-	const review = h('section', { class: 'card' },
+	const review = h('section', { class: 'acard' },
 		h('h2', null, t('missed', { n: r.misses.length })),
 		h('ul', { class: 'misses' }, r.misses.map((m) => {
 			const sp = run.questions[m.index].speaker;

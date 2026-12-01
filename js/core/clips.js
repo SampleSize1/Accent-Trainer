@@ -1,3 +1,4 @@
+// @ts-check
 /* Which part of a recording a question plays.
  *
  * With the tool's own audio files the build step records where each phrase of the reading starts

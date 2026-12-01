@@ -1,0 +1,2186 @@
+{
+	"ui": {
+		"home_aria": "SampleSize_1 首页",
+		"sub": "训练耳朵分辨口音",
+		"modes_aria": "模式",
+		"mode.progress": "进度",
+		"stat_acc": "正确率",
+		"stat_streak": "连对",
+		"stat_heard": "听过的声音",
+		"course": "课程",
+		"settings": "设置",
+		"clean_exit": "退出简洁视图",
+		"done": "完成",
+		"level_n": "第 {n} 级",
+		"level_yours": "你的级别",
+		"your_own": "自选",
+		"change_set": "更换组合",
+		"pick_yourself": "自己选口音",
+		"clip_length": "录音长度",
+		"help.learn": "逐个聆听口音，看看是什么特征暴露了它。把两个并排放在一起，听出区别。",
+		"help.practice": "听一段声音，选出它的口音。每次都会显示答案，答错的口音会更常出现。",
+		"clip.short": "短",
+		"clip.medium": "中",
+		"clip.full": "完整",
+		"clip_note.short": "短录音",
+		"clip_note.medium": "中等录音",
+		"clip_note.full": "完整录音",
+		"clips.short": "短录音",
+		"clips.medium": "中等录音",
+		"clips.full": "完整录音",
+		"length_hint_phrase": "越短越难。短录音是从朗读中任意位置截取的一个短语。",
+		"length_hint_start": "越短越难。短录音是朗读的前六秒。",
+		"hints_label": "答案提示",
+		"hints_title": "在每个口音名称下显示一行说明（H）",
+		"autoplay_label": "自动播放",
+		"autoplay_title": "题目一出现就播放录音",
+		"this_set": "这个组合",
+		"open_in_learn": "在“探索”中打开{name}",
+		"dropped": {
+			"other": "暂时没有收录{names}：档案库里的声音少于 {min} 个（{counts}）。"
+		},
+		"best_at": "最佳测试（{clips}）：{score}/{total}",
+		"no_best": "这个长度还没测试过",
+		"clean_view": "简洁视图",
+		"keys_hint": "<kbd>空格</kbd> 播放 · <kbd>1</kbd>–<kbd>9</kbd> 作答 · <kbd>Enter</kbd> 下一题 · <kbd>H</kbd> 提示 · <kbd>C</kbd> 简洁视图",
+		"credit": "录音：{archive}，Steven H. Weinberger，George Mason University，{licence}。每个人朗读同一段文字。作者：@samplesize_1。",
+		"mastery.mastered": "已掌握",
+		"mastery.strong": "熟练",
+		"mastery.learning": "学习中",
+		"mastery.started": "已开始",
+		"mastery.new": "新",
+		"play_recording": "播放录音",
+		"passage_aria": "每位说话人朗读的那段文字",
+		"shared_by": "共同的口音：{name}",
+		"sex_f": "女",
+		"sex_m": "男",
+		"born_in": "出生于 {place}",
+		"speaker_native": "{who}。",
+		"speaker_l2": "{who}。母语：{l1}{onset}。",
+		"onset_birth": "，从出生起说英语",
+		"onset_age": "，{n} 岁开始学英语",
+		"l2_english": "作为第二语言的英语",
+		"pair_name": "{a}还是{b}？",
+		"your_own_set": "你自己的组合",
+		"custom_blurb": "你自己选的口音。",
+		"cancel": "取消",
+		"compare": "比较",
+		"full_reading": "完整朗读",
+		"varieties": "变体",
+		"any_accent": "任意口音",
+		"compare_with": "比较对象",
+		"nothing": "无",
+		"accents_group": "口音",
+		"languages_group": "更多语言（只听）",
+		"no_recordings": "这个口音还没有录音。",
+		"play_opening": "播放开头：{name}",
+		"play_voice": "播放这个声音：{name}",
+		"voice_n": "第 {i} / {n} 个声音",
+		"next_voice": "下一个声音",
+		"previous": "上一个",
+		"listen_for": "听什么",
+		"no_notes_language": "这种语言还没有听力笔记。多听几个声音，找出它们的共同点。",
+		"cue_hint": "选择一个特征，能听出它的词就会亮起。这些只是倾向：说得流利的人可能只表现出一两个。（笔记是英文的。）",
+		"keys_learn": "<kbd>空格</kbd> 播放，<kbd>N</kbd> 换下一个声音。",
+		"compare_hint": "每个圆形按钮都播放同样的开头几句，方便你在同样的词上来回对比。<kbd>←</kbd> 播放第一个，<kbd>→</kbd> 播放第二个。",
+		"quickest_test": "最快的分辨法",
+		"side_by_side": "并排对比",
+		"no_notes_pair": "其中一个没有听力笔记，所以没有可以对照的内容。用耳朵比较吧。",
+		"answers_aria": "答案",
+		"need_two": "至少选两种口音，才能练习分辨。",
+		"need_voices": "这个组合需要两种口音，每种至少 {min} 个声音，现有的录音还不够。",
+		"pick_accents": "选择口音",
+		"which_accent": "这是哪种口音？",
+		"play_space": "播放录音（空格）",
+		"listen_choose": "先听，再选。",
+		"question_n": "第 {n} 题",
+		"second_try": "再试一次的题",
+		"practice_intro": "你会听到一段录音，并在这些里选择：{names}。每次作答后，你会看到说话的是谁，以及是什么暴露了口音。你答错的口音会出现得更频繁，答错的录音会在几题后再出现。",
+		"fact.accents": "种口音",
+		"fact.practice_voices": "个练习声音",
+		"fact.recent": "近期正确率",
+		"fact.level": "你的级别",
+		"carry_on": "继续练习",
+		"start_practising": "开始练习",
+		"learn_first": "先探索这些口音",
+		"right_name": "正确：{name}",
+		"it_was": "答案是{name}",
+		"hear_again": "再听一遍（空格）",
+		"you_chose": "你选了{name}",
+		"tell_apart": "怎么分辨",
+		"next": "下一题",
+		"hear_voice": "听一个{name}口音的声音",
+		"compare_two": "比较这两个",
+		"flag_aria": "标记这段录音",
+		"flag_title": "以后不再使用这段录音",
+		"flag_pick": "标记…",
+		"flag.unclear": "口音很难听出来",
+		"flag.mislabelled": "听起来像另一种口音",
+		"flag.bad audio": "音质差",
+		"gives_away": "{name}的破绽",
+		"trouble_title": "录音加载不出来",
+		"trouble_text": "连续好几段录音都无法播放。请检查网络连接；如果你在线，可能是 Speech Accent Archive 的网站暂时出了问题。",
+		"try_again": "再试一次",
+		"test_lede": "你在练习里从没听过的声音，结束前没有任何反馈。",
+		"test_intro": "每种口音（{names}）各考 {n} 次。为此每四个声音中有一个不在学习里出现，所以分数反映的是你认不认识口音，而不是认不认识人。",
+		"fact.questions": "道题",
+		"fact.clip_length": "录音长度",
+		"fact.best": "目前最佳",
+		"fact.best_time": "最佳用时",
+		"start_test": "开始测试",
+		"question_of": "第 {i} / {n} 题",
+		"end_test": "结束测试",
+		"result_eyebrow": "测试结果 · {set}",
+		"fact.guessing": "纯靠猜",
+		"borrowed": "其中 {n} 个声音也出现在学习里，因为其中一种口音的录音很少。",
+		"th_accent": "口音",
+		"th_right": "答对",
+		"practise_set": "练习这个组合",
+		"missed": {
+			"=1": "你答错的那一题",
+			"other": "你答错的 {n} 题"
+		},
+		"play": "播放",
+		"chose": "你选了{name}",
+		"not_answered": "未作答",
+		"end_title": "结束这次测试？",
+		"end_yes": "结束测试",
+		"end_no": "继续",
+		"end_message": "你已经答了 {total} 题中的 {n} 题。提前结束的测试不计分。",
+		"how_doing": "你的耳朵表现如何",
+		"nothing_yet": "还没有可以显示的内容",
+		"nothing_text": "练习一个组合，你的正确率、薄弱点和测试成绩就会汇集在这里。所有内容只保存在这个浏览器里：没有账户，不会发送到任何地方。",
+		"fact.answers": "次练习作答",
+		"fact.right": "总体正确",
+		"heard_of": "{n} / {total}",
+		"fact.heard": "听过的声音",
+		"fact.sets": "已开始的组合",
+		"sets": "组合",
+		"th_set": "组合",
+		"th_mastery": "掌握程度",
+		"th_recent": "近期",
+		"th_best": "最佳测试",
+		"mixups": "你容易混淆的口音",
+		"mixups_text": "单独练一对：两个答案，很多声音，直到差别一听就出来。",
+		"heard_as": "{truth}被听成了{guess}",
+		"mix_count": {
+			"other": "{n} 次，占你被问到的{name}录音的 {pct}"
+		},
+		"drill_pair": "练这一对",
+		"flagged": "已标记的录音",
+		"flagged_text": "这些录音不会出现在探索、学习和测试里。复制这个列表，可以把它们从所有人的工具中移除（它会放进构建文件夹里的排除文件）。",
+		"put_back": "恢复",
+		"copy_list": "复制列表",
+		"start_over": "重新开始",
+		"start_over_text": "清除你的作答、测试成绩和听过哪些声音的记录。设置和已标记的录音会保留。",
+		"clear_mine": "清除我的进度",
+		"reset_title": "清除你的进度？",
+		"reset_yes": "清除",
+		"reset_no": "保留",
+		"reset_message": "你的作答、测试成绩和听过的声音记录将从这个浏览器中删除。此操作无法撤销。",
+		"custom_intro": "勾选你想分辨的口音：两种用来专项练习，更多就是挑战。一种口音需要 {min} 个声音才能使用；旁边的数字是它有多少个。",
+		"tick_two": "至少勾选两种。",
+		"n_accents": {
+			"other": "{n} 种口音"
+		},
+		"use_these": "使用这些",
+		"toast_replaced": "那段录音加载不了，换成了另一个声音。",
+		"toast_dropped": "那段录音加载不了，所以这道题去掉了。",
+		"toast_failed": "那段录音加载不了。",
+		"toast_flagged": "已标记。以后不再使用这段录音。",
+		"toast_clip_locked": "测试结束前录音长度保持不变。",
+		"toast_copied": "已复制。请粘贴到 source/exclude.json 的 \"speakers\" 下。",
+		"toast_copy_failed": "无法复制。请选中列表手动复制。",
+		"toast_no_copy": "这个浏览器无法复制。"
+	},
+	"levels": {
+		"1": [
+			"世界各地",
+			"最粗的划分。从这里开始。"
+		],
+		"2": [
+			"国家和语言",
+			"再细一步：哪种语言，哪个国家。"
+		],
+		"3": [
+			"近邻",
+			"大部分发音相同的口音。"
+		],
+		"4": [
+			"地区",
+			"同一个国家或同一种语言内部的差别。"
+		]
+	},
+	"decks": {
+		"world-english": [
+			"世界各地的英语",
+			"从小说英语长大的人。来自哪里？"
+		],
+		"world-regions": [
+			"世界哪个地区？",
+			"把英语当作第二语言学的人。来自哪个地区？"
+		],
+		"europe-west": [
+			"西欧",
+			"西欧的六大语言。"
+		],
+		"asia": [
+			"横跨亚洲",
+			"从海湾到日本。"
+		],
+		"world-regions-all": [
+			"全部八个地区",
+			"完整的地图，加上东南亚和非洲。"
+		],
+		"famous-ten": [
+			"十种知名口音",
+			"人们最常想猜的第二语言口音。"
+		],
+		"east-asia": [
+			"东亚",
+			"汉语、日语还是韩语，以及哪种汉语。"
+		],
+		"southeast-asia": [
+			"东南亚",
+			"四种口音都会吞掉词尾，各有各的方式。"
+		],
+		"romance": [
+			"罗曼语",
+			"五种节奏同样均匀的口音。"
+		],
+		"germanic": [
+			"日耳曼语",
+			"藏在个别发音里的轻口音。"
+		],
+		"slavic": [
+			"斯拉夫语",
+			"俄语和它的邻居。"
+		],
+		"middle-east": [
+			"中东",
+			"四种互不相关、却常被混为一谈的语言。"
+		],
+		"south-asia": [
+			"南亚",
+			"最难分的邻居：几乎什么都一样。"
+		],
+		"africa": [
+			"非洲",
+			"西部、东部和非洲之角。"
+		],
+		"britain-ireland": [
+			"英国和爱尔兰",
+			"英格兰北部或南部、苏格兰、威尔士，或爱尔兰边界的哪一边。"
+		],
+		"north-america": [
+			"美国还是加拿大？",
+			"出了名难分的一对。"
+		],
+		"down-under": [
+			"澳大利亚还是新西兰？",
+			"一个元音就能分出来。"
+		],
+		"us-regions": [
+			"美国各地区",
+			"五个地区。年轻人之间差别很小。"
+		],
+		"spanish-varieties": [
+			"西班牙还是拉丁美洲？",
+			"大西洋两岸说西班牙语的人。"
+		],
+		"arabic-varieties": [
+			"阿拉伯语：三个地区",
+			"海湾、黎凡特和伊拉克，或北非。"
+		],
+		"dutch-varieties": [
+			"荷兰还是佛兰德？",
+			"边界两边说荷兰语的人。"
+		],
+		"french-varieties": [
+			"法国还是魁北克？",
+			"来自欧洲或加拿大的法语使用者。"
+		],
+		"mandarin-varieties": [
+			"中国大陆还是台湾？",
+			"来自大陆或台湾的普通话使用者。"
+		]
+	},
+	"accents": {
+		"native": "英语母语",
+		"north-american": "北美",
+		"american": "美国",
+		"us-south": "美国南部",
+		"us-new-england": "新英格兰",
+		"us-new-york": "纽约市",
+		"us-midwest": "中西部和五大湖",
+		"us-west": "美国西部",
+		"canadian": "加拿大",
+		"british-irish": "英国和爱尔兰",
+		"scottish": "苏格兰",
+		"welsh": "威尔士",
+		"northern-irish": "北爱尔兰",
+		"english-england": "英格兰",
+		"england-south": "英格兰南部",
+		"england-north": "英格兰北部和中部",
+		"irish": "爱尔兰",
+		"australasian": "澳大利亚和新西兰",
+		"australian": "澳大利亚",
+		"new-zealand": "新西兰",
+		"caribbean": "加勒比",
+		"south-african": "南非",
+		"l2": "英语为第二语言",
+		"romance": "罗曼语",
+		"spanish": "西班牙语",
+		"spanish-spain": "西班牙语（西班牙）",
+		"spanish-latam": "西班牙语（拉丁美洲）",
+		"portuguese": "葡萄牙语",
+		"french": "法语",
+		"french-france": "法语（欧洲）",
+		"french-canada": "法语（加拿大）",
+		"italian": "意大利语",
+		"romanian": "罗马尼亚语",
+		"germanic": "日耳曼语",
+		"german": "德语",
+		"dutch": "荷兰语",
+		"dutch-netherlands": "荷兰语（荷兰）",
+		"dutch-belgium": "荷兰语（佛兰德）",
+		"scandinavian": "北欧语言",
+		"slavic": "斯拉夫语",
+		"russian": "俄语",
+		"ukrainian": "乌克兰语",
+		"polish": "波兰语",
+		"czech-slovak": "捷克语和斯洛伐克语",
+		"bulgarian": "保加利亚语",
+		"macedonian": "马其顿语",
+		"serbo-croatian": "塞尔维亚语、克罗地亚语和波斯尼亚语",
+		"middle-eastern": "中东",
+		"arabic": "阿拉伯语",
+		"arabic-gulf": "海湾阿拉伯语",
+		"arabic-levant": "黎凡特和伊拉克",
+		"arabic-north-africa": "北非阿拉伯语",
+		"persian": "波斯语",
+		"turkish": "土耳其语",
+		"hebrew": "希伯来语",
+		"kurdish": "库尔德语",
+		"south-asian": "南亚",
+		"hindi-urdu": "印地语和乌尔都语",
+		"bengali": "孟加拉语",
+		"nepali": "尼泊尔语",
+		"punjabi": "旁遮普语",
+		"gujarati": "古吉拉特语",
+		"dravidian": "南印度",
+		"pashto": "普什图语",
+		"east-asian": "东亚",
+		"chinese": "汉语",
+		"mandarin": "普通话",
+		"mandarin-mainland": "普通话（中国大陆）",
+		"mandarin-taiwan": "普通话（台湾）",
+		"cantonese": "粤语",
+		"japanese": "日语",
+		"korean": "韩语",
+		"mongolian": "蒙古语",
+		"southeast-asian": "东南亚",
+		"vietnamese": "越南语",
+		"thai": "泰语",
+		"filipino": "菲律宾",
+		"indonesian-malay": "印尼语和马来语",
+		"african": "非洲",
+		"west-african": "西非",
+		"ethiopian-eritrean": "埃塞俄比亚和厄立特里亚",
+		"east-african": "东非"
+	},
+	"kinds": {
+		"r": "R 音",
+		"th": "TH 音",
+		"vowel": "元音",
+		"l": "L 音",
+		"t": "T 音",
+		"final": "词尾",
+		"cluster": "辅音连缀",
+		"vw": "V 和 W",
+		"stops": "P, T, K, B, D, G",
+		"sib": "S, Z, SH, CH",
+		"h": "H",
+		"ng": "NG",
+		"rhythm": "节奏和语调"
+	},
+	"notes": {
+		"native": [
+			"从小说英语。小词被压缩，重读的词撑起节奏。",
+			[
+				[
+					"小词几乎消失",
+					"母语者会把小词压扁：“to”、“of”、“and”、“a”、“for”、“at” 都变成又快又轻的 “uh”。把英语当第二语言的人通常会把它们读得很完整。"
+				]
+			]
+		],
+		"north-american": [
+			"每个 R 都发音，元音之间的 T 变成一个快速的 D。",
+			[
+				[
+					"每个 R 都发音",
+					"元音后面的 R 也完整发出来，舌头隆起或向后卷。"
+				],
+				[
+					"T 变成快速的 D",
+					"“meet her” 连成 “meeder”：T 是轻轻一弹，而不是清脆的 T。"
+				],
+				[
+					"只有一个扁 A",
+					"“ask”、“plastic”、“snack” 和 “bags” 都是 “cat” 里的扁 A。“ask” 里没有长的 “ah”。"
+				],
+				[
+					"短 O 变成开口的 “ah”",
+					"“Bob” 听起来像 “Bahb”，“frog” 张口、不圆唇。"
+				]
+			]
+		],
+		"american": [
+			"北美口音的基准。地区差别主要在元音上。",
+			[
+				[
+					"G 前面的 A 仍然低",
+					"除了中西部北边，“bags” 都和 “snack” 用同一个 A。加拿大的 “bags” 常常滑向 “baygs”。"
+				],
+				[
+					"地区藏在元音里",
+					"辅音在全美几乎没有差别。要判断美国人来自哪里，听 “five”、“call”、“Bob”、“bags” 和 “spoons”。"
+				]
+			]
+		],
+		"us-south": [
+			"更慢的拖腔：“five” 压平成 “fahv”，短元音拉成两个。",
+			[
+				[
+					"“five” 被压平",
+					"“five” 里的滑动消失了：“fahv”。这是南方口音最可靠的标志。"
+				],
+				[
+					"拖腔",
+					"短元音被拉长并断成两段：“red” 接近 “ray-ud”，“kids” 接近 “kee-uds”，“bags” 接近 “bay-ugs”。"
+				],
+				[
+					"N 前面的 E 变成 I",
+					"“Wednesday” 开头像 “Win-”；“things” 和 “bring” 偏向 “thangs” 和 “brang”。"
+				],
+				[
+					"靠前的 OO 和 OH",
+					"“spoons”、“blue” 和 “scoop” 从口腔很前面开始，“snow” 和 “go” 开头带着 “eh” 的色彩。"
+				],
+				[
+					"不紧不慢的语调",
+					"语速较慢，重读音节拉得长，起伏很大。"
+				]
+			]
+		],
+		"us-new-england": [
+			"新英格兰东部可能丢掉 R，并把 “Bob” 的元音读圆。",
+			[
+				[
+					"R 可能消失",
+					"在波士顿和沿海一带，“store” 变成 “stoah”，“her” 丢掉 R。很多年轻人保留 R，所以没有 R 比有 R 更能说明问题。"
+				],
+				[
+					"“Bob” 和 “call” 同音",
+					"“Bob”、“frog”、“call” 和 “small” 共用一个圆唇元音，所以 “Bob” 偏向 “Bawb”。"
+				],
+				[
+					"“ask” 里的宽 A",
+					"老派说话者把 “ask” 读成更长、更开的 “ah”。"
+				]
+			]
+		],
+		"us-new-york": [
+			"“call” 和 “small” 里高而圆的 “aw”，还有一分为二的短 A。",
+			[
+				[
+					"抬高的 “aw”",
+					"“call”、“small”、“also” 和 “store” 用一个高而圆、向内滑的元音：“caw-ul”、“smaw-ul”。"
+				],
+				[
+					"两种不同的短 A",
+					"“ask”、“bags” 和 “slabs” 紧而高（“eh-uhsk”），而 “snack” 保持扁平。同一个人身上听到两种，就是纽约的指纹。"
+				],
+				[
+					"R 可能消失",
+					"传统纽约话在元音后丢掉 R：“brother” 读成 “bruthuh”。同一个人也是时有时无。"
+				],
+				[
+					"TH 偏向 D 和 T",
+					"“these” 和 “the” 可能以类似 D 的音开头，“things” 以类似 T 的音开头。"
+				]
+			]
+		],
+		"us-midwest": [
+			"五大湖城市把 “snack” 的 A 抬高；中西部北边保留又长又纯的 O。",
+			[
+				[
+					"抬高的 A",
+					"在芝加哥、底特律和克利夫兰，“snack”、“ask” 和 “plastic” 里的 A 往 “ee-ah” 爬：“snee-ack”。"
+				],
+				[
+					"“Bob” 往前移",
+					"在同样这些城市，“Bob” 滑向 “Bab”。"
+				],
+				[
+					"又长又纯的 O",
+					"明尼苏达和威斯康星把 “snow”、“go” 和 “also” 读成一个又长又稳的 “oh”，“bags” 升到 “baygs”。"
+				],
+				[
+					"有力的 R",
+					"完整发出，常常比沿海地区更硬一点。"
+				]
+			]
+		],
+		"us-west": [
+			"特征最少的美国口音。“Bob” 和 “call” 共用一个元音，OO 从前面开始。",
+			[
+				[
+					"“Bob” 和 “call” 同音",
+					"“call”、“small”、“Bob” 和 “frog” 都是一个张开、不圆唇的 “ah”。"
+				],
+				[
+					"靠前的 OO",
+					"尤其在加州，“spoons”、“blue” 和 “scoop” 从前面开始，接近 “spewns”。"
+				],
+				[
+					"A 变低，N 前除外",
+					"“ask” 和 “snack” 张开成 “ahsk”，而 “and” 和 “can” 仍然紧。"
+				],
+				[
+					"没什么突出的",
+					"没有吞 R，没有拖腔，没有抬高的元音。没有其他线索本身就是线索。"
+				]
+			]
+		],
+		"canadian": [
+			"接近美国西部，A 更低、更靠后，“bags” 升到 “baygs”。",
+			[
+				[
+					"“bags” 升高",
+					"G 前面的 A 往上爬：“bags” 接近 “baygs”。"
+				],
+				[
+					"A 往后拉",
+					"“ask”、“snack” 和 “plastic” 张开成 “ah”：“plahstic”。这就是加拿大元音转移（Canadian Shift）。"
+				],
+				[
+					"“Bob” 和 “call” 同音",
+					"“Bob”、“frog”、“call”、“small” 和 “also” 共用一个略圆的元音。"
+				],
+				[
+					"更稳的长元音",
+					"在草原省份，“snow”、“go” 和 “maybe” 的滑动比美国大部分地区少。"
+				],
+				[
+					"著名的线索不在这里",
+					"这段话里没有 “about” 也没有 “house”，所以暴露加拿大人的抬高 OU 不会出现。只能靠 A 类元音来判断。"
+				]
+			]
+		],
+		"british-irish": [
+			"“meet her” 里清脆的 T。R、“ask” 的 A 和 “brother” 的元音区分各个地区。",
+			[
+				[
+					"T 还是 T",
+					"“meet her” 保留真正的 T，或者喉塞音，绝不是美式的 D。"
+				],
+				[
+					"短而圆的 O",
+					"“Bob” 和 “frog” 是短而圆的 O，嘴唇往前推。"
+				]
+			]
+		],
+		"scottish": [
+			"每个 R 都是闪音，短元音纯净、不滑动。",
+			[
+				[
+					"处处是闪音 R",
+					"每个 R 都发音，是快速的一弹或短促的颤音，元音后面也一样。"
+				],
+				[
+					"纯而短促的元音",
+					"“snow” 和 “go” 是单纯的 “oh”；“snake” 和 “train” 是单纯的 “eh”。结尾不滑动。"
+				],
+				[
+					"靠前的 OO",
+					"“spoons”、“blue” 和 “scoop” 在很前面发，像法语的 “u”。"
+				],
+				[
+					"只有一个短 A",
+					"“ask”、“plastic”、“snack” 和 “bags” 共用一个短而开的 A。"
+				],
+				[
+					"到处是暗 L",
+					"音节开头的 L 也很厚。"
+				]
+			]
+		],
+		"welsh": [
+			"在重读音节上扬的唱歌般语调，加上又长又纯的元音。",
+			[
+				[
+					"唱腔",
+					"音高在重读音节上跳起并停留，形成唱歌般的线条。"
+				],
+				[
+					"又长又纯的元音",
+					"“snow”、“go”、“snake” 和 “train” 稳稳拉长，不滑动。"
+				],
+				[
+					"词中辅音拉长",
+					"词中间的辅音被拖住：“Stel-la”。"
+				],
+				[
+					"元音后没有 R，其他位置是闪音",
+					"“her” 和 “store” 丢掉 R；“three” 和 “red” 轻轻一弹。"
+				]
+			]
+		],
+		"northern-irish": [
+			"硬 R、在口腔前部发的 OO，陈述句句尾上扬。",
+			[
+				[
+					"上扬的陈述句",
+					"普通陈述句在大多数口音下降的地方反而上扬。"
+				],
+				[
+					"非常靠前的 OO",
+					"“spoons”、“blue” 和 “scoop” 听起来接近 “spyoons”。"
+				],
+				[
+					"“snake” 断成两段",
+					"“snake”、“train” 和 “station” 偏向 “snee-uk”、“tree-un”。"
+				],
+				[
+					"硬 R",
+					"每个 R 都发音，卷得很重，比苏格兰更接近美国。"
+				],
+				[
+					"压低的短 I",
+					"“six”、“big” 和 “kids” 降向 “sex”、“beg”、“keds”。"
+				]
+			]
+		],
+		"english-england": [
+			"元音后的 R 消失，“snow” 从中性的 “uh” 开始。",
+			[
+				[
+					"元音后没有 R",
+					"“her” 是 “huh”，“store” 是 “staw”，“brother” 以 “-uh” 结尾。"
+				],
+				[
+					"“snow” 从中间开始",
+					"“snow”、“go” 和 “also” 从中性的 “uh” 开始往上滑。"
+				],
+				[
+					"清脆或吞掉的 T",
+					"“meet her” 里的 T 要么清楚地爆破，要么换成喉塞音。"
+				]
+			]
+		],
+		"england-south": [
+			"“ask” 用长 “ah”，“brother” 用开口的 “uh”。",
+			[
+				[
+					"“ask” 里的长 “ah”",
+					"“ask” 是 “ahsk”，用 “father” 的元音。"
+				],
+				[
+					"“brother” 里开口的 “uh”",
+					"“brother” 有清楚的开口 “uh”，和 “put” 的元音不同。"
+				],
+				[
+					"伦敦：吞掉的 T",
+					"在伦敦及周边，“meet her” 和 “at” 的 T 变成喉塞音。"
+				],
+				[
+					"伦敦：TH 偏向 F 和 V",
+					"“things” 读成 “fings”，“three” 读成 “free”，“brother” 读成 “bruvver”，“with” 读成 “wiv”。"
+				],
+				[
+					"伦敦：L 偏向 W",
+					"音节末的 L 变成 “w”：“call” 读成 “caw-w”，“small”、“will” 也一样。"
+				],
+				[
+					"伦敦：宽的 “ay”",
+					"“snake”、“train” 和 “station” 张开成 “snike”、“trine”。"
+				]
+			]
+		],
+		"england-north": [
+			"“ask” 用 “cat” 的短 A，“brother” 用 “put” 的元音。",
+			[
+				[
+					"“ask” 里的短 A",
+					"“ask” 用 “cat” 那个短而扁的 A，从不说 “ahsk”。"
+				],
+				[
+					"“brother” 像 “put”",
+					"“brother” 接近 “broother”：没有单独的开口 “uh”。"
+				],
+				[
+					"纯的长元音",
+					"在约克郡和兰开夏郡，“snow” 和 “go” 是平稳的 “oh”，“snake” 和 “train” 是平稳的 “eh”。"
+				],
+				[
+					"利物浦：带气的 K 和 T",
+					"在默西赛德，词尾的 K 和 T 带着嘶嘶声：“snack” 读成 “snakh”，“thick” 读成 “thikh”。"
+				],
+				[
+					"伯明翰：“five” 读成 “foive”",
+					"在西米德兰兹，“five” 开头是圆唇的，“please” 偏向 “pleyz”。"
+				]
+			]
+		],
+		"irish": [
+			"每个 R 都很柔和，TH 在牙齿上发成 T 或 D。",
+			[
+				[
+					"TH 读成 T 和 D",
+					"“things” 读成 “tings”，“three” 读成 “tree”，“thick” 读成 “tick”，“these” 读成 “dese”。"
+				],
+				[
+					"处处柔和的 R",
+					"每个 R 都发音，平滑而轻柔。"
+				],
+				[
+					"词尾带气的 T",
+					"“meet” 或 “at” 末尾的 T 是轻柔的嘶声，接近 “sh”。"
+				],
+				[
+					"纯的长元音",
+					"“snow”、“go”、“snake” 和 “train” 都很稳，不滑动。"
+				],
+				[
+					"处处清亮的 L",
+					"词尾的 L 也很轻：“call”、“small”、“will”。"
+				],
+				[
+					"都柏林：“five” 读成 “foive”",
+					"都柏林本地口音把 “five” 的开头读圆，“brother” 用 “put” 的元音。"
+				]
+			]
+		],
+		"australasian": [
+			"元音后没有 R，“snake” 大幅张开成 “snike”。",
+			[
+				[
+					"“snake” 大幅张开",
+					"“snake”、“maybe”、“train” 和 “station” 从低而开的位置开始：“snike”、“mybe”。"
+				],
+				[
+					"“five” 从后面开始",
+					"“five” 偏向 “foive”。"
+				],
+				[
+					"元音后没有 R",
+					"和英格兰一样，“her” 是 “huh”，“store” 是 “staw”。"
+				],
+				[
+					"T 变成快速的 D",
+					"和北美一样，“meet her” 可能连成 “meeder”。"
+				],
+				[
+					"句尾上扬",
+					"陈述句常常以上扬结尾。"
+				]
+			]
+		],
+		"australian": [
+			"短 I 收紧成 “ee”：“six” 偏向 “seex”。",
+			[
+				[
+					"收紧的短 I",
+					"“six”、“thick”、“big” 和 “kids” 紧而高，偏向 “seex” 和 “keeds”。"
+				],
+				[
+					"“ask” 里的长 “ah”",
+					"“ask” 是 “ahsk”；“plastic” 通常保留短 A。"
+				],
+				[
+					"A 偏向 E",
+					"“snack” 和 “bags” 偏向 “sneck” 和 “begs”，但没有新西兰那么明显。"
+				],
+				[
+					"靠前的 OO",
+					"“spoons”、“blue” 和 “scoop” 从前面开始并滑动。"
+				]
+			]
+		],
+		"new-zealand": [
+			"短 I 塌成 “uh”，短 E 升到 “i”：“six red kids” 读成 “sux rid kuds”。",
+			[
+				[
+					"“six” 读成 “sux”",
+					"“six”、“thick”、“big” 和 “kids” 落到中性的 “uh”：“sux”、“thuck”、“bug”、“kuds”。澳大利亚正好相反，偏向 “seex”。"
+				],
+				[
+					"“red” 读成 “rid”",
+					"“red”、“fresh”、“Stella” 和 “Wednesday” 升向 “rid”、“frish”、“Stilla”、“Widnesday”。"
+				],
+				[
+					"“snack” 读成 “sneck”",
+					"“snack”、“bags” 和 “plastic” 升向 “sneck”、“begs”、“plestic”。"
+				]
+			]
+		],
+		"caribbean": [
+			"TH 读成 T 和 D，元音纯净，每个音节都读足。",
+			[
+				[
+					"TH 读成 T 和 D",
+					"“these” 读成 “dese”，“things” 读成 “tings”，“three” 读成 “tree”，“brother” 读成 “brudda”。"
+				],
+				[
+					"纯净的元音",
+					"“snake”、“maybe” 和 “train” 是平稳的 “eh” 或 “ie”；“snow” 和 “go” 是平稳的 “oh”。"
+				],
+				[
+					"“Bob” 读成 “Bab”",
+					"短 O 不圆唇且张开：“Bab”、“frag”。"
+				],
+				[
+					"轻重均匀，音高起伏大",
+					"音节节奏均匀，小词不被压缩，音高大起大落。"
+				]
+			]
+		],
+		"south-african": [
+			"元音后没有 R，“ask” 里是深而靠后的 “ah”，短 E 升向 “i”。",
+			[
+				[
+					"短 I 分成两种",
+					"“with” 和 “will” 降向 “wuth” 和 “wull”，但挨着 K 或 G 时 I 仍然尖：“six”、“kids”、“big”、“thick”。"
+				],
+				[
+					"“ask” 里深的 “ah”",
+					"“ask” 有一个又长又非常靠后的 “ah”，接近 “awsk”。"
+				],
+				[
+					"“red” 偏向 “rid”",
+					"“red”、“fresh” 和 “Stella” 升高，“snack” 和 “bags” 偏向 “sneck”、“begs”。"
+				],
+				[
+					"“five” 被压平",
+					"口音重的人会让 “five” 失去滑动：“fahv”。"
+				],
+				[
+					"元音后没有 R",
+					"和英格兰一样；元音前的 R 可能是闪音。"
+				]
+			]
+		],
+		"l2": [
+			"把母语的发音和节奏带进英语。",
+			[
+				[
+					"每个音节一样重",
+					"大多数语言给每个音节差不多的时间。注意听 “to”、“of”、“and” 和 “for” 是不是读得很完整，母语者会把它们压扁。"
+				]
+			]
+		],
+		"romance": [
+			"西班牙语、葡萄牙语、法语、意大利语、罗马尼亚语：五个清楚的元音，音节节奏均匀。",
+			[
+				[
+					"短 I 变成 “ee”",
+					"“six”、“thick”、“big” 和 “kids” 拉长成 “seeks”、“theek”、“beeg”、“keeds”。"
+				],
+				[
+					"不送气",
+					"P、T、K 开头没有那一小口气：“please”、“call”、“toy” 听起来更软，接近 B、D、G。"
+				],
+				[
+					"机关枪节奏",
+					"音节以均匀的速度出来，小词也读得很完整。"
+				]
+			]
+		],
+		"spanish": [
+			"S 开头的辅音连缀前加元音（“eStella”），没有 Z 音，R 是闪音。",
+			[
+				[
+					"“eStella”",
+					"S 加辅音前面多出一个短 “e”：“eStella”、“espoons”、“esnow”、“esmall”、“estore”、“estation”。"
+				],
+				[
+					"没有 Z",
+					"Z 读成清的 S：“please”、“these”、“peas”、“cheese” 和 “bags” 都以 “ss” 结尾。"
+				],
+				[
+					"闪音或颤音 R",
+					"R 是舌尖快速一弹，词首是颤音。"
+				],
+				[
+					"V 偏向 B",
+					"“five” 偏向 “fibe”：西班牙语里 V 和 B 是同一个音。"
+				],
+				[
+					"SH 和 CH 互换",
+					"“she” 可能读成 “chee”，“cheese” 读成 “sheese”。"
+				],
+				[
+					"词尾辅音变弱",
+					"词尾的辅音连缀被削减：“and” 读成 “an”，“kids” 读成 “kis”。"
+				]
+			]
+		],
+		"spanish-spain": [
+			"西班牙本来就有 TH，S 厚而带嘶声，H 很粗。",
+			[
+				[
+					"TH 很标准",
+					"卡斯蒂利亚西班牙语有自己的 TH，所以 “things”、“thick” 和 “three” 通常都读得对。"
+				],
+				[
+					"厚的 S",
+					"S 用舌尖发，听起来有点像 “sh”。"
+				],
+				[
+					"粗糙的 H",
+					"“her” 以口腔后部的粗糙音开头。"
+				]
+			]
+		],
+		"spanish-latam": [
+			"TH 变成 T 或 S，S 很轻，词尾有时会丢。",
+			[
+				[
+					"TH 读成 T 或 S",
+					"“things” 读成 “tings” 或 “sings”，“three” 读成 “tree”，“these” 读成 “dese”。"
+				],
+				[
+					"轻的 S",
+					"S 细而干净。加勒比地区的人常在词尾把它丢掉：“peas”、“kids”、“slabs”。"
+				],
+				[
+					"柔和的 H",
+					"“her” 以轻轻的气息开头，比西班牙柔和。"
+				]
+			]
+		],
+		"portuguese": [
+			"词尾辅音后加 “ee”，L 变成 W，还有鼻化元音。",
+			[
+				[
+					"多出来的 “ee”",
+					"词尾辅音后跟一个小小的 “ee”：“big” 读成 “biggy”，“Bob” 读成 “Bobby”，“frog” 读成 “froggy”，“snack” 读成 “snacky”。"
+				],
+				[
+					"T 和 D 变成 CH 和 J",
+					"后面跟着那个 “ee” 时，T 变成 “ch”，D 变成 “j”：“meet” 读成 “meechy”，“red” 读成 “hedgy”，“plastic” 读成 “plaschic”。"
+				],
+				[
+					"词尾 L 变成 W",
+					"“call” 读成 “caw”，“small” 读成 “smaw”，“will” 读成 “wiw”。"
+				],
+				[
+					"词首 R 像 H",
+					"巴西人把词首的 R 读成 H：“red” 读成 “hed”。"
+				],
+				[
+					"鼻化元音",
+					"N 或 M 前的元音从鼻子里哼出来，N 本身淡掉：“and”、“can”、“train”、“station”、“from”。"
+				]
+			]
+		],
+		"french": [
+			"丢 H，TH 读成 Z 和 S，小舌 R，重音推到最后一个音节。",
+			[
+				[
+					"TH 读成 Z 和 S",
+					"“these” 读成 “zeez”，“the” 读成 “ze”，“things” 读成 “sings”，“three” 读成 “sree”，“brother” 读成 “brozzer”。"
+				],
+				[
+					"丢掉 H",
+					"“her” 丢掉 H：“’er”。"
+				],
+				[
+					"小舌 R",
+					"R 在喉咙深处发出，像轻轻漱口。"
+				],
+				[
+					"重音在最后一个音节",
+					"“StelLA”、“plasTIC”、“WednesDAY”、“staTION”：每个词、每个短语的结尾最重。"
+				],
+				[
+					"短 I 变成 “ee”",
+					"“six” 读成 “seeks”，“big” 读成 “beeg”。"
+				]
+			]
+		],
+		"french-france": [
+			"法国、比利时、瑞士。教科书式的法国口音：TH 读成 Z 和 S。",
+			[
+				[
+					"用 Z 和 S 代替 TH",
+					"“the” 读成 “ze”，“things” 读成 “sings”。"
+				]
+			]
+		],
+		"french-canada": [
+			"TH 读成 D 和 T 而不是 Z 和 S，元音更像北美。",
+			[
+				[
+					"用 D 和 T 代替 TH",
+					"魁北克人说 “dese tings” 和 “tree”，法国人则说 “zeez sings”。"
+				],
+				[
+					"带嘶声的 T 和 D",
+					"“ee” 前的 T 和 D 带上 S 或 Z：“plastic” 里有轻微的 “ts”。"
+				],
+				[
+					"北美式元音",
+					"“snack”、“Bob” 和 “call” 的元音更接近加拿大英语。"
+				]
+			]
+		],
+		"italian": [
+			"词尾辅音后加元音（“big-a”），双辅音，颤音 R。",
+			[
+				[
+					"多出来的 “uh”",
+					"词尾辅音后跟一个小元音：“big-a”、“frog-a”、“Bob-a”、“and-a”、“red-a”。"
+				],
+				[
+					"双辅音",
+					"词中间的辅音被拖住：“Stel-la”。"
+				],
+				[
+					"颤音 R",
+					"R 用舌尖颤出来。"
+				],
+				[
+					"丢掉 H",
+					"“her” 读成 “’er”。"
+				],
+				[
+					"TH 读成 T 和 D",
+					"“things” 读成 “tings”，“three” 读成 “tree”，“these” 读成 “dese”。"
+				],
+				[
+					"跳跃的语调",
+					"重读元音被拉长，每个都有起伏。"
+				]
+			]
+		],
+		"romanian": [
+			"保留 H 的罗曼语口音：颤音 R，元音清楚，不加元音。",
+			[
+				[
+					"H 保留，而且很重",
+					"“her” 的 H 清楚、略带粗糙。说法语、意大利语和西班牙语的人会把它弱化或丢掉。"
+				],
+				[
+					"颤音 R",
+					"结实的颤音，元音后也发。"
+				],
+				[
+					"干净的词尾",
+					"“big” 或 “frog” 后面不加元音，这一点和意大利语、葡萄牙语不同。"
+				],
+				[
+					"TH 读成 T、D、S 或 Z",
+					"“things” 读成 “tings” 或 “sings”。"
+				]
+			]
+		],
+		"germanic": [
+			"德语、荷兰语、北欧语言：节奏接近英语，词尾浊音变清。",
+			[
+				[
+					"词尾变清",
+					"词尾的浊辅音失去声带振动：“bags” 读成 “backs”，“kids” 读成 “kits”，“frog” 读成 “frock”，“Bob” 读成 “Bop”，“red” 读成 “ret”，“five” 读成 “fife”。"
+				],
+				[
+					"A 偏向 E",
+					"“snack” 和 “bags” 升向 “sneck” 和 “begs”。"
+				],
+				[
+					"接近母语节奏",
+					"重音和节拍都接近英语，所以口音藏在个别的音里。"
+				]
+			]
+		],
+		"german": [
+			"W 读成 V，TH 读成 S 和 Z，词尾变清。",
+			[
+				[
+					"W 变成 V",
+					"“we will” 读成 “ve vill”，“with” 读成 “vith”，“Wednesday” 读成 “Vednesday”。"
+				],
+				[
+					"TH 读成 S 和 Z",
+					"“things” 读成 “sings”，“these” 读成 “zeez”，“three” 读成 “sree”。"
+				],
+				[
+					"S 偏向 Z 和 SH",
+					"元音前的 S 带振动：“six” 读成 “zix”，“also” 读成 “alzo”。有些人说 “Shtella” 和 “shpoons”。"
+				],
+				[
+					"小舌 R",
+					"R 在喉咙深处发出，元音后会淡掉：“her” 读成 “heah”。"
+				]
+			]
+		],
+		"dutch": [
+			"比德语柔和：TH 读成 T 和 D，S 带嘶声，W 介于 V 和 W 之间。",
+			[
+				[
+					"TH 读成 T 和 D",
+					"“these things” 读成 “dese tings”，“three” 读成 “tree”。德国人在这里说 S 和 Z。"
+				],
+				[
+					"带嘶声的 S",
+					"S 的位置更靠后，听起来有点像 “sh”。"
+				],
+				[
+					"介于 V 和 W 之间",
+					"W 用嘴唇和牙齿发，比德语的 V 柔和。"
+				],
+				[
+					"词尾变清",
+					"“bags” 读成 “backs”，“kids” 读成 “kits”，“five” 读成 “fife”。"
+				]
+			]
+		],
+		"dutch-netherlands": [
+			"词尾有厚重、像美式的 R，长元音会滑动。",
+			[
+				[
+					"词尾的隆起 R",
+					"“her”、“store” 和 “brother” 以一个厚重、像美式的 R 结尾。"
+				],
+				[
+					"滑动的长元音",
+					"“snow”、“go” 和 “maybe” 滑动明显。"
+				],
+				[
+					"嘶声最重的 S",
+					"像 “sh” 的 S 在荷兰最明显。"
+				]
+			]
+		],
+		"dutch-belgium": [
+			"舌尖闪音 R，元音更纯，S 更干净。",
+			[
+				[
+					"闪音 R",
+					"R 是舌尖一弹或短短的颤音。"
+				],
+				[
+					"更稳的长元音",
+					"“snow”、“go” 和 “maybe” 拉长时几乎不滑动。"
+				],
+				[
+					"说话更柔和",
+					"整体更温和，S 比荷兰干净。"
+				]
+			]
+		],
+		"scandinavian": [
+			"瑞典语、挪威语、丹麦语：唱歌般的音高，没有 Z，CH 读成 SH。",
+			[
+				[
+					"唱歌般的音高",
+					"每个重读词上音高都上下跳动，瑞典语和挪威语最明显。"
+				],
+				[
+					"没有 Z",
+					"“please”、“these”、“peas” 和 “cheese” 以清的 S 结尾。"
+				],
+				[
+					"CH 读成 SH",
+					"“cheese” 偏向 “sheese”。"
+				],
+				[
+					"W 偏向 V",
+					"“we”、“will” 和 “Wednesday” 可能以 V 开头。"
+				],
+				[
+					"TH 读成 T 和 D",
+					"“things” 读成 “tings”，“these” 读成 “dese”。"
+				]
+			]
+		],
+		"slavic": [
+			"俄语、波兰语和它们的邻居：颤音 R，W 读成 V，词尾变清。",
+			[
+				[
+					"W 变成 V",
+					"“we will” 读成 “ve vill”，“with” 读成 “vit”。"
+				],
+				[
+					"颤音 R",
+					"R 是闪音或颤音，元音后也发。"
+				],
+				[
+					"短 I 变成 “ee”",
+					"“six” 读成 “seeks”，“big” 读成 “beeg”；“snack” 升到 “snek”。"
+				],
+				[
+					"词尾变清",
+					"“bags” 读成 “backs”，“frog” 读成 “frock”，“Bob” 读成 “Bop”。"
+				]
+			]
+		],
+		"russian": [
+			"H 读成粗糙的 “kh”，“ee” 前辅音软化，L 又重又暗。",
+			[
+				[
+					"H 读成 “kh”",
+					"“her” 以口腔后部的粗糙音开头：“kher”。"
+				],
+				[
+					"溜进一个 “y”",
+					"“ee” 前的辅音被软化：“need” 读成 “nyeed”，“meet” 读成 “myeet”，“peas” 读成 “pyeez”。"
+				],
+				[
+					"又重又暗的 L",
+					"L 到处都又厚又暗：“please”、“blue”、“plastic”。"
+				],
+				[
+					"NG 以 K 收尾",
+					"“things” 读成 “sinks”，“bring” 读成 “brink”。"
+				],
+				[
+					"TH 读成 S 和 Z，或 T 和 D",
+					"“things” 读成 “sings”，“these” 读成 “zeez”。"
+				],
+				[
+					"沉重下降的语调",
+					"重音很强，每个重音后音高急剧下降。"
+				]
+			]
+		],
+		"ukrainian": [
+			"接近俄语，但有真正带气的 H，整体更柔和。",
+			[
+				[
+					"真正的 H",
+					"“her” 的 H 柔和而带声，不是俄语的 “kh”。"
+				],
+				[
+					"词尾 V 偏向 W",
+					"词尾的 V 软化成 W：“five” 读成 “fi-w”。"
+				],
+				[
+					"更饱满的非重读元音",
+					"非重读元音保留原本的音色，不会变模糊。"
+				]
+			]
+		],
+		"polish": [
+			"重音在倒数第二个音节，清亮的 L，NG 以 K 或 G 收尾。",
+			[
+				[
+					"NG 以 K 或 G 收尾",
+					"“bring” 读成 “brink”，“things” 读成 “tinks”。"
+				],
+				[
+					"清亮的 L",
+					"L 很轻，没有俄语那种沉重的暗色。"
+				],
+				[
+					"TH 读成 T、D 或 F",
+					"“things” 读成 “tings” 或 “fings”，“these” 读成 “dese”。"
+				],
+				[
+					"发闷的短 I",
+					"硬辅音后的短 I 变得发闷、偏央：“six”、“with”。"
+				],
+				[
+					"固定在倒数第二的重音",
+					"重音落在倒数第二个音节，形成规律的节拍。"
+				]
+			]
+		],
+		"czech-slovak": [
+			"重音总在第一个音节，还有真正的 H。",
+			[
+				[
+					"重音在第一个音节",
+					"每个词都重读第一个音节，长短元音区分明显。"
+				],
+				[
+					"真正的 H",
+					"“her” 的 H 带声，不是 “kh”。"
+				],
+				[
+					"词尾变清",
+					"“bags” 读成 “backs”，“kids” 读成 “kits”。"
+				]
+			]
+		],
+		"bulgarian": [
+			"比俄语轻，“uh” 元音很强，非重读元音模糊。",
+			[
+				[
+					"很强的 “uh”",
+					"中性元音饱满而暗，非重读元音都向它靠拢变模糊。"
+				],
+				[
+					"词尾变清",
+					"“bags” 读成 “backs”，“frog” 读成 “frock”。"
+				],
+				[
+					"很少软化",
+					"“ee” 前的辅音仍然是硬的：没有 “nyeed”。"
+				]
+			]
+		],
+		"macedonian": [
+			"元音清楚、不弱化，重音往词首拉。",
+			[
+				[
+					"重音往前拉",
+					"长词的重音落得早，在倒数第三个音节。"
+				],
+				[
+					"清楚的元音",
+					"五个干净的元音，每个都读完整，不模糊。"
+				],
+				[
+					"词尾变清",
+					"“bags” 读成 “backs”，“kids” 读成 “kits”。"
+				]
+			]
+		],
+		"serbo-croatian": [
+			"词尾保持浊音的斯拉夫口音，音高富有旋律。",
+			[
+				[
+					"词尾保持浊音",
+					"“bags”、“kids” 和 “frog” 保留浊音词尾。说俄语、波兰语和保加利亚语的人会把它们变清。"
+				],
+				[
+					"富有旋律的音高",
+					"每个重读音节上音高都会升或降。"
+				],
+				[
+					"五个清楚的元音",
+					"非重读元音不变模糊。"
+				]
+			]
+		],
+		"middle-eastern": [
+			"阿拉伯语、波斯语、土耳其语、希伯来语：颤音或喉音 R，用元音拆开辅音连缀。",
+			[
+				[
+					"辅音连缀被拆开",
+					"在一组辅音前面或中间插进一个元音：“Stella”、“spoons”、“plastic”、“three”。"
+				],
+				[
+					"有力的 R",
+					"R 是闪音、颤音或在喉咙里发，处处都发音。"
+				]
+			]
+		],
+		"arabic": [
+			"P 读成 B，V 读成 F，颤音 R，短 I 和 E 互换位置。",
+			[
+				[
+					"P 变成 B",
+					"“please” 读成 “blease”，“peas” 读成 “beas”，“plastic” 读成 “blastic”，“scoop” 读成 “scoob”。"
+				],
+				[
+					"V 变成 F",
+					"“five” 读成 “fife”。"
+				],
+				[
+					"I 和 E 互换",
+					"“six” 偏向 “sex”，“big” 偏向 “beg”，“red” 偏向 “rid”。"
+				],
+				[
+					"连缀里插元音",
+					"“spoons” 读成 “sipoons”，“plastic” 读成 “bilastic”，“three” 读成 “thiree”。"
+				],
+				[
+					"颤音 R，总是发音",
+					"结实的闪音或颤音，元音后也一样。"
+				],
+				[
+					"NG 后有个硬 G",
+					"“things” 读成 “thing-gz”，“bring” 读成 “bring-g”。"
+				]
+			]
+		],
+		"arabic-gulf": [
+			"TH 保持完好，P 读成 B 最明显。",
+			[
+				[
+					"TH 很标准",
+					"海湾方言有 TH，所以 “these”、“things” 和 “three” 通常读得对。"
+				],
+				[
+					"P 读成 B 很明显",
+					"“blease”、“blastic”、“sboons”。"
+				],
+				[
+					"沉稳有力的节拍",
+					"深沉、强调的辅音，节奏从容。"
+				]
+			]
+		],
+		"arabic-levant": [
+			"更轻快、更有旋律的口音。城市人把 TH 读成 S 和 Z。",
+			[
+				[
+					"TH 读成 S 和 Z",
+					"在贝鲁特、大马士革和安曼，“things” 是 “sings”，“these” 是 “zeez”。伊拉克人通常保留 TH。"
+				],
+				[
+					"P 问题较少",
+					"伊拉克阿拉伯语有 P，所以 “please” 和 “peas” 常常读得对。"
+				],
+				[
+					"更轻的旋律",
+					"辅音更软，线条比海湾地区更有音乐感。"
+				]
+			]
+		],
+		"arabic-north-africa": [
+			"埃及人用 S 和 Z 代替 TH；摩洛哥人把元音读得很短，处理辅音连缀很轻松。",
+			[
+				[
+					"埃及：TH 读成 S 和 Z",
+					"“things” 读成 “sings”，“these” 读成 “zeez”，“three” 读成 “sree”。"
+				],
+				[
+					"摩洛哥：干净的连缀",
+					"摩洛哥阿拉伯语满是辅音连缀，所以 “spoons” 和 “plastic” 不加元音，短元音被截短。"
+				],
+				[
+					"摩洛哥：有时是法式 R",
+					"法语教育可能带来小舌 R 和末音节重音。"
+				]
+			]
+		],
+		"persian": [
+			"像西班牙语一样在 S 连缀前加元音，W 读成 V，P 和 V 没问题，这点和阿拉伯语不同。",
+			[
+				[
+					"“eStella”、“pelastic”",
+					"S 连缀前加 “e”（“espoons”、“estore”），其他连缀中间也加：“pelastic”、“bolu”、“teree”、“terain”。"
+				],
+				[
+					"W 变成 V",
+					"“we will” 读成 “ve vill”，“Wednesday” 读成 “Vednesday”。"
+				],
+				[
+					"P 和 V 没问题",
+					"“please” 和 “five” 读得对。说阿拉伯语的人会说 “blease” 和 “fife”。"
+				],
+				[
+					"圆唇的 “aw”",
+					"“call”、“small” 和 “also”，常常还有 “Bob” 和 “frog”，用一个深而圆的元音。"
+				],
+				[
+					"TH 读成 T 和 D",
+					"“things” 读成 “tings”，“these” 读成 “dese”。"
+				],
+				[
+					"重音在最后一个音节",
+					"柔和的线条，在每个短语末尾上扬。"
+				]
+			]
+		],
+		"turkish": [
+			"每个连缀里都插元音（“sipoons”），W 读成 V，词尾变清。",
+			[
+				[
+					"连缀中间插元音",
+					"“spoons” 读成 “sipoons”，“snow” 读成 “sinow”，“Stella” 读成 “Sitella”，“plastic” 读成 “pilastic”，“train” 读成 “tiren”。西班牙语和波斯语则把元音放在前面。"
+				],
+				[
+					"W 变成 V",
+					"“we will” 读成 “ve vill”。"
+				],
+				[
+					"词尾变清",
+					"“Bob” 读成 “Bop”，“bags” 读成 “backs”，“red” 读成 “ret”。"
+				],
+				[
+					"词尾耳语般的 R",
+					"R 是闪音，在词尾变成带气的嘶声。"
+				],
+				[
+					"平而均匀",
+					"音高平稳，最后一个音节有轻重音。"
+				]
+			]
+		],
+		"hebrew": [
+			"像法语那样的小舌 R，五个简单元音，说话直接、句尾下降。",
+			[
+				[
+					"小舌 R",
+					"R 在喉咙深处发出，元音后也发音。"
+				],
+				[
+					"五个简单元音",
+					"“six” 读成 “seeks”，“snack” 读成 “snek”。"
+				],
+				[
+					"很弱的 H",
+					"“her” 的 H 很弱，或者没有。"
+				],
+				[
+					"TH 读成 T 和 D，或 S 和 Z",
+					"“these things” 读成 “dese tings” 或 “zeez sings”。"
+				],
+				[
+					"直接而下降",
+					"重音靠近词尾，平直的线条在句尾下降。"
+				]
+			]
+		],
+		"kurdish": [
+			"接近波斯语，但有本土的 W。",
+			[
+				[
+					"标准的 W",
+					"“we will” 保留 W。说波斯语和土耳其语的人会说 V。"
+				],
+				[
+					"颤音 R",
+					"结实的颤音。"
+				],
+				[
+					"连缀里加元音",
+					"“spoons” 和 “plastic” 多出一个元音。"
+				]
+			]
+		],
+		"south-asian": [
+			"印度、巴基斯坦、孟加拉国、尼泊尔：T 和 D 用卷起的舌头发，V 和 W 是同一个音。",
+			[
+				[
+					"卷舌的 T 和 D",
+					"T 和 D 用向后卷到上颚的舌尖发出，声音空而硬。这是最典型的标志。"
+				],
+				[
+					"V 和 W 是同一个音",
+					"“five”、“we”、“will” 和 “Wednesday” 共用一个介于 V 和 W 之间的音。"
+				],
+				[
+					"贴着牙齿的 TH",
+					"“things” 和 “three” 以贴着牙齿的送气 T 开头；“these” 和 “brother” 以 D 开头。"
+				],
+				[
+					"又长又纯的元音",
+					"“snake”、“maybe” 和 “train” 是平稳的 “eh”；“snow”、“go” 和 “also” 是平稳的 “oh”。"
+				],
+				[
+					"闪音 R，总是发音",
+					"R 是轻轻一弹，元音后也发音。"
+				],
+				[
+					"上扬的唱腔",
+					"音节均匀，音高在重读词上上扬。"
+				]
+			]
+		],
+		"hindi-urdu": [
+			"最典型的南亚口音，常在 S 连缀前加元音。",
+			[
+				[
+					"“iStella”",
+					"S 加辅音前加一个短 “i”：“ispoons”、“ismall”、“istore”、“istation”。"
+				],
+				[
+					"Z 偏向 J",
+					"有些说印地语的人说 “pleaj” 和 “cheej”。说乌尔都语的人保留 Z。"
+				],
+				[
+					"A 偏向 E",
+					"“snack” 和 “bags” 升向 “snek” 和 “begs”。"
+				]
+			]
+		],
+		"bengali": [
+			"S 偏向 SH，F 和 V 读成送气的 P 和 B，元音更圆。",
+			[
+				[
+					"S 变成 SH",
+					"“six” 读成 “shix”，“Stella” 读成 “Shtella”，“small” 读成 “shmall”，“also” 读成 “olsho”。"
+				],
+				[
+					"F 和 V 读成 PH 和 BH",
+					"“five” 读成 “phibe”，“fresh” 读成 “phresh”，“frog” 读成 “phrog”。"
+				],
+				[
+					"Z 变成 J",
+					"“please” 读成 “pleej”，“cheese” 读成 “cheej”，“these” 读成 “deej”。"
+				],
+				[
+					"更圆的元音",
+					"短 A 圆唇化成 “aw”，长短元音听起来一样：“six” 和 “seeks”。"
+				],
+				[
+					"更软的 T 和 D",
+					"卷舌程度比印地语轻。"
+				]
+			]
+		],
+		"nepali": [
+			"SH 压平成 S，F 和 V 变成 PH 和 B，语调平稳。",
+			[
+				[
+					"SH 变成 S",
+					"“she” 读成 “see”，“fresh” 读成 “fres”，“station” 读成 “stesan”。"
+				],
+				[
+					"F 和 V 读成 PH 和 B",
+					"“five” 读成 “phibe”。"
+				],
+				[
+					"Z 变成 J",
+					"“please” 读成 “pleej”。"
+				],
+				[
+					"平稳的语调",
+					"平而均匀，上扬比印地语少。"
+				]
+			]
+		],
+		"punjabi": [
+			"来自声调语言的跳跃音高，S 连缀前加 “sa-”。",
+			[
+				[
+					"跳跃的音高",
+					"旁遮普语是声调语言：重读音节上音高急降急升。"
+				],
+				[
+					"“sa-poons”",
+					"多出的元音放在 S 后面：“sapoons”、“satore”。说印地语的人放在前面：“ispoons”。"
+				],
+				[
+					"沉重的辅音",
+					"卷舌很重的 T 和 D，辅音拖得很长。"
+				]
+			]
+		],
+		"gujarati": [
+			"带气声的嗓音，Z 偏向 J，F 读成送气的 P。",
+			[
+				[
+					"Z 变成 J",
+					"“please” 读成 “pleej”，“cheese” 读成 “cheej”。"
+				],
+				[
+					"F 读成 PH",
+					"“five” 读成 “phive”，“fresh” 读成 “phresh”。"
+				],
+				[
+					"气声嗓音",
+					"很多元音带着柔和、低语般的音色。"
+				]
+			]
+		],
+		"dravidian": [
+			"泰米尔语、泰卢固语、马拉雅拉姆语、卡纳达语：连 L 和 N 都卷舌，语速快而均匀。",
+			[
+				[
+					"卷舌的 L 和 N",
+					"L 和 N 也用卷起的舌头发。"
+				],
+				[
+					"多出来的 “u”",
+					"词尾辅音后跟一个短 “u”：“and-u”、“big-u”、“Bob-u”。"
+				],
+				[
+					"滑进一个 “y” 或 “w”",
+					"元音开头的词可能带上半元音：“ask” 和 “and” 带轻微的 “y”，“also” 带轻微的 “w”。"
+				],
+				[
+					"快而均匀",
+					"快速、断奏般的音节，长度相同。"
+				]
+			]
+		],
+		"pashto": [
+			"阿富汗和巴基斯坦西北部：F 读成 P，T 和 D 卷舌。",
+			[
+				[
+					"F 变成 P",
+					"“five” 读成 “pive”，“fresh” 读成 “presh”，“frog” 读成 “prog”。"
+				],
+				[
+					"卷舌的 T 和 D",
+					"和印地语一样，T 和 D 用向后卷的舌尖发。"
+				],
+				[
+					"TH 读成 T 和 D",
+					"“things” 读成 “tings”。"
+				]
+			]
+		],
+		"east-asian": [
+			"汉语、日语、韩语：音节一个一个地说。L 和 R 能把三者分开。",
+			[
+				[
+					"一个音节一个音节",
+					"每个音节长度相近、各有音高，词与词不连读。"
+				],
+				[
+					"L 和 R",
+					"每种语言处理 L 和 R 的方式不同，所以要比较 “Stella”、“red”、“bring” 和 “call”。"
+				],
+				[
+					"弱的词尾",
+					"词尾辅音被丢掉、截断或加上元音。"
+				]
+			]
+		],
+		"chinese": [
+			"有声调、断断续续的音节，丢词尾，TH 读成 S。",
+			[
+				[
+					"词尾脱落",
+					"词尾辅音消失或变弱：“big” 读成 “bi”，“frog” 读成 “fro”，“need” 读成 “nee”，“and” 读成 “an”。"
+				],
+				[
+					"TH 读成 S 和 Z",
+					"“things” 读成 “sings”，“thick” 读成 “sick”，“three” 读成 “sree”，“these” 读成 “zeez”。"
+				],
+				[
+					"词尾 L 变成 “o”",
+					"“call” 读成 “caw”，“small” 读成 “smaw”，“will” 读成 “wiw”。"
+				],
+				[
+					"每个音节一个声调",
+					"每个音节都有自己的音高，形成断续、阶梯式的线条。"
+				]
+			]
+		],
+		"mandarin": [
+			"丢词尾，TH 读成 S，V 读成 W，北方人的 R 卷得很重。",
+			[
+				[
+					"V 变成 W",
+					"“five” 以 W 结尾，或者什么都没有：“fi-w”。"
+				],
+				[
+					"元音后的卷舌 R",
+					"北方人有自己的 R，所以 “her”、“store” 和 “brother” 卷得很重。"
+				],
+				[
+					"N 和 NG 互换",
+					"“things” 读成 “thins”，“bring” 读成 “brin”。"
+				],
+				[
+					"N 和 L 互换",
+					"南方和中部的人把 “need” 说成 “leed”，把 “snow” 说成 “slow”。"
+				],
+				[
+					"A 偏向 E",
+					"“snack” 读成 “snek”，“bags” 读成 “begs”。"
+				]
+			]
+		],
+		"mandarin-mainland": [
+			"卷舌 R，SH、CH 和 S 都很清楚。",
+			[
+				[
+					"卷舌 R",
+					"“her”、“store” 和 “brother” 以很重的 R 结尾，北京和北方最明显。"
+				],
+				[
+					"SH 和 S 分得清",
+					"“she” 和 “fresh” 有清楚的 SH；“six” 和 “snow” 有清楚的 S。"
+				]
+			]
+		],
+		"mandarin-taiwan": [
+			"没有卷舌 R，SH 压平成 S，线条更轻更柔。",
+			[
+				[
+					"元音后没有 R",
+					"“her”、“store” 和 “brother” 结尾没有 R。"
+				],
+				[
+					"SH 变成 S",
+					"“she” 读成 “see”，“fresh” 读成 “fres”，“station” 读成 “stasion”。"
+				],
+				[
+					"F 偏向 HW",
+					"在家说台语（闽南语）的人可能把 “five” 说成 “hwive”。"
+				],
+				[
+					"更柔和的旋律",
+					"比大陆北方更轻、更温和。"
+				]
+			]
+		],
+		"cantonese": [
+			"词尾短促截断，R 读成 L 或 W，N 读成 L，元音偏英式。",
+			[
+				[
+					"截断的词尾",
+					"词尾的 P、T 或 K 不爆破就收住：“thick”、“snack”、“big”、“meet” 和 “red” 戛然而止。"
+				],
+				[
+					"R 变成 L 或 W",
+					"“red” 读成 “wed”，“bring” 读成 “bling”，“fresh” 读成 “flesh”，“frog” 读成 “fog”，“train” 读成 “chain”。"
+				],
+				[
+					"N 变成 L",
+					"“need” 读成 “leed”，“snow” 读成 “slow”，“snake” 读成 “slake”。"
+				],
+				[
+					"TH 读成 F 和 D",
+					"“things” 读成 “fings”，“three” 读成 “free”，“thick” 读成 “fick”。"
+				],
+				[
+					"Z 读成 S，SH 读成 S",
+					"“please” 和 “cheese” 以 S 结尾；“she” 读成 “see”。"
+				],
+				[
+					"元音后没有 R",
+					"香港英语跟随英式英语：“her” 和 “store” 没有 R，“ask” 是 “ahsk”。"
+				]
+			]
+		],
+		"japanese": [
+			"L 和 R 合成一个闪音，每个辅音后加元音，线条平而均匀。",
+			[
+				[
+					"L 和 R 是同一个闪音",
+					"“Stella” 读成 “Sutera”，“please” 读成 “purizu”，“blue” 读成 “buru”，“call” 读成 “koru”。"
+				],
+				[
+					"每个辅音后加元音",
+					"“snack” 读成 “su-na-kku”，“big” 读成 “bi-ggu”，“frog” 读成 “fu-ro-ggu”，“and” 读成 “an-do”。"
+				],
+				[
+					"TH 读成 S 和 Z",
+					"“things” 读成 “sings”，“thick” 读成 “sick”，“these” 读成 “zeez”，“brother” 读成 “buraza”。"
+				],
+				[
+					"V 变成 B，F 用吹的",
+					"“five” 读成 “faibu”，F 是用双唇吹出的柔和音。"
+				],
+				[
+					"“si” 变成 “shi”",
+					"“six” 读成 “shikkusu”。"
+				],
+				[
+					"平而均匀",
+					"节拍相等，音高台阶很小，几乎没有重音。"
+				]
+			]
+		],
+		"korean": [
+			"F 读成 P，V 读成 B，Z 读成 J，词首的 B 硬化成 P。",
+			[
+				[
+					"F 变成 P，V 变成 B",
+					"“five” 读成 “pibe”，“fresh” 读成 “presh”，“frog” 读成 “prog”，“for” 读成 “por”。"
+				],
+				[
+					"Z 变成 J",
+					"“please” 读成 “pleej”，“cheese” 读成 “cheej”，“these” 读成 “deej”。"
+				],
+				[
+					"B 硬化成 P",
+					"词首的 B、D、G 失去浊音：“Bob” 偏向 “Pop”，“big” 偏向 “pig”，“bags” 偏向 “pags”。"
+				],
+				[
+					"多出来的 “uh”",
+					"有些词尾后面跟一个短 “uh”：“cheese-uh”、“snake-uh”、“fresh-ee”。"
+				],
+				[
+					"清楚的词尾 L",
+					"词尾的 L 有力而清亮：“call”、“small”、“will”。元音之间 L 和 R 合成一个闪音。"
+				],
+				[
+					"平，最后一个音节拖长",
+					"音节均匀，每个短语末尾有拖长的升或降。"
+				]
+			]
+		],
+		"mongolian": [
+			"颤音 R，带气的嘶嘶 L，重音在第一个音节。",
+			[
+				[
+					"嘶嘶的 L",
+					"L 是让气流从舌头两侧漏出来发的，接近 “hl” 或 “shl”。"
+				],
+				[
+					"颤音 R",
+					"结实的颤音，元音后也发。"
+				],
+				[
+					"重音在第一个音节",
+					"第一个音节重读，后面的元音很短。"
+				]
+			]
+		],
+		"southeast-asian": [
+			"越南语、泰语、菲律宾语、印尼语：词尾丢失，每个音节都很短。",
+			[
+				[
+					"丢失的词尾",
+					"词尾辅音，尤其是词尾连缀，被丢掉或截短：“six” 读成 “sik”，“kids” 读成 “kit”，“things” 读成 “ting”。"
+				],
+				[
+					"TH 读成 T 和 D",
+					"“things” 读成 “tings”，“these” 读成 “dese”，“three” 读成 “tree”。"
+				],
+				[
+					"短而分开的音节",
+					"每个音节都很短，各自独立。"
+				]
+			]
+		],
+		"vietnamese": [
+			"词尾消失，词尾 L 变成 N，每个音节有自己的声调。",
+			[
+				[
+					"词尾消失",
+					"“six” 读成 “sik”，“five” 读成 “fi”，“please” 读成 “plea”，“kids” 读成 “kit”，“snake” 读成 “sney”。"
+				],
+				[
+					"词尾 L 变成 N",
+					"“call” 读成 “cawn”，“small” 读成 “smawn”，“will” 读成 “win”。"
+				],
+				[
+					"词首 P 偏向 B",
+					"越南语词首没有 P：“please” 读成 “blease”，“peas” 读成 “bea”。"
+				],
+				[
+					"TR 读成 CH",
+					"“train” 读成 “chain”，“three” 读成 “chee”。"
+				],
+				[
+					"每个音节一个声调",
+					"短促的音节各有音高，词与词之间不连读。"
+				]
+			]
+		],
+		"thai": [
+			"R 读成 L，词尾只剩 P、T、K 或 N，S 连缀前加 “sa-”，重音在最后一个音节。",
+			[
+				[
+					"R 变成 L 或脱落",
+					"“red” 读成 “led”，“bring” 读成 “bing”，“fresh” 读成 “fet”，“three” 读成 “tee”，“frog” 读成 “fog”，“blue” 读成 “boo”。"
+				],
+				[
+					"简化的词尾",
+					"泰语词尾只能是少数几个音：“call” 读成 “cawn”，“fresh” 读成 “fret”，“cheese” 读成 “cheet”，“bags” 读成 “bak”。"
+				],
+				[
+					"“sa-poon”",
+					"S 后加元音：“sa-poon”、“sa-now”、“sa-tella”、“sa-nack”、“sa-mall”。"
+				],
+				[
+					"SH 变成 CH",
+					"“she” 读成 “chee”，“station” 读成 “stay-chan”。"
+				],
+				[
+					"重音在最后一个音节",
+					"每个词的最后一个音节拉长，带着升或降：“Stel-LA”、“plas-TIC”。"
+				]
+			]
+		],
+		"filipino": [
+			"美式的 R，但是闪音；F 读成 P，V 读成 B，开口的 “ah” 元音。",
+			[
+				[
+					"F 读成 P，V 读成 B",
+					"“five” 读成 “pibe”，“fresh” 读成 “presh”，“frog” 读成 “prog”。年轻人常常会避免。"
+				],
+				[
+					"闪音 R，总是发音",
+					"R 像美式英语一样处处发音，但是一弹或短颤。"
+				],
+				[
+					"开口的 “ah”",
+					"“snack”、“bags”、“plastic” 和 “ask” 是宽的 “ah”：“snahk”、“bahgs”。"
+				],
+				[
+					"TH 读成 T 和 D",
+					"“things” 读成 “tings”，“these” 读成 “dese”，“brother” 读成 “brader”。"
+				],
+				[
+					"Z 变成 S",
+					"“please” 读成 “pleass”，“cheese” 读成 “chiss”。"
+				],
+				[
+					"清脆而均匀",
+					"干净、节拍均匀的音节，P、T、K 不送气。"
+				]
+			]
+		],
+		"indonesian-malay": [
+			"词尾塞音在喉咙里截断，F 和 V 偏向 P，颤音 R。",
+			[
+				[
+					"在喉咙截断的词尾",
+					"词尾的 P、T、K、B、D 或 G 变成喉塞音：“big”、“snack”、“frog”、“Bob”、“red”。"
+				],
+				[
+					"F 和 V 偏向 P",
+					"“five” 读成 “pife” 或 “faif”。"
+				],
+				[
+					"颤音 R",
+					"印尼人每个 R 都颤。马来西亚人常跟着英式英语，元音后不发 R。"
+				],
+				[
+					"SH 读成 S，Z 读成 S 或 J",
+					"“she” 读成 “see”，“please” 读成 “pleass”。"
+				],
+				[
+					"均匀，最后一个音节拖长",
+					"重音平，最后一个音节拉长。"
+				]
+			]
+		],
+		"african": [
+			"西非和东非：元音少而纯，TH 读成 T 和 D，每个音节都读足。",
+			[
+				[
+					"少而纯的元音",
+					"“her” 读成 “heh” 或 “ha”，“brother” 读成 “broda”，“snake” 是平稳的 “eh”，“snow” 是平稳的 “oh”。"
+				],
+				[
+					"TH 读成 T 和 D",
+					"“things” 读成 “tings”，“these” 读成 “dese”，“three” 读成 “tree”。"
+				],
+				[
+					"从头到尾都读足",
+					"没有音节被压缩，音高像声调语言一样一级一级地移动。"
+				]
+			]
+		],
+		"west-african": [
+			"尼日利亚、加纳、塞拉利昂：元音后没有 R，开口的 “ah”，阶梯式的声调音高。",
+			[
+				[
+					"元音后没有 R",
+					"“store” 读成 “sto”，“for” 读成 “fo”，“brother” 读成 “broda”。"
+				],
+				[
+					"开口的 “ah”",
+					"“snack”、“bags”、“ask” 和 “plastic” 都是宽的 “ah”，“six” 听起来像 “seeks”。"
+				],
+				[
+					"削减的词尾连缀",
+					"“kids” 读成 “kid”，“things” 读成 “ting”，“slabs” 读成 “slab”。"
+				],
+				[
+					"阶梯式的声调音高",
+					"高音和低音逐个音节交替。"
+				]
+			]
+		],
+		"ethiopian-eritrean": [
+			"阿姆哈拉语和提格利尼亚语：颤音 R，连缀里插元音，双辅音。",
+			[
+				[
+					"颤音 R，总是发音",
+					"清楚的颤音，元音后也一样。西非和东非的人通常不发这个 R。"
+				],
+				[
+					"连缀里加元音",
+					"“spoons” 读成 “sipoons” 或 “ispoons”，“plastic” 读成 “pilastic”，“three” 读成 “tiree”。"
+				],
+				[
+					"TH 读成 S 和 Z，或 T 和 D",
+					"“these” 读成 “zeez”，“things” 读成 “sings”。"
+				],
+				[
+					"干脆爆破的辅音",
+					"P、T、K 可能带着硬硬的爆破，词中的辅音拖得很长。"
+				]
+			]
+		],
+		"east-african": [
+			"肯尼亚、乌干达、坦桑尼亚：五个纯元音，L 和 R 互换，节奏平静均匀。",
+			[
+				[
+					"五个纯元音",
+					"“her” 读成 “ha”，“brother” 读成 “bratha”，“six” 读成 “seeks”，“call” 读成 “col”。"
+				],
+				[
+					"L 和 R 互换",
+					"说基库尤语等班图语的人可能把 “red” 说成 “led”，“please” 说成 “prease”，“frog” 说成 “flog”。"
+				],
+				[
+					"多出来的元音",
+					"词尾辅音后加一个小元音：“big-i”、“and-i”。"
+				],
+				[
+					"SH 和 S 互换",
+					"“she” 读成 “see”，“fresh” 读成 “fres”，或者 “cheese” 读成 “sheese”。"
+				],
+				[
+					"平静均匀",
+					"节奏从容，重音在倒数第二个音节。"
+				]
+			]
+		]
+	},
+	"tips": {
+		"australian|new-zealand": "听 “six” 和 “kids”。紧的 “seex” 是澳大利亚；“sux” 和 “kuds” 是新西兰。再听 “red”：“rid” 就是新西兰。",
+		"american|canadian": "看 A。加拿大的 “plastic” 和 “ask” 张开成 “ah”，“bags” 升到 “baygs”。这段话里没有 “about”，所以只能靠元音。",
+		"north-american|irish": "两者每个 R 都发音。爱尔兰的 “things” 和 “three” 以贴着牙齿的 T 开头，“snow” 和 “snake” 不滑动。",
+		"north-american|scottish": "两者每个 R 都发音，但苏格兰的 R 是闪音或颤音，“snow” 和 “go” 是短促的 “oh”。",
+		"english-england|australian": "两者元音后都没有 R。澳大利亚的 “snake” 张开成 “snike”，“five” 张开成 “foive”，陈述句句尾上扬。",
+		"scottish|irish": "苏格兰的 R 是闪音而且硬，元音短促。爱尔兰的 R 平滑，TH 变成 T：“tings”、“tree”。",
+		"scottish|northern-irish": "北爱尔兰的陈述句句尾上扬，R 是卷的而不是闪音。“snake” 断成 “snee-uk”。",
+		"irish|northern-irish": "北爱尔兰陈述句句尾上扬，保留真正的 TH。在爱尔兰共和国，TH 变成 T 和 D。",
+		"england-south|england-north": "两个词就能定。“ask”：长的 “ahsk” 是南方，短而扁的 “ask” 是北方。“brother”：开口的 “uh” 是南方，“put” 的元音是北方。",
+		"english-england|south-african": "南非的 “with” 和 “will” 降向 “wuth” 和 “wull”，“red” 升向 “rid”，“ask” 的 “ah” 非常深。",
+		"us-south|us-midwest": "“five” 是试金石：“fahv” 是南方。“snack” 抬高成 “snee-ack” 则指向五大湖。",
+		"us-new-england|us-new-york": "两者都可能丢 R。纽约把 “call” 和 “small” 抬成紧的 “caw-ul”；波士顿把 “Bob” 张开成 “Bawb”，“call” 保持较低。",
+		"us-west|us-midwest": "听 “snack” 和 “ask” 里有没有抬高的 A（五大湖），或者 “snow” 里有没有又长又稳的 “oh”（中西部北边）。都没有，就想想西部。",
+		"spanish|portuguese": "西班牙语在前面加元音：“eStella”、“espoons”。葡萄牙语在后面加：“biggy”、“froggy”，还把词尾 L 变成 W：“call” 读成 “caw”。",
+		"spanish|italian": "西班牙语在 S 连缀前加元音（“eStella”），没有 Z。意大利语在词尾辅音后加（“big-a”），并丢掉 H。",
+		"spanish|french": "R 决定一切：舌尖一弹是西班牙语，喉咙里漱口是法语。法语还丢 H，把 “the” 说成 “ze”。",
+		"french|italian": "两者都丢 H。法语的 R 在喉咙里，TH 变成 Z 和 S；意大利语的 R 是颤音，TH 变成 T 和 D，“big” 和 “frog” 后面拖着一个元音。",
+		"italian|portuguese": "两者都在词尾加元音。葡萄牙语把 “meet” 变成 “meechy”，把 “call” 变成 “caw”，元音从鼻子里哼出来。",
+		"italian|romanian": "罗马尼亚语保留 “her” 里很重的 H，“big” 或 “frog” 后面不加元音。",
+		"spanish|romanian": "罗马尼亚语没有 “eStella”，Z 也没问题：“please” 和 “cheese” 结尾带振动。",
+		"german|dutch": "TH：德语说 S 和 Z（“sings”、“zeez”），荷兰语说 T 和 D（“tings”、“dese”）。W：德语是硬的 V，荷兰语更柔和。荷兰语的 S 带嘶声。",
+		"german|scandinavian": "北欧的音高上下跳动，“cheese” 偏向 “sheese”。德语更平，有 “ve vill” 和小舌 R。",
+		"dutch|scandinavian": "荷兰语有带嘶声的 S 和变清的词尾（“bags” 读成 “backs”）。北欧语言有唱歌般的音高。",
+		"dutch-netherlands|dutch-belgium": "“her” 和 “store” 末尾的 R：在荷兰厚重、像美式，在佛兰德是闪音。",
+		"russian|polish": "俄语的 H 是 “kh”（“kher”），L 又重又暗，“need” 里溜进一个 “y”。波兰语的 L 清亮，重音固定在倒数第二个音节。",
+		"russian|serbo-croatian": "俄语把词尾变清（“bags” 读成 “backs”），把辅音软化（“nyeed”）。塞尔维亚语和克罗地亚语保持词尾浊音、辅音硬。",
+		"russian|bulgarian": "保加利亚语里 “need” 和 “meet” 的俄式 “y” 很少，小词里有饱满而暗的 “uh”。",
+		"bulgarian|macedonian": "保加利亚语把非重读元音模糊成 “uh”。马其顿语每个元音都清楚，重音往词首拉。",
+		"arabic|persian": "P 和 V。阿拉伯语：“blease”、“fife”。波斯语两个音都有，但把 W 变成 V（“ve vill”），还说 “eStella”。",
+		"arabic|turkish": "阿拉伯语把 P 变成 B、V 变成 F。土耳其语保留它们，但把 W 变成 V，词尾变清：“Bob” 读成 “Bop”。",
+		"persian|turkish": "多出的元音放在哪里。波斯语放在前面（“eStella”、“espoons”）；土耳其语插在中间（“Sitella”、“sipoons”）。土耳其语还会把词尾变清。",
+		"arabic|hebrew": "R：阿拉伯语用舌尖颤，希伯来语在喉咙里。希伯来语发 P 没有问题。",
+		"hindi-urdu|bengali": "孟加拉语把 S 变成 SH（“shix”），F 变成送气的 P（“phibe”）。印地语保留 S 和 F，T 和 D 卷得更重。",
+		"hindi-urdu|dravidian": "南印度口音更快，L 和 N 也卷舌。听听 “and” 和 “big” 后面有没有 “u”。",
+		"hindi-urdu|punjabi": "旁遮普语的音高跳得很厉害，多出的元音放在 S 后面：“sapoons”，而印地语是 “ispoons”。",
+		"hindi-urdu|nepali": "尼泊尔语把 SH 压平成 S（“she” 读成 “see”，“fresh” 读成 “fres”），音高更平。",
+		"south-asian|middle-eastern": "T 和 D。卷舌而空是南亚。如果 T 和 D 普通，但 R 颤得很重或 P 变成 B，就想想中东。",
+		"mandarin|cantonese": "粤语把词尾一刀切断（“thick”、“snack”），R 变成 L 或 W，N 变成 L，元音后没有 R。北方普通话在 “her” 里卷出很重的 R。",
+		"mandarin|japanese": "日语在每个辅音后加元音（“su-na-kku”），把 L 和 R 合成一个闪音。普通话是丢词尾，而不是往上加。",
+		"mandarin|korean": "F 和 Z。韩语：“five” 读成 “pibe”，“cheese” 读成 “cheej”，“Bob” 开头像 “Pop”。普通话保留 F，把 TH 读成 S。",
+		"japanese|korean": "日语：L 和 R 是一个闪音，到处加元音（“fu-ro-ggu”）。韩语：F 变成 P，Z 变成 J，词尾 L 很清楚。",
+		"chinese|vietnamese": "越南语丢的词尾更多（“five” 读成 “fi”，“please” 读成 “plea”），还把词尾 L 变成 N：“call” 读成 “cawn”。",
+		"mandarin-mainland|mandarin-taiwan": "元音后的 R：大陆又重又卷，台湾没有。台湾还把 SH 压平成 S：“she” 读成 “see”。",
+		"vietnamese|thai": "泰语把 R 变成 L（“red” 读成 “led”），在 S 连缀前加 “sa-”，重音在最后一个音节。越南语只是丢词尾。",
+		"filipino|vietnamese": "菲律宾英语保留词尾，每个 R 都用闪音发，可能把 “five” 说成 “pibe”。越南语的词尾会消失。",
+		"filipino|indonesian-malay": "菲律宾英语的 “snack” 和 “bags” 是开口的 “ah”。印尼语用喉塞音截断 “big” 和 “frog”。",
+		"thai|indonesian-malay": "泰语的 R 变成 L，最后一个音节长而重。印尼语的 R 是颤音。",
+		"west-african|east-african": "东非口音更平静，可能把 L 和 R 互换（“red” 读成 “led”），在 “big” 后加元音。西非有阶梯式的声调音高。",
+		"west-african|ethiopian-eritrean": "元音后的 R：西非没有（“store” 读成 “sto”），埃塞俄比亚是颤音。埃塞俄比亚人还会拆开连缀：“sipoons”。",
+		"arabic-gulf|arabic-levant": "TH：海湾地区的人保留它。黎巴嫩、叙利亚和约旦的城市人说 “sings” 和 “zeez”。",
+		"spanish-spain|spanish-latam": "TH 和 S。西班牙：“things” 里有标准的 TH，S 厚而带嘶声。拉丁美洲：“tings” 或 “sings”，S 很轻。",
+		"french-france|french-canada": "TH：法国是 “ze” 和 “sings”，魁北克是 “de” 和 “tings”。",
+		"romance|slavic": "W 和 H。斯拉夫人说 “ve vill”，H 很粗；说罗曼语的人保留 W，弱化 H。斯拉夫语的词尾变清：“bags” 读成 “backs”。",
+		"germanic|slavic": "两者都把词尾变清，用 V 代替 W。斯拉夫语的 R 是颤音，短 I 变成 “ee”（“seeks”）。日耳曼语的节奏更接近英语。",
+		"romance|middle-eastern": "听有没有喉音和很硬的颤音 R（中东），还是干净的元音和柔软的 P、T、K（罗曼语）。“please” 读成 “blease” 就是阿拉伯语。",
+		"east-asian|southeast-asian": "两者都丢词尾。东南亚丢得更多，每个音节截得更短；日语和韩语则是加元音。",
+		"east-asian|south-asian": "南亚口音保留词尾，T 和 D 卷舌，像唱歌一样往前滚。东亚口音更断续，会丢掉或改变词尾。"
+	}
+}

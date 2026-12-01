@@ -1,3 +1,4 @@
+// @ts-check
 /* The accent tree: who is whose parent, and which answer a speaker counts for.
  * Pure functions over the list in data/accents.js; no page or storage here.
  */

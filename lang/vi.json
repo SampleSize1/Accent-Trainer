@@ -1,0 +1,2186 @@
+{
+	"ui": {
+		"home_aria": "Trang chủ SampleSize_1",
+		"sub": "Luyện tai phân biệt các giọng",
+		"modes_aria": "Chế độ",
+		"mode.progress": "Tiến độ",
+		"stat_acc": "Độ chính xác",
+		"stat_streak": "Chuỗi",
+		"stat_heard": "Giọng đã nghe",
+		"course": "Khóa học",
+		"settings": "Cài đặt",
+		"clean_exit": "Thoát chế độ gọn",
+		"done": "Xong",
+		"level_n": "Cấp {n}",
+		"level_yours": "Cấp của bạn",
+		"your_own": "Tự chọn",
+		"change_set": "Đổi bộ giọng",
+		"pick_yourself": "Tự chọn giọng",
+		"clip_length": "Độ dài đoạn ghi",
+		"help.learn": "Nghe từng giọng và xem điều gì làm lộ ra nó. Đặt hai giọng cạnh nhau để nghe sự khác biệt.",
+		"help.practice": "Nghe một giọng nói và chọn giọng vùng của nó. Mỗi lần bạn đều thấy đáp án, và những giọng bạn đoán sai sẽ quay lại thường hơn.",
+		"clip.short": "Ngắn",
+		"clip.medium": "Vừa",
+		"clip.full": "Đầy đủ",
+		"clip_note.short": "Đoạn ngắn",
+		"clip_note.medium": "Đoạn vừa",
+		"clip_note.full": "Đoạn đầy đủ",
+		"clips.short": "đoạn ngắn",
+		"clips.medium": "đoạn vừa",
+		"clips.full": "đoạn đầy đủ",
+		"length_hint_phrase": "Đoạn càng ngắn càng khó. Một đoạn ngắn là một cụm từ, lấy từ chỗ bất kỳ trong bài đọc.",
+		"length_hint_start": "Đoạn càng ngắn càng khó. Một đoạn ngắn là sáu giây đầu của bài đọc.",
+		"hints_label": "Gợi ý ở câu trả lời",
+		"hints_title": "Hiện mô tả một dòng của mỗi giọng dưới tên của nó (H)",
+		"autoplay_label": "Tự động phát",
+		"autoplay_title": "Phát mỗi bản ghi ngay khi câu hỏi hiện ra",
+		"this_set": "Bộ này",
+		"open_in_learn": "Mở {name} trong Khám phá",
+		"dropped": {
+			"other": "Tạm thời chưa có {names}: kho lưu trữ có ít hơn {min} giọng ({counts})."
+		},
+		"best_at": "Bài kiểm tra tốt nhất ({clips}): {score}/{total}",
+		"no_best": "Chưa có bài kiểm tra nào ở độ dài này",
+		"clean_view": "Chế độ gọn",
+		"keys_hint": "<kbd>Space</kbd> phát · <kbd>1</kbd>–<kbd>9</kbd> trả lời · <kbd>Enter</kbd> tiếp · <kbd>H</kbd> gợi ý · <kbd>C</kbd> chế độ gọn",
+		"credit": "Bản ghi: {archive}, Steven H. Weinberger, George Mason University, {licence}. Mọi người đọc cùng một đoạn văn. Tác giả: @samplesize_1.",
+		"mastery.mastered": "Thành thạo",
+		"mastery.strong": "Vững",
+		"mastery.learning": "Đang học",
+		"mastery.started": "Đã bắt đầu",
+		"mastery.new": "Mới",
+		"play_recording": "Phát bản ghi",
+		"passage_aria": "Đoạn văn mọi người nói đều đọc",
+		"shared_by": "Chung cho các giọng: {name}",
+		"sex_f": "Nữ",
+		"sex_m": "Nam",
+		"born_in": "sinh ở {place}",
+		"speaker_native": "{who}.",
+		"speaker_l2": "{who}. Tiếng mẹ đẻ: {l1}{onset}.",
+		"onset_birth": ", nói tiếng Anh từ nhỏ",
+		"onset_age": ", học tiếng Anh từ {n} tuổi",
+		"l2_english": "Tiếng Anh là ngôn ngữ thứ hai",
+		"pair_name": "{a} hay {b}?",
+		"your_own_set": "Bộ của riêng bạn",
+		"custom_blurb": "Những giọng bạn tự chọn.",
+		"cancel": "Hủy",
+		"compare": "So sánh",
+		"full_reading": "Toàn bài đọc",
+		"varieties": "Biến thể",
+		"any_accent": "Giọng bất kỳ",
+		"compare_with": "So với",
+		"nothing": "Không có",
+		"accents_group": "Giọng",
+		"languages_group": "Ngôn ngữ khác, để nghe",
+		"no_recordings": "Chưa có bản ghi cho giọng này.",
+		"play_opening": "Phát mấy dòng đầu, {name}",
+		"play_voice": "Phát giọng này, {name}",
+		"voice_n": "Giọng {i} / {n}",
+		"next_voice": "Giọng tiếp theo",
+		"previous": "Trước",
+		"listen_for": "Cần nghe gì",
+		"no_notes_language": "Chưa có ghi chú nghe cho ngôn ngữ này. Hãy nghe vài giọng và tìm điểm chung của chúng.",
+		"cue_hint": "Chọn một dấu hiệu để làm sáng những từ nghe ra nó. Đây là xu hướng: người nói lưu loát có thể chỉ có một hai dấu hiệu. (Ghi chú bằng tiếng Anh.)",
+		"keys_learn": "<kbd>Space</kbd> để phát, <kbd>N</kbd> sang giọng tiếp theo.",
+		"compare_hint": "Mỗi nút tròn phát cùng mấy dòng đầu, để bạn qua lại trên cùng những từ. <kbd>←</kbd> phát cái thứ nhất, <kbd>→</kbd> cái thứ hai.",
+		"quickest_test": "Cách phân biệt nhanh nhất",
+		"side_by_side": "Đặt cạnh nhau",
+		"no_notes_pair": "Một trong hai không có ghi chú nghe, nên không có gì để đối chiếu. Hãy so sánh bằng tai.",
+		"answers_aria": "Câu trả lời",
+		"need_two": "Chọn ít nhất hai giọng để luyện phân biệt.",
+		"need_voices": "Bộ này cần hai giọng, mỗi giọng ít nhất {min} người nói, và các bản ghi hiện có chưa đủ.",
+		"pick_accents": "Chọn giọng",
+		"which_accent": "Đây là giọng nào?",
+		"play_space": "Phát bản ghi (Space)",
+		"listen_choose": "Nghe, rồi chọn.",
+		"question_n": "Câu {n}",
+		"second_try": "quay lại để thử lần hai",
+		"practice_intro": "Bạn nghe một bản ghi và chọn giữa: {names}. Sau mỗi câu trả lời bạn sẽ thấy ai đang nói và điều gì để lộ giọng. Những giọng bạn sai sẽ xuất hiện thường hơn, và bản ghi bị sai sẽ quay lại sau vài câu.",
+		"fact.accents": "giọng",
+		"fact.practice_voices": "giọng luyện tập",
+		"fact.recent": "độ chính xác gần đây",
+		"fact.level": "cấp của bạn",
+		"carry_on": "Luyện tiếp",
+		"start_practising": "Bắt đầu luyện",
+		"learn_first": "Khám phá những giọng này trước",
+		"right_name": "Đúng: {name}",
+		"it_was": "Đó là {name}",
+		"hear_again": "Nghe lại (Space)",
+		"you_chose": "bạn chọn {name}",
+		"tell_apart": "Cách phân biệt",
+		"next": "Tiếp",
+		"hear_voice": "Nghe một giọng {name}",
+		"compare_two": "So sánh hai giọng",
+		"flag_aria": "Đánh dấu bản ghi này",
+		"flag_title": "Từ giờ bỏ qua bản ghi này",
+		"flag_pick": "Đánh dấu…",
+		"flag.unclear": "Khó nghe ra giọng",
+		"flag.mislabelled": "Nghe như một giọng khác",
+		"flag.bad audio": "Âm thanh kém",
+		"gives_away": "Điều để lộ {name}",
+		"trouble_title": "Các bản ghi không tải được",
+		"trouble_text": "Nhiều bản ghi liên tiếp không phát được. Hãy kiểm tra kết nối; nếu bạn đang trực tuyến, trang của Speech Accent Archive có thể đang gián đoạn một lúc.",
+		"try_again": "Thử lại",
+		"test_lede": "Những giọng bạn chưa từng luyện, và không có phản hồi cho đến cuối.",
+		"test_intro": "Mỗi giọng ({names}) được hỏi {n} lần. Một phần tư số người nói được giữ ngoài phần Học để làm việc này, nên điểm số cho thấy bạn biết giọng, chứ không phải biết người.",
+		"fact.questions": "câu hỏi",
+		"fact.clip_length": "độ dài đoạn",
+		"fact.best": "tốt nhất đến nay",
+		"fact.best_time": "thời gian tốt nhất",
+		"start_test": "Bắt đầu kiểm tra",
+		"question_of": "Câu {i} / {n}",
+		"end_test": "Kết thúc kiểm tra",
+		"result_eyebrow": "Kết quả kiểm tra · {set}",
+		"fact.guessing": "nếu đoán bừa",
+		"borrowed": "{n} giọng trong số này cũng có trong phần Học, vì một trong các giọng này có ít bản ghi.",
+		"th_accent": "Giọng",
+		"th_right": "Đúng",
+		"practise_set": "Luyện bộ này",
+		"missed": {
+			"=1": "Câu bạn đã sai",
+			"other": "{n} câu bạn đã sai"
+		},
+		"play": "Phát",
+		"chose": "Bạn chọn {name}",
+		"not_answered": "Chưa trả lời",
+		"end_title": "Kết thúc bài kiểm tra này?",
+		"end_yes": "Kết thúc kiểm tra",
+		"end_no": "Làm tiếp",
+		"end_message": "Bạn đã trả lời {n} trên {total}. Bài kiểm tra kết thúc sớm sẽ không được chấm.",
+		"how_doing": "Đôi tai của bạn thế nào",
+		"nothing_yet": "Chưa có gì để hiện",
+		"nothing_text": "Luyện một bộ, và độ chính xác, điểm yếu, điểm kiểm tra của bạn sẽ được gom ở đây. Mọi thứ chỉ lưu trong trình duyệt này: không tài khoản, không gửi đi đâu.",
+		"fact.answers": "câu trả lời khi luyện",
+		"fact.right": "đúng tổng cộng",
+		"heard_of": "{n} / {total}",
+		"fact.heard": "giọng đã nghe",
+		"fact.sets": "bộ đã bắt đầu",
+		"sets": "Các bộ",
+		"th_set": "Bộ",
+		"th_mastery": "Mức thành thạo",
+		"th_recent": "Gần đây",
+		"th_best": "Kiểm tra tốt nhất",
+		"mixups": "Những giọng bạn hay nhầm",
+		"mixups_text": "Luyện riêng một cặp: hai câu trả lời, nhiều giọng, cho đến khi khác biệt hiện rõ.",
+		"heard_as": "{truth} bị nghe thành {guess}",
+		"mix_count": {
+			"other": "{n} lần, {pct} số bản ghi {name} bạn được hỏi"
+		},
+		"drill_pair": "Luyện cặp này",
+		"flagged": "Bản ghi đã đánh dấu",
+		"flagged_text": "Những bản ghi này bị bỏ khỏi Khám phá, Học và Kiểm tra. Sao chép danh sách để gỡ chúng khỏi công cụ cho mọi người (nó được đưa vào tệp loại trừ trong thư mục build).",
+		"put_back": "Đưa lại",
+		"copy_list": "Sao chép danh sách",
+		"start_over": "Bắt đầu lại",
+		"start_over_text": "Xóa câu trả lời, điểm kiểm tra và ghi nhận những giọng bạn đã nghe. Cài đặt và bản ghi đã đánh dấu được giữ lại.",
+		"clear_mine": "Xóa tiến độ của tôi",
+		"reset_title": "Xóa tiến độ của bạn?",
+		"reset_yes": "Xóa",
+		"reset_no": "Giữ lại",
+		"reset_message": "Câu trả lời, điểm kiểm tra và ghi nhận giọng đã nghe sẽ bị xóa khỏi trình duyệt này. Không thể hoàn tác.",
+		"custom_intro": "Đánh dấu những giọng bạn muốn phân biệt: hai để luyện tập trung, nhiều hơn để thử thách. Một giọng cần {min} người nói mới dùng được; con số bên cạnh là số người nó có.",
+		"tick_two": "Đánh dấu ít nhất hai.",
+		"n_accents": {
+			"other": "{n} giọng"
+		},
+		"use_these": "Dùng những giọng này",
+		"toast_replaced": "Bản ghi đó không tải được, nên đây là một giọng khác.",
+		"toast_dropped": "Bản ghi đó không tải được, nên câu hỏi đã bị bỏ.",
+		"toast_failed": "Bản ghi đó không tải được.",
+		"toast_flagged": "Đã đánh dấu. Từ giờ bản ghi đó bị bỏ qua.",
+		"toast_clip_locked": "Độ dài đoạn giữ nguyên cho đến khi hết bài kiểm tra.",
+		"toast_copied": "Đã sao chép. Dán vào source/exclude.json dưới \"speakers\".",
+		"toast_copy_failed": "Không sao chép được. Hãy chọn danh sách và sao chép thủ công.",
+		"toast_no_copy": "Trình duyệt này không hỗ trợ sao chép."
+	},
+	"levels": {
+		"1": [
+			"Các khu vực trên thế giới",
+			"Cách chia rộng nhất. Hãy bắt đầu ở đây."
+		],
+		"2": [
+			"Quốc gia và ngôn ngữ",
+			"Chi tiết hơn một bậc: ngôn ngữ nào, nước nào."
+		],
+		"3": [
+			"Láng giềng gần",
+			"Những giọng có chung hầu hết các âm."
+		],
+		"4": [
+			"Vùng miền",
+			"Các biến thể trong một nước hoặc một ngôn ngữ."
+		]
+	},
+	"decks": {
+		"world-english": [
+			"Tiếng Anh khắp thế giới",
+			"Những người lớn lên nói tiếng Anh. Từ đâu?"
+		],
+		"world-regions": [
+			"Khu vực nào trên thế giới?",
+			"Những người học tiếng Anh như ngôn ngữ thứ hai. Họ đến từ khu vực nào?"
+		],
+		"europe-west": [
+			"Tây Âu",
+			"Sáu ngôn ngữ lớn của Tây Âu."
+		],
+		"asia": [
+			"Khắp châu Á",
+			"Từ vùng Vịnh đến Nhật Bản."
+		],
+		"world-regions-all": [
+			"Cả tám khu vực",
+			"Toàn bộ bản đồ, thêm Đông Nam Á và châu Phi."
+		],
+		"famous-ten": [
+			"Mười giọng nổi tiếng",
+			"Những giọng ngôn ngữ thứ hai mà người ta hay thử đoán nhất."
+		],
+		"east-asia": [
+			"Đông Á",
+			"Tiếng Trung, Nhật hay Hàn, và tiếng Trung nào."
+		],
+		"southeast-asia": [
+			"Đông Nam Á",
+			"Bốn giọng đều nuốt âm cuối, mỗi giọng một kiểu."
+		],
+		"romance": [
+			"Ngôn ngữ Rôman",
+			"Năm giọng có cùng nhịp đều đặn."
+		],
+		"germanic": [
+			"Ngôn ngữ German",
+			"Những giọng nhẹ ẩn trong từng âm riêng."
+		],
+		"slavic": [
+			"Ngôn ngữ Slav",
+			"Tiếng Nga và các láng giềng."
+		],
+		"middle-east": [
+			"Trung Đông",
+			"Bốn ngôn ngữ không có họ hàng nhưng hay bị gộp chung."
+		],
+		"south-asia": [
+			"Nam Á",
+			"Những láng giềng khó nhất: chung gần như mọi thứ."
+		],
+		"africa": [
+			"Châu Phi",
+			"Tây, Đông và vùng Sừng châu Phi."
+		],
+		"britain-ireland": [
+			"Anh và Ireland",
+			"Bắc hay nam nước Anh, Scotland, Wales, hoặc một bên biên giới Ireland."
+		],
+		"north-america": [
+			"Mỹ hay Canada?",
+			"Một cặp nổi tiếng là khó."
+		],
+		"down-under": [
+			"Úc hay New Zealand?",
+			"Một nguyên âm quyết định."
+		],
+		"us-regions": [
+			"Các vùng của Hoa Kỳ",
+			"Năm vùng. Ở người trẻ, khác biệt rất nhỏ."
+		],
+		"spanish-varieties": [
+			"Tây Ban Nha hay Mỹ Latinh?",
+			"Người nói tiếng Tây Ban Nha từ hai bờ Đại Tây Dương."
+		],
+		"arabic-varieties": [
+			"Tiếng Ả Rập: ba vùng",
+			"Vùng Vịnh, Levant và Iraq, hoặc Bắc Phi."
+		],
+		"dutch-varieties": [
+			"Hà Lan hay Flanders?",
+			"Người nói tiếng Hà Lan từ hai bên biên giới."
+		],
+		"french-varieties": [
+			"Pháp hay Québec?",
+			"Người nói tiếng Pháp từ châu Âu hoặc từ Canada."
+		],
+		"mandarin-varieties": [
+			"Trung Quốc đại lục hay Đài Loan?",
+			"Người nói tiếng Phổ thông từ đại lục hoặc từ Đài Loan."
+		]
+	},
+	"accents": {
+		"native": "Tiếng Anh là tiếng mẹ đẻ",
+		"north-american": "Bắc Mỹ",
+		"american": "Mỹ",
+		"us-south": "Miền Nam Hoa Kỳ",
+		"us-new-england": "New England",
+		"us-new-york": "Thành phố New York",
+		"us-midwest": "Trung Tây và Ngũ Đại Hồ",
+		"us-west": "Miền Tây Hoa Kỳ",
+		"canadian": "Canada",
+		"british-irish": "Anh và Ireland",
+		"scottish": "Scotland",
+		"welsh": "Wales",
+		"northern-irish": "Bắc Ireland",
+		"english-england": "Anh (England)",
+		"england-south": "Miền Nam nước Anh",
+		"england-north": "Miền Bắc nước Anh và Midlands",
+		"irish": "Ireland",
+		"australasian": "Úc và New Zealand",
+		"australian": "Úc",
+		"new-zealand": "New Zealand",
+		"caribbean": "Caribe",
+		"south-african": "Nam Phi",
+		"l2": "Tiếng Anh là ngôn ngữ thứ hai",
+		"romance": "Rôman",
+		"spanish": "Tây Ban Nha",
+		"spanish-spain": "Tây Ban Nha (nước Tây Ban Nha)",
+		"spanish-latam": "Tây Ban Nha (Mỹ Latinh)",
+		"portuguese": "Bồ Đào Nha",
+		"french": "Pháp",
+		"french-france": "Pháp (châu Âu)",
+		"french-canada": "Pháp (Canada)",
+		"italian": "Ý",
+		"romanian": "Romania",
+		"germanic": "German",
+		"german": "Đức",
+		"dutch": "Hà Lan",
+		"dutch-netherlands": "Hà Lan (nước Hà Lan)",
+		"dutch-belgium": "Hà Lan (Flanders)",
+		"scandinavian": "Bắc Âu",
+		"slavic": "Slav",
+		"russian": "Nga",
+		"ukrainian": "Ukraina",
+		"polish": "Ba Lan",
+		"czech-slovak": "Séc và Slovakia",
+		"bulgarian": "Bulgaria",
+		"macedonian": "Macedonia",
+		"serbo-croatian": "Serbia, Croatia và Bosnia",
+		"middle-eastern": "Trung Đông",
+		"arabic": "Ả Rập",
+		"arabic-gulf": "Ả Rập vùng Vịnh",
+		"arabic-levant": "Levant và Iraq",
+		"arabic-north-africa": "Ả Rập Bắc Phi",
+		"persian": "Ba Tư",
+		"turkish": "Thổ Nhĩ Kỳ",
+		"hebrew": "Do Thái",
+		"kurdish": "Kurd",
+		"south-asian": "Nam Á",
+		"hindi-urdu": "Hindi và Urdu",
+		"bengali": "Bengal",
+		"nepali": "Nepal",
+		"punjabi": "Punjab",
+		"gujarati": "Gujarat",
+		"dravidian": "Nam Ấn",
+		"pashto": "Pashto",
+		"east-asian": "Đông Á",
+		"chinese": "Trung Quốc",
+		"mandarin": "Phổ thông",
+		"mandarin-mainland": "Phổ thông (Trung Quốc đại lục)",
+		"mandarin-taiwan": "Phổ thông (Đài Loan)",
+		"cantonese": "Quảng Đông",
+		"japanese": "Nhật",
+		"korean": "Hàn",
+		"mongolian": "Mông Cổ",
+		"southeast-asian": "Đông Nam Á",
+		"vietnamese": "Việt",
+		"thai": "Thái",
+		"filipino": "Philippines",
+		"indonesian-malay": "Indonesia và Malaysia",
+		"african": "Châu Phi",
+		"west-african": "Tây Phi",
+		"ethiopian-eritrean": "Ethiopia và Eritrea",
+		"east-african": "Đông Phi"
+	},
+	"kinds": {
+		"r": "Âm R",
+		"th": "Âm TH",
+		"vowel": "Nguyên âm",
+		"l": "Âm L",
+		"t": "Âm T",
+		"final": "Cuối từ",
+		"cluster": "Cụm phụ âm",
+		"vw": "V và W",
+		"stops": "P, T, K, B, D, G",
+		"sib": "S, Z, SH, CH",
+		"h": "H",
+		"ng": "NG",
+		"rhythm": "Nhịp và ngữ điệu"
+	},
+	"notes": {
+		"native": [
+			"Tiếng Anh từ khi sinh ra. Từ nhỏ bị co lại, từ được nhấn mang nhịp điệu.",
+			[
+				[
+					"Từ nhỏ gần như biến mất",
+					"Người bản ngữ nén các từ nhỏ: “to”, “of”, “and”, “a”, “for”, “at” thành một âm “uh” nhanh và trung tính. Người nói tiếng Anh như ngôn ngữ thứ hai thường đọc chúng đầy đủ."
+				]
+			]
+		],
+		"north-american": [
+			"Mọi âm R đều được đọc, và T giữa hai nguyên âm biến thành một âm D nhanh.",
+			[
+				[
+					"Mọi âm R đều được đọc",
+					"R sau nguyên âm được đọc trọn, lưỡi cong lên hoặc uốn ra sau."
+				],
+				[
+					"T thành D nhanh",
+					"“meet her” nối thành “meeder”: T là một cú chạm nhẹ, không phải T rõ ràng."
+				],
+				[
+					"Một âm A dẹt",
+					"“ask”, “plastic”, “snack” và “bags” đều dùng âm A dẹt của “cat”. Trong “ask” không có “ah” dài."
+				],
+				[
+					"O ngắn thành “ah” mở",
+					"“Bob” nghe như “Bahb”, và “frog” mở, không tròn môi."
+				]
+			]
+		],
+		"american": [
+			"Giọng chuẩn của Bắc Mỹ. Vùng miền chủ yếu lộ ra ở nguyên âm.",
+			[
+				[
+					"A vẫn thấp trước G",
+					"Ngoài vùng Trung Tây phía bắc, “bags” giữ cùng âm A với “snack”. “bags” của người Canada thường trượt về “baygs”."
+				],
+				[
+					"Vùng miền nằm ở nguyên âm",
+					"Phụ âm gần như không đổi trên khắp nước Mỹ. Muốn biết một người Mỹ đến từ đâu, hãy nghe “five”, “call”, “Bob”, “bags” và “spoons”."
+				]
+			]
+		],
+		"us-south": [
+			"Giọng kéo dài chậm hơn: “five” bẹt thành “fahv”, nguyên âm ngắn kéo thành hai.",
+			[
+				[
+					"“five” bị bẹt",
+					"Phần trượt trong “five” biến mất: “fahv”. Đây là dấu hiệu miền Nam đáng tin nhất."
+				],
+				[
+					"Giọng kéo",
+					"Nguyên âm ngắn bị kéo dài và tách đôi: “red” về “ray-ud”, “kids” về “kee-uds”, “bags” về “bay-ugs”."
+				],
+				[
+					"E thành I trước N",
+					"“Wednesday” bắt đầu như “Win-”; “things” và “bring” nghiêng về “thangs” và “brang”."
+				],
+				[
+					"OO và OH dịch ra trước",
+					"“spoons”, “blue” và “scoop” bắt đầu rất xa phía trước miệng, còn “snow” và “go” bắt đầu với sắc thái “eh”."
+				],
+				[
+					"Ngữ điệu thong thả",
+					"Nhịp chậm hơn, âm tiết nhấn dài và lên xuống rộng."
+				]
+			]
+		],
+		"us-new-england": [
+			"Phía đông New England có thể bỏ âm R và làm tròn nguyên âm của “Bob”.",
+			[
+				[
+					"R có thể biến mất",
+					"Quanh Boston và dọc bờ biển, “store” thành “stoah” và “her” mất âm R. Nhiều người trẻ giữ R, nên việc thiếu R nói lên nhiều hơn việc có R."
+				],
+				[
+					"“Bob” và “call” giống nhau",
+					"“Bob”, “frog”, “call” và “small” dùng chung một nguyên âm tròn, nên “Bob” nghiêng về “Bawb”."
+				],
+				[
+					"A rộng trong “ask”",
+					"Người nói kiểu truyền thống đọc “ask” với “ah” dài và mở hơn."
+				]
+			]
+		],
+		"us-new-york": [
+			"Âm “aw” cao và tròn trong “call” và “small”, và một âm A ngắn tách làm hai.",
+			[
+				[
+					"“aw” được nâng cao",
+					"“call”, “small”, “also” và “store” có nguyên âm cao, tròn, trượt vào trong: “caw-ul”, “smaw-ul”."
+				],
+				[
+					"Hai âm A ngắn khác nhau",
+					"“ask”, “bags” và “slabs” căng và cao (“eh-uhsk”), còn “snack” vẫn dẹt. Nghe thấy cả hai ở một người là dấu vân tay của New York."
+				],
+				[
+					"R có thể biến mất",
+					"Giọng New York truyền thống bỏ R sau nguyên âm: “brother” thành “bruthuh”. Cùng một người lúc có lúc không."
+				],
+				[
+					"TH nghiêng về D và T",
+					"“these” và “the” có thể bắt đầu bằng âm giống D, còn “things” bằng âm giống T."
+				]
+			]
+		],
+		"us-midwest": [
+			"Các thành phố vùng Ngũ Đại Hồ nâng âm A của “snack”; vùng Trung Tây phía bắc giữ âm O dài và thuần.",
+			[
+				[
+					"A được nâng cao",
+					"Quanh Chicago, Detroit và Cleveland, âm A trong “snack”, “ask” và “plastic” leo lên “ee-ah”: “snee-ack”."
+				],
+				[
+					"“Bob” dịch ra trước",
+					"Ở chính các thành phố đó, “Bob” trượt về “Bab”."
+				],
+				[
+					"O dài và thuần",
+					"Minnesota và Wisconsin giữ “snow”, “go” và “also” thành một âm “oh” dài, đều, còn “bags” nâng lên “baygs”."
+				],
+				[
+					"R mạnh",
+					"Đọc trọn, thường cứng hơn một chút so với vùng ven biển."
+				]
+			]
+		],
+		"us-west": [
+			"Giọng Mỹ ít đặc điểm nhất. “Bob” và “call” dùng chung một nguyên âm, và OO bắt đầu phía trước.",
+			[
+				[
+					"“Bob” và “call” giống nhau",
+					"“call”, “small”, “Bob” và “frog” đều là một âm “ah” mở, không tròn môi."
+				],
+				[
+					"OO dịch ra trước",
+					"Đặc biệt ở California, “spoons”, “blue” và “scoop” bắt đầu phía trước, gần “spewns”."
+				],
+				[
+					"A hạ thấp, trừ trước N",
+					"“ask” và “snack” mở về “ahsk”, còn “and” và “can” vẫn căng."
+				],
+				[
+					"Không có gì nổi bật",
+					"Không bỏ R, không kéo giọng, không nâng nguyên âm. Chính việc thiếu dấu hiệu khác là dấu hiệu."
+				]
+			]
+		],
+		"canadian": [
+			"Gần với miền Tây nước Mỹ, với âm A thấp và lùi hơn, và “bags” nâng lên “baygs”.",
+			[
+				[
+					"“bags” nâng lên",
+					"Trước G, âm A leo lên: “bags” về “baygs”."
+				],
+				[
+					"A bị kéo lùi",
+					"“ask”, “snack” và “plastic” mở về “ah”: “plahstic”. Đây là hiện tượng Canadian Shift."
+				],
+				[
+					"“Bob” và “call” giống nhau",
+					"“Bob”, “frog”, “call”, “small” và “also” dùng chung một nguyên âm hơi tròn."
+				],
+				[
+					"Nguyên âm dài đều hơn",
+					"Ở vùng thảo nguyên, “snow”, “go” và “maybe” ít trượt hơn hầu hết nước Mỹ."
+				],
+				[
+					"Thiếu dấu hiệu nổi tiếng",
+					"Đoạn văn này không có “about” hay “house”, nên âm OU được nâng cao vốn lộ người Canada không xuất hiện. Phải dựa vào các nguyên âm A."
+				]
+			]
+		],
+		"british-irish": [
+			"Âm T rõ trong “meet her”. R, âm A của “ask” và nguyên âm của “brother” phân biệt các vùng.",
+			[
+				[
+					"T vẫn là T",
+					"“meet her” giữ một âm T thật, hoặc âm tắc thanh hầu, không bao giờ là D kiểu Mỹ."
+				],
+				[
+					"O ngắn và tròn",
+					"“Bob” và “frog” có âm O ngắn và tròn, môi đẩy ra trước."
+				]
+			]
+		],
+		"scottish": [
+			"R vỗ ở mọi âm R, nguyên âm ngắn và thuần, không trượt.",
+			[
+				[
+					"R vỗ ở mọi nơi",
+					"Mọi R đều được đọc, như một cú vỗ nhanh hoặc rung ngắn, cả sau nguyên âm."
+				],
+				[
+					"Nguyên âm thuần, gọn",
+					"“snow” và “go” là “oh” đơn; “snake” và “train” là “eh” đơn. Cuối không trượt."
+				],
+				[
+					"OO dịch ra trước",
+					"“spoons”, “blue” và “scoop” được tạo rất xa phía trước, như âm “u” tiếng Pháp."
+				],
+				[
+					"Một âm A ngắn",
+					"“ask”, “plastic”, “snack” và “bags” dùng chung một âm A ngắn, mở."
+				],
+				[
+					"L tối ở mọi nơi",
+					"L dày ngay cả ở đầu âm tiết."
+				]
+			]
+		],
+		"welsh": [
+			"Ngữ điệu như hát, lên cao ở âm tiết nhấn, và nguyên âm dài, thuần.",
+			[
+				[
+					"Giọng như hát",
+					"Cao độ nhảy lên ở âm tiết nhấn và dừng lại ở đó, tạo nên đường nét như hát."
+				],
+				[
+					"Nguyên âm dài, thuần",
+					"“snow”, “go”, “snake” và “train” được giữ đều, không trượt."
+				],
+				[
+					"Phụ âm giữa từ kéo dài",
+					"Phụ âm ở giữa từ được giữ lại: “Stel-la”."
+				],
+				[
+					"Không có R sau nguyên âm, chỗ khác thì vỗ",
+					"“her” và “store” mất R; “three” và “red” có một cú vỗ nhẹ."
+				]
+			]
+		],
+		"northern-irish": [
+			"R cứng, OO tạo ở phía trước miệng, và câu khẳng định lên giọng ở cuối.",
+			[
+				[
+					"Câu khẳng định lên giọng",
+					"Câu khẳng định bình thường kết thúc bằng lên giọng, ở chỗ hầu hết các giọng khác xuống."
+				],
+				[
+					"OO rất xa phía trước",
+					"“spoons”, “blue” và “scoop” nghe gần như “spyoons”."
+				],
+				[
+					"“snake” tách làm hai",
+					"“snake”, “train” và “station” chuyển về “snee-uk”, “tree-un”."
+				],
+				[
+					"R cứng",
+					"Mọi R đều được đọc, uốn mạnh, gần với Mỹ hơn là Scotland."
+				],
+				[
+					"I ngắn bị hạ thấp",
+					"“six”, “big” và “kids” hạ về “sex”, “beg”, “keds”."
+				]
+			]
+		],
+		"english-england": [
+			"R biến mất sau nguyên âm, và “snow” bắt đầu từ âm “uh” trung tính.",
+			[
+				[
+					"Không có R sau nguyên âm",
+					"“her” là “huh”, “store” là “staw”, “brother” kết thúc bằng “-uh”."
+				],
+				[
+					"“snow” bắt đầu ở giữa",
+					"“snow”, “go” và “also” bắt đầu từ âm “uh” trung tính rồi trượt lên."
+				],
+				[
+					"T rõ hoặc bị nuốt",
+					"Âm T trong “meet her” hoặc bật rõ, hoặc thay bằng âm tắc thanh hầu."
+				]
+			]
+		],
+		"england-south": [
+			"“ask” với “ah” dài, và “brother” với “uh” mở.",
+			[
+				[
+					"“ah” dài trong “ask”",
+					"“ask” là “ahsk”, với nguyên âm của “father”."
+				],
+				[
+					"“uh” mở trong “brother”",
+					"“brother” có âm “uh” rõ và mở, khác với nguyên âm của “put”."
+				],
+				[
+					"London: T bị nuốt",
+					"Ở London và vùng quanh đó, T trong “meet her” và “at” thành âm tắc thanh hầu."
+				],
+				[
+					"London: TH thành F và V",
+					"“things” thành “fings”, “three” thành “free”, “brother” thành “bruvver”, “with” thành “wiv”."
+				],
+				[
+					"London: L thành W",
+					"L ở cuối âm tiết thành “w”: “call” thành “caw-w”, cả “small”, “will”."
+				],
+				[
+					"London: “ay” rộng",
+					"“snake”, “train” và “station” mở về “snike”, “trine”."
+				]
+			]
+		],
+		"england-north": [
+			"“ask” với âm A ngắn của “cat”, và “brother” với nguyên âm của “put”.",
+			[
+				[
+					"A ngắn trong “ask”",
+					"“ask” có âm A ngắn, dẹt của “cat”, không bao giờ là “ahsk”."
+				],
+				[
+					"“brother” giống “put”",
+					"“brother” gần với “broother”: không có âm “uh” mở riêng."
+				],
+				[
+					"Nguyên âm dài thuần",
+					"Ở Yorkshire và Lancashire, “snow” và “go” là “oh” đều, “snake” và “train” là “eh” đều."
+				],
+				[
+					"Liverpool: K và T có hơi",
+					"Ở Merseyside, K và T cuối từ rít lên: “snack” thành “snakh”, “thick” thành “thikh”."
+				],
+				[
+					"Birmingham: “five” thành “foive”",
+					"Ở West Midlands, “five” bắt đầu tròn môi, và “please” trôi về “pleyz”."
+				]
+			]
+		],
+		"irish": [
+			"R mềm ở mọi âm R, và TH đọc thành T hoặc D chạm răng.",
+			[
+				[
+					"TH thành T và D",
+					"“things” thành “tings”, “three” thành “tree”, “thick” thành “tick”, “these” thành “dese”."
+				],
+				[
+					"R mềm ở mọi nơi",
+					"Mọi R đều được đọc, êm và nhẹ."
+				],
+				[
+					"T có hơi ở cuối",
+					"T ở cuối “meet” hay “at” là tiếng rít nhẹ, gần “sh”."
+				],
+				[
+					"Nguyên âm dài thuần",
+					"“snow”, “go”, “snake” và “train” đều đặn, không trượt."
+				],
+				[
+					"L trong ở mọi nơi",
+					"L nhẹ ngay cả ở cuối: “call”, “small”, “will”."
+				],
+				[
+					"Dublin: “five” thành “foive”",
+					"Giọng địa phương Dublin làm tròn đầu “five” và cho “brother” nguyên âm của “put”."
+				]
+			]
+		],
+		"australasian": [
+			"Không có R sau nguyên âm, và “snake” mở rộng về “snike”.",
+			[
+				[
+					"“snake” mở rộng",
+					"“snake”, “maybe”, “train” và “station” bắt đầu thấp và mở: “snike”, “mybe”."
+				],
+				[
+					"“five” bắt đầu từ phía sau",
+					"“five” chuyển về “foive”."
+				],
+				[
+					"Không có R sau nguyên âm",
+					"“her” là “huh” và “store” là “staw”, như ở Anh."
+				],
+				[
+					"T thành D nhanh",
+					"“meet her” có thể nối thành “meeder”, như ở Bắc Mỹ."
+				],
+				[
+					"Cuối câu lên giọng",
+					"Câu khẳng định thường kết thúc bằng lên giọng."
+				]
+			]
+		],
+		"australian": [
+			"I ngắn căng về “ee”: “six” nghiêng về “seex”.",
+			[
+				[
+					"I ngắn căng",
+					"“six”, “thick”, “big” và “kids” căng và cao, nghiêng về “seex” và “keeds”."
+				],
+				[
+					"“ah” dài trong “ask”",
+					"“ask” là “ahsk”; “plastic” thường giữ A ngắn."
+				],
+				[
+					"A nghiêng về E",
+					"“snack” và “bags” nghiêng về “sneck” và “begs”, nhưng ít hơn New Zealand."
+				],
+				[
+					"OO dịch ra trước",
+					"“spoons”, “blue” và “scoop” bắt đầu phía trước và trượt."
+				]
+			]
+		],
+		"new-zealand": [
+			"I ngắn sụp thành “uh” và E ngắn lên thành “i”: “six red kids” thành “sux rid kuds”.",
+			[
+				[
+					"“six” thành “sux”",
+					"“six”, “thick”, “big” và “kids” rơi xuống âm “uh” trung tính: “sux”, “thuck”, “bug”, “kuds”. Úc đi theo hướng ngược lại, về “seex”."
+				],
+				[
+					"“red” thành “rid”",
+					"“red”, “fresh”, “Stella” và “Wednesday” lên về “rid”, “frish”, “Stilla”, “Widnesday”."
+				],
+				[
+					"“snack” thành “sneck”",
+					"“snack”, “bags” và “plastic” lên về “sneck”, “begs”, “plestic”."
+				]
+			]
+		],
+		"caribbean": [
+			"TH thành T và D, nguyên âm thuần, và mọi âm tiết đều đủ trọng lượng.",
+			[
+				[
+					"TH thành T và D",
+					"“these” thành “dese”, “things” thành “tings”, “three” thành “tree”, “brother” thành “brudda”."
+				],
+				[
+					"Nguyên âm thuần",
+					"“snake”, “maybe” và “train” là “eh” hoặc “ie” đều; “snow” và “go” là “oh” đều."
+				],
+				[
+					"“Bob” thành “Bab”",
+					"O ngắn không tròn môi và mở: “Bab”, “frag”."
+				],
+				[
+					"Trọng lượng đều, cao độ rộng",
+					"Âm tiết đến đều đặn, từ nhỏ không bị nén, và cao độ dao động rộng."
+				]
+			]
+		],
+		"south-african": [
+			"Không có R sau nguyên âm, “ah” sâu và lùi trong “ask”, và E ngắn nâng về “i”.",
+			[
+				[
+					"I ngắn tách đôi",
+					"“with” và “will” hạ về “wuth” và “wull”, nhưng cạnh K hay G thì I vẫn sắc: “six”, “kids”, “big”, “thick”."
+				],
+				[
+					"“ah” sâu trong “ask”",
+					"“ask” có âm “ah” dài và rất lùi, gần “awsk”."
+				],
+				[
+					"“red” nghiêng về “rid”",
+					"“red”, “fresh” và “Stella” nâng lên, còn “snack” và “bags” nghiêng về “sneck”, “begs”."
+				],
+				[
+					"“five” bị bẹt",
+					"Ở giọng nặng hơn, “five” mất phần trượt: “fahv”."
+				],
+				[
+					"Không có R sau nguyên âm",
+					"Như ở Anh; R trước nguyên âm có thể là âm vỗ."
+				]
+			]
+		],
+		"l2": [
+			"Âm thanh và nhịp điệu của tiếng mẹ đẻ được mang vào tiếng Anh.",
+			[
+				[
+					"Mọi âm tiết nặng như nhau",
+					"Hầu hết các ngôn ngữ cho mỗi âm tiết thời lượng gần bằng nhau. Hãy nghe xem “to”, “of”, “and” và “for” có được đọc đầy đủ không, chỗ mà người bản ngữ sẽ nén lại."
+				]
+			]
+		],
+		"romance": [
+			"Tây Ban Nha, Bồ Đào Nha, Pháp, Ý, Romania: năm nguyên âm rõ và âm tiết đều nhịp.",
+			[
+				[
+					"I ngắn thành “ee”",
+					"“six”, “thick”, “big” và “kids” kéo dài về “seeks”, “theek”, “beeg”, “keeds”."
+				],
+				[
+					"Không bật hơi",
+					"P, T và K bắt đầu không có luồng hơi nhỏ: “please”, “call”, “toy” nghe mềm hơn, gần B, D, G."
+				],
+				[
+					"Nhịp súng máy",
+					"Âm tiết đến đều đặn, từ nhỏ được đọc đầy đủ."
+				]
+			]
+		],
+		"spanish": [
+			"Nguyên âm trước cụm S (“eStella”), không có âm Z, và R vỗ.",
+			[
+				[
+					"“eStella”",
+					"Một âm “e” ngắn xuất hiện trước S cộng phụ âm: “eStella”, “espoons”, “esnow”, “esmall”, “estore”, “estation”."
+				],
+				[
+					"Không có Z",
+					"Z thành S rít: “please”, “these”, “peas”, “cheese” và “bags” đều kết thúc bằng “ss”."
+				],
+				[
+					"R vỗ hoặc rung",
+					"R là cú vỗ nhanh bằng đầu lưỡi, rung ở đầu từ."
+				],
+				[
+					"V nghiêng về B",
+					"“five” nghiêng về “fibe”: trong tiếng Tây Ban Nha V và B là một âm."
+				],
+				[
+					"SH và CH đổi chỗ",
+					"“she” có thể thành “chee”, và “cheese” thành “sheese”."
+				],
+				[
+					"Phụ âm cuối mờ đi",
+					"Cụm cuối bị cắt bớt: “and” thành “an”, “kids” thành “kis”."
+				]
+			]
+		],
+		"spanish-spain": [
+			"TH có sẵn ở Tây Ban Nha, S dày và xì, còn H khàn.",
+			[
+				[
+					"TH chuẩn",
+					"Tiếng Castilla có TH riêng, nên “things”, “thick” và “three” thường đúng."
+				],
+				[
+					"S dày",
+					"S được tạo bằng đầu lưỡi và nghe hơi giống “sh”."
+				],
+				[
+					"H khàn",
+					"“her” bắt đầu bằng âm khàn từ phía sau miệng."
+				]
+			]
+		],
+		"spanish-latam": [
+			"TH thành T hoặc S, và S nhẹ, đôi khi mất ở cuối từ.",
+			[
+				[
+					"TH thành T hoặc S",
+					"“things” thành “tings” hoặc “sings”, “three” thành “tree”, “these” thành “dese”."
+				],
+				[
+					"S nhẹ",
+					"S mảnh và sạch. Người vùng Caribe hay bỏ nó ở cuối từ: “peas”, “kids”, “slabs”."
+				],
+				[
+					"H mềm",
+					"“her” bắt đầu bằng hơi thở nhẹ, mềm hơn ở Tây Ban Nha."
+				]
+			]
+		],
+		"portuguese": [
+			"Thêm “ee” sau phụ âm cuối, L thành W, và nguyên âm mũi.",
+			[
+				[
+					"Thêm “ee”",
+					"Một âm “ee” nhỏ theo sau phụ âm cuối: “big” thành “biggy”, “Bob” thành “Bobby”, “frog” thành “froggy”, “snack” thành “snacky”."
+				],
+				[
+					"T và D thành CH và J",
+					"Có âm “ee” đó theo sau, T thành “ch” và D thành “j”: “meet” thành “meechy”, “red” thành “hedgy”, “plastic” thành “plaschic”."
+				],
+				[
+					"L cuối thành W",
+					"“call” thành “caw”, “small” thành “smaw”, “will” thành “wiw”."
+				],
+				[
+					"R đầu từ như H",
+					"Người Brazil đọc R ở đầu từ như H: “red” thành “hed”."
+				],
+				[
+					"Nguyên âm mũi",
+					"Nguyên âm trước N hoặc M ngân qua mũi và chính âm N mờ đi: “and”, “can”, “train”, “station”, “from”."
+				]
+			]
+		],
+		"french": [
+			"Bỏ H, TH thành Z và S, R họng, và trọng âm đẩy về âm tiết cuối.",
+			[
+				[
+					"TH thành Z và S",
+					"“these” thành “zeez”, “the” thành “ze”, “things” thành “sings”, “three” thành “sree”, “brother” thành “brozzer”."
+				],
+				[
+					"Bỏ H",
+					"“her” mất H: “’er”."
+				],
+				[
+					"R họng",
+					"R được tạo ở sâu trong họng, như súc miệng nhẹ."
+				],
+				[
+					"Trọng âm ở âm tiết cuối",
+					"“StelLA”, “plasTIC”, “WednesDAY”, “staTION”: cuối mỗi từ và cụm từ là phần nặng."
+				],
+				[
+					"I ngắn thành “ee”",
+					"“six” thành “seeks”, “big” thành “beeg”."
+				]
+			]
+		],
+		"french-france": [
+			"Pháp, Bỉ, Thụy Sĩ. Giọng Pháp như sách giáo khoa: TH thành Z và S.",
+			[
+				[
+					"Z và S thay cho TH",
+					"“the” thành “ze” và “things” thành “sings”."
+				]
+			]
+		],
+		"french-canada": [
+			"TH thành D và T thay vì Z và S, với nguyên âm mang chất Bắc Mỹ hơn.",
+			[
+				[
+					"D và T thay cho TH",
+					"Người Québec nói “dese tings” và “tree”, còn người Pháp nói “zeez sings”."
+				],
+				[
+					"T và D có tiếng xì",
+					"T và D trước “ee” thêm S hoặc Z: một chút “ts” trong “plastic”."
+				],
+				[
+					"Nguyên âm Bắc Mỹ",
+					"Nguyên âm trong “snack”, “Bob” và “call” gần với tiếng Anh Canada hơn."
+				]
+			]
+		],
+		"italian": [
+			"Thêm nguyên âm sau phụ âm cuối (“big-a”), phụ âm đôi và R rung.",
+			[
+				[
+					"Thêm “uh”",
+					"Một nguyên âm nhỏ theo sau phụ âm cuối: “big-a”, “frog-a”, “Bob-a”, “and-a”, “red-a”."
+				],
+				[
+					"Phụ âm đôi",
+					"Phụ âm ở giữa từ được giữ lại: “Stel-la”."
+				],
+				[
+					"R rung",
+					"R được rung bằng đầu lưỡi."
+				],
+				[
+					"Bỏ H",
+					"“her” thành “’er”."
+				],
+				[
+					"TH thành T và D",
+					"“things” thành “tings”, “three” thành “tree”, “these” thành “dese”."
+				],
+				[
+					"Ngữ điệu nhún nhảy",
+					"Nguyên âm nhấn được kéo dài, cao độ lên xuống trên từng âm."
+				]
+			]
+		],
+		"romanian": [
+			"Giọng Rôman giữ âm H: R rung, nguyên âm rõ, không thêm nguyên âm.",
+			[
+				[
+					"H được giữ, và mạnh",
+					"“her” có âm H rõ, hơi khàn. Người nói tiếng Pháp, Ý và Tây Ban Nha làm nó yếu đi hoặc bỏ đi."
+				],
+				[
+					"R rung",
+					"Rung chắc, cả sau nguyên âm."
+				],
+				[
+					"Kết thúc gọn",
+					"Không thêm nguyên âm sau “big” hay “frog”, điều này tách nó khỏi tiếng Ý và Bồ Đào Nha."
+				],
+				[
+					"TH thành T, D, S hoặc Z",
+					"“things” thành “tings” hoặc “sings”."
+				]
+			]
+		],
+		"germanic": [
+			"Đức, Hà Lan, Bắc Âu: nhịp gần tiếng Anh, phụ âm hữu thanh cuối từ bị cứng lại.",
+			[
+				[
+					"Cuối từ cứng lại",
+					"Phụ âm hữu thanh ở cuối mất thanh: “bags” thành “backs”, “kids” thành “kits”, “frog” thành “frock”, “Bob” thành “Bop”, “red” thành “ret”, “five” thành “fife”."
+				],
+				[
+					"A nghiêng về E",
+					"“snack” và “bags” nâng về “sneck” và “begs”."
+				],
+				[
+					"Gần nhịp bản ngữ",
+					"Trọng âm và nhịp gần tiếng Anh, nên giọng ẩn trong từng âm riêng lẻ."
+				]
+			]
+		],
+		"german": [
+			"W thành V, TH thành S và Z, và cuối từ cứng lại.",
+			[
+				[
+					"W thành V",
+					"“we will” thành “ve vill”, “with” thành “vith”, “Wednesday” thành “Vednesday”."
+				],
+				[
+					"TH thành S và Z",
+					"“things” thành “sings”, “these” thành “zeez”, “three” thành “sree”."
+				],
+				[
+					"S nghiêng về Z và SH",
+					"S trước nguyên âm rung lên: “six” thành “zix”, “also” thành “alzo”. Một số người nói “Shtella” và “shpoons”."
+				],
+				[
+					"R họng",
+					"R được tạo ở sâu trong họng và mờ đi sau nguyên âm: “her” thành “heah”."
+				]
+			]
+		],
+		"dutch": [
+			"Mềm hơn tiếng Đức: TH thành T và D, S xì, và W nằm giữa V và W.",
+			[
+				[
+					"TH thành T và D",
+					"“these things” thành “dese tings”, “three” thành “tree”. Người Đức ở đây nói S và Z."
+				],
+				[
+					"S xì",
+					"S được tạo lùi về sau và nghe hơi giống “sh”."
+				],
+				[
+					"W nằm giữa V và W",
+					"W được tạo bằng môi và răng, mềm hơn V tiếng Đức."
+				],
+				[
+					"Cuối từ cứng lại",
+					"“bags” thành “backs”, “kids” thành “kits”, “five” thành “fife”."
+				]
+			]
+		],
+		"dutch-netherlands": [
+			"R dày, giống kiểu Mỹ ở cuối từ, và nguyên âm dài có trượt.",
+			[
+				[
+					"R cuộn ở cuối",
+					"“her”, “store” và “brother” kết thúc bằng một âm R dày, nghe như kiểu Mỹ."
+				],
+				[
+					"Nguyên âm dài có trượt",
+					"“snow”, “go” và “maybe” trượt rõ."
+				],
+				[
+					"S xì nhất",
+					"Âm S giống “sh” mạnh nhất ở Hà Lan."
+				]
+			]
+		],
+		"dutch-belgium": [
+			"R vỗ bằng đầu lưỡi, nguyên âm thuần hơn và S sạch hơn.",
+			[
+				[
+					"R vỗ",
+					"R là cú vỗ hoặc rung ngắn của đầu lưỡi."
+				],
+				[
+					"Nguyên âm dài đều hơn",
+					"“snow”, “go” và “maybe” được giữ với rất ít trượt."
+				],
+				[
+					"Cách nói mềm hơn",
+					"Nhìn chung nhẹ nhàng hơn, với âm S sạch hơn ở Hà Lan."
+				]
+			]
+		],
+		"scandinavian": [
+			"Thụy Điển, Na Uy, Đan Mạch: cao độ như hát, không có Z, và CH thành SH.",
+			[
+				[
+					"Cao độ như hát",
+					"Cao độ nhún lên xuống trên mỗi từ nhấn, nhất là trong tiếng Thụy Điển và Na Uy."
+				],
+				[
+					"Không có Z",
+					"“please”, “these”, “peas” và “cheese” kết thúc bằng âm S rít."
+				],
+				[
+					"CH thành SH",
+					"“cheese” nghiêng về “sheese”."
+				],
+				[
+					"W nghiêng về V",
+					"“we”, “will” và “Wednesday” có thể bắt đầu bằng V."
+				],
+				[
+					"TH thành T và D",
+					"“things” thành “tings”, “these” thành “dese”."
+				]
+			]
+		],
+		"slavic": [
+			"Tiếng Nga, Ba Lan và các láng giềng: R rung, W thành V và cuối từ cứng lại.",
+			[
+				[
+					"W thành V",
+					"“we will” thành “ve vill”, “with” thành “vit”."
+				],
+				[
+					"R rung",
+					"R là âm vỗ hoặc rung, và được đọc sau nguyên âm."
+				],
+				[
+					"I ngắn thành “ee”",
+					"“six” thành “seeks”, “big” thành “beeg”; và “snack” nâng lên “snek”."
+				],
+				[
+					"Cuối từ cứng lại",
+					"“bags” thành “backs”, “frog” thành “frock”, “Bob” thành “Bop”."
+				]
+			]
+		],
+		"russian": [
+			"H thành “kh” khàn, phụ âm mềm trước “ee”, và L nặng, tối.",
+			[
+				[
+					"H thành “kh”",
+					"“her” bắt đầu bằng âm khàn từ phía sau miệng: “kher”."
+				],
+				[
+					"Chen vào một âm “y”",
+					"Phụ âm mềm đi trước “ee”: “need” thành “nyeed”, “meet” thành “myeet”, “peas” thành “pyeez”."
+				],
+				[
+					"L nặng, tối",
+					"L dày và tối ở mọi nơi: “please”, “blue”, “plastic”."
+				],
+				[
+					"NG kết thúc bằng K",
+					"“things” thành “sinks”, “bring” thành “brink”."
+				],
+				[
+					"TH thành S và Z, hoặc T và D",
+					"“things” thành “sings”, “these” thành “zeez”."
+				],
+				[
+					"Ngữ điệu nặng và đi xuống",
+					"Trọng âm mạnh, sau mỗi trọng âm cao độ rơi dốc."
+				]
+			]
+		],
+		"ukrainian": [
+			"Gần tiếng Nga, nhưng có âm H thật có hơi và tổng thể mềm hơn.",
+			[
+				[
+					"H thật",
+					"“her” có âm H mềm, hữu thanh, không phải “kh” của tiếng Nga."
+				],
+				[
+					"V cuối nghiêng về W",
+					"V ở cuối mềm đi thành W: “five” thành “fi-w”."
+				],
+				[
+					"Nguyên âm không nhấn đầy đặn hơn",
+					"Nguyên âm không nhấn giữ màu sắc thay vì bị nhòe."
+				]
+			]
+		],
+		"polish": [
+			"Trọng âm ở âm tiết áp chót, L trong, và NG kết thúc bằng K hoặc G.",
+			[
+				[
+					"NG kết thúc bằng K hoặc G",
+					"“bring” thành “brink”, “things” thành “tinks”."
+				],
+				[
+					"L trong",
+					"L nhẹ, không có độ tối nặng nề của tiếng Nga."
+				],
+				[
+					"TH thành T, D hoặc F",
+					"“things” thành “tings” hoặc “fings”, “these” thành “dese”."
+				],
+				[
+					"I ngắn đục",
+					"Sau phụ âm cứng, I ngắn thành âm đục và ở giữa: “six”, “with”."
+				],
+				[
+					"Trọng âm cố định ở áp chót",
+					"Trọng âm rơi vào âm tiết áp chót, tạo nhịp đều."
+				]
+			]
+		],
+		"czech-slovak": [
+			"Trọng âm luôn ở âm tiết đầu, và có âm H thật.",
+			[
+				[
+					"Trọng âm ở âm tiết đầu",
+					"Mọi từ đều nhấn ở âm tiết đầu, nguyên âm dài và ngắn khác nhau rõ."
+				],
+				[
+					"H thật",
+					"“her” có âm H hữu thanh, không phải “kh”."
+				],
+				[
+					"Cuối từ cứng lại",
+					"“bags” thành “backs”, “kids” thành “kits”."
+				]
+			]
+		],
+		"bulgarian": [
+			"Nhẹ hơn tiếng Nga, với nguyên âm “uh” mạnh và nguyên âm không nhấn bị nhòe.",
+			[
+				[
+					"“uh” mạnh",
+					"Nguyên âm trung tính đầy và tối, các nguyên âm không nhấn nhòe về phía nó."
+				],
+				[
+					"Cuối từ cứng lại",
+					"“bags” thành “backs”, “frog” thành “frock”."
+				],
+				[
+					"Ít mềm hóa",
+					"Phụ âm vẫn cứng trước “ee”: không có “nyeed”."
+				]
+			]
+		],
+		"macedonian": [
+			"Nguyên âm rõ, không rút gọn, trọng âm kéo về đầu từ.",
+			[
+				[
+					"Trọng âm kéo về trước",
+					"Ở từ dài, trọng âm rơi sớm, vào âm tiết thứ ba từ cuối."
+				],
+				[
+					"Nguyên âm rõ",
+					"Năm nguyên âm sạch, mỗi âm đọc đầy đủ, không nhòe."
+				],
+				[
+					"Cuối từ cứng lại",
+					"“bags” thành “backs”, “kids” thành “kits”."
+				]
+			]
+		],
+		"serbo-croatian": [
+			"Giọng Slav giữ phụ âm cuối hữu thanh, với cao độ du dương.",
+			[
+				[
+					"Cuối từ giữ hữu thanh",
+					"“bags”, “kids” và “frog” giữ phụ âm cuối hữu thanh. Người nói tiếng Nga, Ba Lan và Bulgaria làm chúng cứng lại."
+				],
+				[
+					"Cao độ du dương",
+					"Cao độ lên hoặc xuống ở mỗi âm tiết nhấn."
+				],
+				[
+					"Năm nguyên âm rõ",
+					"Nguyên âm không nhấn không bị nhòe."
+				]
+			]
+		],
+		"middle-eastern": [
+			"Ả Rập, Ba Tư, Thổ Nhĩ Kỳ, Do Thái: R rung hoặc R họng, và nguyên âm chen vào cụm phụ âm.",
+			[
+				[
+					"Cụm phụ âm bị tách",
+					"Một nguyên âm chen vào trước hoặc giữa một nhóm phụ âm: “Stella”, “spoons”, “plastic”, “three”."
+				],
+				[
+					"R mạnh",
+					"R là âm vỗ, rung hoặc tạo ở họng, và được đọc ở mọi nơi."
+				]
+			]
+		],
+		"arabic": [
+			"P thành B, V thành F, R rung, và I với E ngắn đổi chỗ cho nhau.",
+			[
+				[
+					"P thành B",
+					"“please” thành “blease”, “peas” thành “beas”, “plastic” thành “blastic”, “scoop” thành “scoob”."
+				],
+				[
+					"V thành F",
+					"“five” thành “fife”."
+				],
+				[
+					"I và E đổi chỗ",
+					"“six” nghiêng về “sex”, “big” về “beg”, “red” về “rid”."
+				],
+				[
+					"Nguyên âm chen trong cụm",
+					"“spoons” thành “sipoons”, “plastic” thành “bilastic”, “three” thành “thiree”."
+				],
+				[
+					"R rung, luôn được đọc",
+					"Vỗ hoặc rung chắc, cả sau nguyên âm."
+				],
+				[
+					"G cứng sau NG",
+					"“things” thành “thing-gz”, “bring” thành “bring-g”."
+				]
+			]
+		],
+		"arabic-gulf": [
+			"TH được giữ nguyên, và P thành B rõ nhất.",
+			[
+				[
+					"TH chuẩn",
+					"Các phương ngữ vùng Vịnh có TH, nên “these”, “things” và “three” thường đúng."
+				],
+				[
+					"P thành B rất rõ",
+					"“blease”, “blastic”, “sboons”."
+				],
+				[
+					"Nhịp nặng, chậm rãi",
+					"Phụ âm sâu, nhấn mạnh và tốc độ khoan thai."
+				]
+			]
+		],
+		"arabic-levant": [
+			"Giọng nhẹ hơn, du dương hơn. Người thành thị đổi TH thành S và Z.",
+			[
+				[
+					"TH thành S và Z",
+					"Ở Beirut, Damascus và Amman, “things” là “sings” và “these” là “zeez”. Người Iraq thường giữ TH."
+				],
+				[
+					"P ít là vấn đề hơn",
+					"Tiếng Ả Rập Iraq có P, nên “please” và “peas” thường đúng."
+				],
+				[
+					"Ngữ điệu nhẹ hơn",
+					"Phụ âm mềm hơn và đường nét có tính nhạc hơn vùng Vịnh."
+				]
+			]
+		],
+		"arabic-north-africa": [
+			"Người Ai Cập nói S và Z thay cho TH; người Maroc cắt ngắn nguyên âm và xử lý cụm phụ âm dễ dàng.",
+			[
+				[
+					"Ai Cập: TH thành S và Z",
+					"“things” thành “sings”, “these” thành “zeez”, “three” thành “sree”."
+				],
+				[
+					"Maroc: cụm phụ âm gọn",
+					"Tiếng Ả Rập Maroc đầy cụm phụ âm, nên “spoons” và “plastic” không thêm nguyên âm, và nguyên âm ngắn bị cắt."
+				],
+				[
+					"Maroc: đôi khi R kiểu Pháp",
+					"Học bằng tiếng Pháp có thể mang lại R họng và trọng âm ở âm tiết cuối."
+				]
+			]
+		],
+		"persian": [
+			"Nguyên âm trước cụm S như tiếng Tây Ban Nha, W thành V, và P với V chuẩn, khác tiếng Ả Rập.",
+			[
+				[
+					"“eStella”, “pelastic”",
+					"Một âm “e” trước cụm S (“espoons”, “estore”) và chen vào các cụm khác: “pelastic”, “bolu”, “teree”, “terain”."
+				],
+				[
+					"W thành V",
+					"“we will” thành “ve vill”, “Wednesday” thành “Vednesday”."
+				],
+				[
+					"P và V không sao",
+					"“please” và “five” ra đúng. Người nói tiếng Ả Rập sẽ nói “blease” và “fife”."
+				],
+				[
+					"“aw” tròn",
+					"“call”, “small” và “also”, và thường cả “Bob” và “frog”, có nguyên âm sâu và tròn."
+				],
+				[
+					"TH thành T và D",
+					"“things” thành “tings”, “these” thành “dese”."
+				],
+				[
+					"Trọng âm ở âm tiết cuối",
+					"Đường nét nhẹ nhàng, lên dần về cuối mỗi cụm từ."
+				]
+			]
+		],
+		"turkish": [
+			"Nguyên âm chen vào mọi cụm phụ âm (“sipoons”), W thành V, và cuối từ cứng lại.",
+			[
+				[
+					"Nguyên âm chen giữa cụm",
+					"“spoons” thành “sipoons”, “snow” thành “sinow”, “Stella” thành “Sitella”, “plastic” thành “pilastic”, “train” thành “tiren”. Tiếng Tây Ban Nha và Ba Tư thì đặt nguyên âm ở trước."
+				],
+				[
+					"W thành V",
+					"“we will” thành “ve vill”."
+				],
+				[
+					"Cuối từ cứng lại",
+					"“Bob” thành “Bop”, “bags” thành “backs”, “red” thành “ret”."
+				],
+				[
+					"R thì thầm ở cuối",
+					"R là âm vỗ, và ở cuối từ thành tiếng xì có hơi."
+				],
+				[
+					"Phẳng và đều",
+					"Cao độ đều, với trọng âm nhẹ ở âm tiết cuối."
+				]
+			]
+		],
+		"hebrew": [
+			"R họng như tiếng Pháp, năm nguyên âm đơn giản và cách nói thẳng, đi xuống.",
+			[
+				[
+					"R họng",
+					"R được tạo ở sâu trong họng, và cũng được đọc sau nguyên âm."
+				],
+				[
+					"Năm nguyên âm đơn giản",
+					"“six” thành “seeks”, “snack” thành “snek”."
+				],
+				[
+					"H yếu",
+					"“her” có âm H yếu hoặc không có."
+				],
+				[
+					"TH thành T và D, hoặc S và Z",
+					"“these things” thành “dese tings” hoặc “zeez sings”."
+				],
+				[
+					"Thẳng và đi xuống",
+					"Trọng âm muộn trong từ và đường nét phẳng rơi xuống ở cuối."
+				]
+			]
+		],
+		"kurdish": [
+			"Gần tiếng Ba Tư, nhưng có âm W riêng.",
+			[
+				[
+					"W chuẩn",
+					"“we will” giữ âm W. Người nói tiếng Ba Tư và Thổ Nhĩ Kỳ nói V."
+				],
+				[
+					"R rung",
+					"Rung chắc."
+				],
+				[
+					"Nguyên âm trong cụm",
+					"“spoons” và “plastic” thêm một nguyên âm."
+				]
+			]
+		],
+		"south-asian": [
+			"Ấn Độ, Pakistan, Bangladesh, Nepal: T và D với lưỡi cong ra sau, và V với W là một âm.",
+			[
+				[
+					"T và D uốn lưỡi",
+					"T và D được tạo bằng đầu lưỡi cong ngược lên vòm miệng, cho âm rỗng và cứng. Đây là dấu hiệu đặc trưng."
+				],
+				[
+					"V và W là một âm",
+					"“five”, “we”, “will” và “Wednesday” dùng chung một âm nằm giữa V và W."
+				],
+				[
+					"TH chạm răng",
+					"“things” và “three” bắt đầu bằng âm T bật hơi chạm răng; “these” và “brother” bằng D."
+				],
+				[
+					"Nguyên âm dài, thuần",
+					"“snake”, “maybe” và “train” là “eh” đều; “snow”, “go” và “also” là “oh” đều."
+				],
+				[
+					"R vỗ, luôn được đọc",
+					"R là cú vỗ nhẹ và được đọc sau nguyên âm."
+				],
+				[
+					"Giọng như hát, lên cao",
+					"Âm tiết đều, cao độ lên ở từ nhấn."
+				]
+			]
+		],
+		"hindi-urdu": [
+			"Âm Nam Á tiêu biểu, thường có nguyên âm trước cụm S.",
+			[
+				[
+					"“iStella”",
+					"Một âm “i” ngắn trước S cộng phụ âm: “ispoons”, “ismall”, “istore”, “istation”."
+				],
+				[
+					"Z nghiêng về J",
+					"Một số người nói tiếng Hindi nói “pleaj” và “cheej”. Người nói tiếng Urdu giữ Z."
+				],
+				[
+					"A nghiêng về E",
+					"“snack” và “bags” nâng về “snek” và “begs”."
+				]
+			]
+		],
+		"bengali": [
+			"S nghiêng về SH, F và V thành P và B bật hơi, nguyên âm tròn hơn.",
+			[
+				[
+					"S thành SH",
+					"“six” thành “shix”, “Stella” thành “Shtella”, “small” thành “shmall”, “also” thành “olsho”."
+				],
+				[
+					"F và V thành PH và BH",
+					"“five” thành “phibe”, “fresh” thành “phresh”, “frog” thành “phrog”."
+				],
+				[
+					"Z thành J",
+					"“please” thành “pleej”, “cheese” thành “cheej”, “these” thành “deej”."
+				],
+				[
+					"Nguyên âm tròn hơn",
+					"A ngắn tròn lại về “aw”, nguyên âm dài và ngắn nghe giống nhau: “six” và “seeks”."
+				],
+				[
+					"T và D mềm hơn",
+					"Ít uốn lưỡi hơn tiếng Hindi."
+				]
+			]
+		],
+		"nepali": [
+			"SH bẹt thành S, F và V thành PH và B, ngữ điệu bằng phẳng.",
+			[
+				[
+					"SH thành S",
+					"“she” thành “see”, “fresh” thành “fres”, “station” thành “stesan”."
+				],
+				[
+					"F và V thành PH và B",
+					"“five” thành “phibe”."
+				],
+				[
+					"Z thành J",
+					"“please” thành “pleej”."
+				],
+				[
+					"Ngữ điệu bằng phẳng",
+					"Đều và phẳng, ít lên giọng hơn tiếng Hindi."
+				]
+			]
+		],
+		"punjabi": [
+			"Cao độ nhún nhảy từ một ngôn ngữ có thanh điệu, và “sa-” trước cụm S.",
+			[
+				[
+					"Cao độ nhún nhảy",
+					"Tiếng Punjab có thanh điệu: cao độ hạ và vọt lên mạnh ở âm tiết nhấn."
+				],
+				[
+					"“sa-poons”",
+					"Nguyên âm thêm vào đứng sau S: “sapoons”, “satore”. Người nói tiếng Hindi đặt nó ở trước: “ispoons”."
+				],
+				[
+					"Phụ âm nặng",
+					"T và D uốn lưỡi mạnh, phụ âm giữ lâu."
+				]
+			]
+		],
+		"gujarati": [
+			"Giọng có hơi, Z nghiêng về J, và F thành P bật hơi.",
+			[
+				[
+					"Z thành J",
+					"“please” thành “pleej”, “cheese” thành “cheej”."
+				],
+				[
+					"F thành PH",
+					"“five” thành “phive”, “fresh” thành “phresh”."
+				],
+				[
+					"Giọng có hơi",
+					"Âm sắc mềm, như thì thầm trên nhiều nguyên âm."
+				]
+			]
+		],
+		"dravidian": [
+			"Tamil, Telugu, Malayalam, Kannada: cả L và N cũng uốn lưỡi, nhịp nhanh và đều.",
+			[
+				[
+					"L và N uốn lưỡi",
+					"L và N cũng được tạo với lưỡi cong ngược."
+				],
+				[
+					"Thêm “u”",
+					"Một âm “u” ngắn theo sau phụ âm cuối: “and-u”, “big-u”, “Bob-u”."
+				],
+				[
+					"Chen vào “y” hoặc “w”",
+					"Từ bắt đầu bằng nguyên âm có thể thêm âm lướt: “ask” và “and” với chút “y”, “also” với chút “w”."
+				],
+				[
+					"Nhanh và đều",
+					"Âm tiết nhanh, ngắt quãng, dài như nhau."
+				]
+			]
+		],
+		"pashto": [
+			"Afghanistan và tây bắc Pakistan: F thành P, với T và D uốn lưỡi.",
+			[
+				[
+					"F thành P",
+					"“five” thành “pive”, “fresh” thành “presh”, “frog” thành “prog”."
+				],
+				[
+					"T và D uốn lưỡi",
+					"T và D được tạo bằng đầu lưỡi cong ngược, như tiếng Hindi."
+				],
+				[
+					"TH thành T và D",
+					"“things” thành “tings”."
+				]
+			]
+		],
+		"east-asian": [
+			"Trung, Nhật, Hàn: từng âm tiết nói riêng. L và R giúp phân biệt ba giọng.",
+			[
+				[
+					"Từng âm tiết một",
+					"Mỗi âm tiết dài gần như nhau và có cao độ riêng, các từ không nối vào nhau."
+				],
+				[
+					"L và R",
+					"Mỗi ngôn ngữ xử lý L và R khác nhau, nên hãy so sánh “Stella”, “red”, “bring” và “call”."
+				],
+				[
+					"Cuối từ yếu",
+					"Phụ âm cuối từ bị bỏ, bị cắt hoặc thêm nguyên âm."
+				]
+			]
+		],
+		"chinese": [
+			"Âm tiết có thanh điệu, ngắt quãng, mất phụ âm cuối và TH thành S.",
+			[
+				[
+					"Mất phụ âm cuối",
+					"Phụ âm cuối biến mất hoặc yếu đi: “big” thành “bi”, “frog” thành “fro”, “need” thành “nee”, “and” thành “an”."
+				],
+				[
+					"TH thành S và Z",
+					"“things” thành “sings”, “thick” thành “sick”, “three” thành “sree”, “these” thành “zeez”."
+				],
+				[
+					"L cuối thành “o”",
+					"“call” thành “caw”, “small” thành “smaw”, “will” thành “wiw”."
+				],
+				[
+					"Mỗi âm tiết một thanh",
+					"Mỗi âm tiết mang cao độ riêng, tạo đường nét ngắt quãng như bậc thang."
+				]
+			]
+		],
+		"mandarin": [
+			"Mất phụ âm cuối, TH thành S, V thành W, và ở miền bắc R uốn mạnh.",
+			[
+				[
+					"V thành W",
+					"“five” kết thúc bằng W hoặc không có gì: “fi-w”."
+				],
+				[
+					"R uốn sau nguyên âm",
+					"Người miền bắc có âm R riêng, nên “her”, “store” và “brother” uốn mạnh."
+				],
+				[
+					"N và NG đổi chỗ",
+					"“things” thành “thins”, “bring” thành “brin”."
+				],
+				[
+					"N và L đổi chỗ",
+					"Người miền nam và miền trung nói “need” thành “leed” và “snow” thành “slow”."
+				],
+				[
+					"A nghiêng về E",
+					"“snack” thành “snek”, “bags” thành “begs”."
+				]
+			]
+		],
+		"mandarin-mainland": [
+			"R uốn lưỡi, và SH, CH, S rõ ràng.",
+			[
+				[
+					"R uốn lưỡi",
+					"“her”, “store” và “brother” kết thúc bằng âm R nặng, nhất là ở Bắc Kinh và miền bắc."
+				],
+				[
+					"SH và S tách bạch",
+					"“she” và “fresh” có SH rõ; “six” và “snow” có S rõ."
+				]
+			]
+		],
+		"mandarin-taiwan": [
+			"Không uốn R, SH bẹt thành S, và đường nét nhẹ nhàng, mềm mại hơn.",
+			[
+				[
+					"Không có R sau nguyên âm",
+					"“her”, “store” và “brother” kết thúc không có R."
+				],
+				[
+					"SH thành S",
+					"“she” thành “see”, “fresh” thành “fres”, “station” thành “stasion”."
+				],
+				[
+					"F nghiêng về HW",
+					"Người nói tiếng Đài (Mân Nam) ở nhà có thể nói “five” thành “hwive”."
+				],
+				[
+					"Ngữ điệu mềm hơn",
+					"Nhẹ nhàng và êm hơn miền bắc đại lục."
+				]
+			]
+		],
+		"cantonese": [
+			"Cuối từ bị cắt ngắn, R thành L hoặc W, N thành L, và nguyên âm kiểu Anh.",
+			[
+				[
+					"Cuối từ bị cắt",
+					"P, T hoặc K cuối bị chặn mà không bật ra: “thick”, “snack”, “big”, “meet” và “red” dừng đột ngột."
+				],
+				[
+					"R thành L hoặc W",
+					"“red” thành “wed”, “bring” thành “bling”, “fresh” thành “flesh”, “frog” thành “fog”, “train” thành “chain”."
+				],
+				[
+					"N thành L",
+					"“need” thành “leed”, “snow” thành “slow”, “snake” thành “slake”."
+				],
+				[
+					"TH thành F và D",
+					"“things” thành “fings”, “three” thành “free”, “thick” thành “fick”."
+				],
+				[
+					"Z thành S, SH thành S",
+					"“please” và “cheese” kết thúc bằng S; “she” thành “see”."
+				],
+				[
+					"Không có R sau nguyên âm",
+					"Tiếng Anh Hồng Kông theo tiếng Anh Anh: “her” và “store” không có R, và “ask” là “ahsk”."
+				]
+			]
+		],
+		"japanese": [
+			"L và R gộp thành một âm vỗ, nguyên âm sau mỗi phụ âm, và đường nét phẳng, đều.",
+			[
+				[
+					"L và R là một âm vỗ",
+					"“Stella” thành “Sutera”, “please” thành “purizu”, “blue” thành “buru”, “call” thành “koru”."
+				],
+				[
+					"Nguyên âm sau mỗi phụ âm",
+					"“snack” thành “su-na-kku”, “big” thành “bi-ggu”, “frog” thành “fu-ro-ggu”, “and” thành “an-do”."
+				],
+				[
+					"TH thành S và Z",
+					"“things” thành “sings”, “thick” thành “sick”, “these” thành “zeez”, “brother” thành “buraza”."
+				],
+				[
+					"V thành B, F thì thổi",
+					"“five” thành “faibu”, với âm F mềm thổi qua hai môi."
+				],
+				[
+					"“si” thành “shi”",
+					"“six” thành “shikkusu”."
+				],
+				[
+					"Phẳng và đều",
+					"Nhịp đều nhau, bậc cao độ nhỏ và gần như không có trọng âm."
+				]
+			]
+		],
+		"korean": [
+			"F thành P, V thành B, Z thành J, và B đầu từ cứng thành P.",
+			[
+				[
+					"F thành P, V thành B",
+					"“five” thành “pibe”, “fresh” thành “presh”, “frog” thành “prog”, “for” thành “por”."
+				],
+				[
+					"Z thành J",
+					"“please” thành “pleej”, “cheese” thành “cheej”, “these” thành “deej”."
+				],
+				[
+					"B cứng thành P",
+					"B, D và G đầu từ mất thanh: “Bob” nghiêng về “Pop”, “big” về “pig”, “bags” về “pags”."
+				],
+				[
+					"Thêm “uh”",
+					"Một âm “uh” ngắn theo sau một số âm cuối: “cheese-uh”, “snake-uh”, “fresh-ee”."
+				],
+				[
+					"L cuối rõ",
+					"L ở cuối mạnh và trong: “call”, “small”, “will”. Giữa hai nguyên âm, L và R gộp thành một âm vỗ."
+				],
+				[
+					"Phẳng, âm tiết cuối kéo dài",
+					"Âm tiết đều, cuối mỗi cụm từ có lên hoặc xuống kéo dài."
+				]
+			]
+		],
+		"mongolian": [
+			"R rung, L có hơi và rít, và trọng âm ở âm tiết đầu.",
+			[
+				[
+					"L rít",
+					"L được tạo với hơi thoát qua hai bên lưỡi, gần “hl” hoặc “shl”."
+				],
+				[
+					"R rung",
+					"Rung chắc, đọc cả sau nguyên âm."
+				],
+				[
+					"Trọng âm ở âm tiết đầu",
+					"Nhấn ở âm tiết đầu, các nguyên âm sau bị cắt ngắn."
+				]
+			]
+		],
+		"southeast-asian": [
+			"Việt, Thái, Philippines, Indonesia: cuối từ bị mất và mọi âm tiết đều ngắn.",
+			[
+				[
+					"Cuối từ bị mất",
+					"Phụ âm cuối, nhất là cụm cuối, bị bỏ hoặc cắt ngắn: “six” thành “sik”, “kids” thành “kit”, “things” thành “ting”."
+				],
+				[
+					"TH thành T và D",
+					"“things” thành “tings”, “these” thành “dese”, “three” thành “tree”."
+				],
+				[
+					"Âm tiết ngắn, tách rời",
+					"Mỗi âm tiết ngắn và đứng riêng."
+				]
+			]
+		],
+		"vietnamese": [
+			"Cuối từ biến mất, L cuối thành N, và mỗi âm tiết có thanh riêng.",
+			[
+				[
+					"Cuối từ biến mất",
+					"“six” thành “sik”, “five” thành “fi”, “please” thành “plea”, “kids” thành “kit”, “snake” thành “sney”."
+				],
+				[
+					"L cuối thành N",
+					"“call” thành “cawn”, “small” thành “smawn”, “will” thành “win”."
+				],
+				[
+					"P đầu từ nghiêng về B",
+					"Tiếng Việt không có P ở đầu từ: “please” thành “blease”, “peas” thành “bea”."
+				],
+				[
+					"TR thành CH",
+					"“train” thành “chain”, “three” thành “chee”."
+				],
+				[
+					"Mỗi âm tiết một thanh",
+					"Âm tiết ngắn, gọn, mỗi âm có cao độ riêng, và không nối giữa các từ."
+				]
+			]
+		],
+		"thai": [
+			"R thành L, cuối từ rút gọn còn P, T, K hoặc N, “sa-” trước cụm S, và trọng âm ở âm tiết cuối.",
+			[
+				[
+					"R thành L, hoặc mất",
+					"“red” thành “led”, “bring” thành “bing”, “fresh” thành “fet”, “three” thành “tee”, “frog” thành “fog”, “blue” thành “boo”."
+				],
+				[
+					"Cuối từ rút gọn",
+					"Chỉ vài âm có thể kết thúc một từ tiếng Thái: “call” thành “cawn”, “fresh” thành “fret”, “cheese” thành “cheet”, “bags” thành “bak”."
+				],
+				[
+					"“sa-poon”",
+					"Một nguyên âm sau S: “sa-poon”, “sa-now”, “sa-tella”, “sa-nack”, “sa-mall”."
+				],
+				[
+					"SH thành CH",
+					"“she” thành “chee”, “station” thành “stay-chan”."
+				],
+				[
+					"Trọng âm ở âm tiết cuối",
+					"Âm tiết cuối của mỗi từ dài và mang lên hoặc xuống: “Stel-LA”, “plas-TIC”."
+				]
+			]
+		],
+		"filipino": [
+			"R kiểu Mỹ nhưng vỗ; F thành P, V thành B, và nguyên âm “ah” mở.",
+			[
+				[
+					"F thành P, V thành B",
+					"“five” thành “pibe”, “fresh” thành “presh”, “frog” thành “prog”. Người trẻ thường tránh điều này."
+				],
+				[
+					"R vỗ, luôn được đọc",
+					"R được đọc ở mọi nơi như tiếng Anh Mỹ, nhưng bằng cú vỗ hoặc rung ngắn."
+				],
+				[
+					"“ah” mở",
+					"“snack”, “bags”, “plastic” và “ask” có âm “ah” rộng: “snahk”, “bahgs”."
+				],
+				[
+					"TH thành T và D",
+					"“things” thành “tings”, “these” thành “dese”, “brother” thành “brader”."
+				],
+				[
+					"Z thành S",
+					"“please” thành “pleass”, “cheese” thành “chiss”."
+				],
+				[
+					"Gọn và đều",
+					"Âm tiết sạch, đều nhịp, không bật hơi ở P, T và K."
+				]
+			]
+		],
+		"indonesian-malay": [
+			"Âm tắc cuối bị chặn ở họng, F và V nghiêng về P, và R rung.",
+			[
+				[
+					"Cuối từ chặn ở họng",
+					"P, T, K, B, D hoặc G cuối thành âm tắc thanh hầu: “big”, “snack”, “frog”, “Bob”, “red”."
+				],
+				[
+					"F và V nghiêng về P",
+					"“five” thành “pife” hoặc “faif”."
+				],
+				[
+					"R rung",
+					"Người Indonesia rung mọi âm R. Người Malaysia thường theo tiếng Anh Anh và bỏ nó sau nguyên âm."
+				],
+				[
+					"SH thành S, Z thành S hoặc J",
+					"“she” thành “see”, “please” thành “pleass”."
+				],
+				[
+					"Đều, âm tiết cuối kéo dài",
+					"Trọng âm phẳng và âm tiết cuối được kéo dài."
+				]
+			]
+		],
+		"african": [
+			"Tây Phi và Đông Phi: ít nguyên âm thuần, TH thành T và D, và mọi âm tiết đủ trọng lượng.",
+			[
+				[
+					"Ít nguyên âm thuần",
+					"“her” thành “heh” hoặc “ha”, “brother” thành “broda”, “snake” với “eh” đều, “snow” với “oh” đều."
+				],
+				[
+					"TH thành T và D",
+					"“things” thành “tings”, “these” thành “dese”, “three” thành “tree”."
+				],
+				[
+					"Đủ trọng lượng từ đầu đến cuối",
+					"Không âm tiết nào bị nén, và cao độ di chuyển theo bậc như một ngôn ngữ có thanh điệu."
+				]
+			]
+		],
+		"west-african": [
+			"Nigeria, Ghana, Sierra Leone: không có R sau nguyên âm, nguyên âm “ah” mở và cao độ bậc thang mang tính thanh điệu.",
+			[
+				[
+					"Không có R sau nguyên âm",
+					"“store” thành “sto”, “for” thành “fo”, “brother” thành “broda”."
+				],
+				[
+					"“ah” mở",
+					"“snack”, “bags”, “ask” và “plastic” đều có âm “ah” rộng, và “six” nghe như “seeks”."
+				],
+				[
+					"Cụm cuối bị cắt",
+					"“kids” thành “kid”, “things” thành “ting”, “slabs” thành “slab”."
+				],
+				[
+					"Cao độ bậc thang, như thanh điệu",
+					"Âm cao và âm thấp xen kẽ từ âm tiết này sang âm tiết khác."
+				]
+			]
+		],
+		"ethiopian-eritrean": [
+			"Amhara và Tigrinya: R rung, nguyên âm chen vào cụm, và phụ âm đôi.",
+			[
+				[
+					"R rung, luôn được đọc",
+					"Rung rõ, cả sau nguyên âm. Người Tây Phi và Đông Phi thường bỏ âm R này."
+				],
+				[
+					"Nguyên âm trong cụm",
+					"“spoons” thành “sipoons” hoặc “ispoons”, “plastic” thành “pilastic”, “three” thành “tiree”."
+				],
+				[
+					"TH thành S và Z, hoặc T và D",
+					"“these” thành “zeez”, “things” thành “sings”."
+				],
+				[
+					"Phụ âm sắc, bật mạnh",
+					"P, T và K có thể bật ra cứng, và phụ âm giữa từ được giữ lâu."
+				]
+			]
+		],
+		"east-african": [
+			"Kenya, Uganda, Tanzania: năm nguyên âm thuần, L và R đổi chỗ, và nhịp bình thản, đều đặn.",
+			[
+				[
+					"Năm nguyên âm thuần",
+					"“her” thành “ha”, “brother” thành “bratha”, “six” thành “seeks”, “call” thành “col”."
+				],
+				[
+					"L và R đổi chỗ",
+					"Người nói tiếng Kikuyu và các ngôn ngữ Bantu khác có thể nói “red” thành “led”, “please” thành “prease”, “frog” thành “flog”."
+				],
+				[
+					"Thêm nguyên âm",
+					"Một nguyên âm nhỏ sau phụ âm cuối: “big-i”, “and-i”."
+				],
+				[
+					"SH và S đổi chỗ",
+					"“she” thành “see”, “fresh” thành “fres”, hoặc “cheese” thành “sheese”."
+				],
+				[
+					"Bình thản và đều",
+					"Nhịp khoan thai, trọng âm ở âm tiết áp chót."
+				]
+			]
+		]
+	},
+	"tips": {
+		"australian|new-zealand": "Nghe “six” và “kids”. “seex” căng là Úc; “sux” và “kuds” là New Zealand. Rồi đến “red”: “rid” là New Zealand.",
+		"american|canadian": "Hãy để ý âm A. “plastic” và “ask” của người Canada mở về “ah”, và “bags” nâng lên “baygs”. Đoạn văn này không có “about”, nên bạn chỉ có các nguyên âm.",
+		"north-american|irish": "Cả hai đều đọc mọi R. “things” và “three” của người Ireland bắt đầu bằng T chạm răng, còn “snow” và “snake” không trượt.",
+		"north-american|scottish": "Cả hai đều đọc mọi R, nhưng R Scotland là âm vỗ hoặc rung, và “snow” với “go” là “oh” gọn.",
+		"english-england|australian": "Cả hai đều không có R sau nguyên âm. “snake” của Úc mở thành “snike” và “five” thành “foive”, và câu khẳng định lên giọng ở cuối.",
+		"scottish|irish": "R Scotland vỗ và cứng, nguyên âm ngắn gọn. R Ireland êm, và TH thành T: “tings”, “tree”.",
+		"scottish|northern-irish": "Câu khẳng định Bắc Ireland lên giọng ở cuối, và R uốn chứ không vỗ. “snake” tách thành “snee-uk”.",
+		"irish|northern-irish": "Bắc Ireland lên giọng ở cuối câu khẳng định và giữ TH thật. Ở Cộng hòa Ireland, TH thành T và D.",
+		"england-south|england-north": "Hai từ quyết định. “ask”: “ahsk” dài là miền Nam, “ask” ngắn và dẹt là miền Bắc. “brother”: “uh” mở là miền Nam, nguyên âm của “put” là miền Bắc.",
+		"english-england|south-african": "“with” và “will” của Nam Phi hạ về “wuth” và “wull”, “red” nâng về “rid”, và “ask” có âm “ah” rất sâu.",
+		"us-south|us-midwest": "“five” là phép thử: “fahv” là miền Nam. “snee-ack” được nâng cao cho “snack” chỉ về vùng Ngũ Đại Hồ.",
+		"us-new-england|us-new-york": "Cả hai có thể bỏ R. New York nâng “call” và “small” thành “caw-ul” hẹp; Boston mở “Bob” về “Bawb” và giữ “call” thấp hơn.",
+		"us-west|us-midwest": "Nghe xem có âm A được nâng trong “snack” và “ask” (Ngũ Đại Hồ) hay âm “oh” dài, đều trong “snow” (Trung Tây phía bắc). Không có cái nào thì nghĩ đến miền Tây.",
+		"spanish|portuguese": "Tiếng Tây Ban Nha thêm nguyên âm ở trước: “eStella”, “espoons”. Tiếng Bồ Đào Nha thêm ở sau: “biggy”, “froggy”, và đổi L cuối thành W: “caw” thay cho “call”.",
+		"spanish|italian": "Tiếng Tây Ban Nha thêm nguyên âm trước cụm S (“eStella”) và không có Z. Tiếng Ý thêm sau phụ âm cuối (“big-a”) và bỏ H.",
+		"spanish|french": "Âm R quyết định: vỗ bằng đầu lưỡi là Tây Ban Nha, súc trong họng là Pháp. Tiếng Pháp còn bỏ H và nói “ze” thay cho “the”.",
+		"french|italian": "Cả hai đều bỏ H. R tiếng Pháp ở trong họng và TH thành Z và S; R tiếng Ý rung, TH thành T và D, và một nguyên âm kéo theo sau “big” và “frog”.",
+		"italian|portuguese": "Cả hai đều thêm nguyên âm ở cuối. Tiếng Bồ Đào Nha biến “meet” thành “meechy” và “call” thành “caw”, và ngân nguyên âm qua mũi.",
+		"italian|romanian": "Tiếng Romania giữ âm H mạnh trong “her” và không thêm nguyên âm sau “big” hay “frog”.",
+		"spanish|romanian": "Tiếng Romania không có “eStella”, và Z ra bình thường: “please” và “cheese” rung ở cuối.",
+		"german|dutch": "TH: tiếng Đức nói S và Z (“sings”, “zeez”), tiếng Hà Lan nói T và D (“tings”, “dese”). W: tiếng Đức là V cứng, tiếng Hà Lan mềm hơn. S tiếng Hà Lan xì.",
+		"german|scandinavian": "Cao độ Bắc Âu nhún lên xuống và “cheese” nghiêng về “sheese”. Tiếng Đức phẳng hơn, với “ve vill” và R họng.",
+		"dutch|scandinavian": "Tiếng Hà Lan có S xì và cuối từ cứng (“backs” thay cho “bags”). Tiếng Bắc Âu có cao độ như hát.",
+		"dutch-netherlands|dutch-belgium": "Âm R ở cuối “her” và “store”: dày và giống kiểu Mỹ ở Hà Lan, vỗ ở Flanders.",
+		"russian|polish": "H tiếng Nga là “kh” (“kher”), L nặng và tối, và một âm “y” chen vào “need”. Tiếng Ba Lan có L trong và trọng âm cố định ở áp chót.",
+		"russian|serbo-croatian": "Tiếng Nga làm cứng cuối từ (“backs” thay cho “bags”) và làm mềm phụ âm (“nyeed”). Tiếng Serbia và Croatia giữ cuối từ hữu thanh và phụ âm cứng.",
+		"russian|bulgarian": "Tiếng Bulgaria có rất ít âm “y” kiểu Nga trong “need” và “meet”, và có âm “uh” đầy, tối trong các từ nhỏ.",
+		"bulgarian|macedonian": "Tiếng Bulgaria làm nhòe nguyên âm không nhấn về “uh”. Tiếng Macedonia giữ mọi nguyên âm rõ và kéo trọng âm về đầu từ.",
+		"arabic|persian": "P và V. Tiếng Ả Rập: “blease”, “fife”. Tiếng Ba Tư có cả hai âm, nhưng đổi W thành V (“ve vill”) và nói “eStella”.",
+		"arabic|turkish": "Tiếng Ả Rập đổi P thành B và V thành F. Tiếng Thổ Nhĩ Kỳ giữ chúng, đổi W thành V và làm cứng cuối từ: “Bop” thay cho “Bob”.",
+		"persian|turkish": "Nguyên âm thêm vào nằm ở đâu. Tiếng Ba Tư đặt nó ở trước (“eStella”, “espoons”); tiếng Thổ Nhĩ Kỳ chen vào giữa (“Sitella”, “sipoons”). Tiếng Thổ Nhĩ Kỳ còn làm cứng cuối từ.",
+		"arabic|hebrew": "Âm R: tiếng Ả Rập rung bằng đầu lưỡi, tiếng Do Thái ở trong họng. Tiếng Do Thái không gặp khó với P.",
+		"hindi-urdu|bengali": "Tiếng Bengal đổi S thành SH (“shix”) và F thành P bật hơi (“phibe”). Tiếng Hindi giữ S và F và uốn T, D mạnh hơn.",
+		"hindi-urdu|dravidian": "Giọng Nam Ấn nhanh hơn và uốn cả L và N. Hãy nghe âm “u” sau “and” và “big”.",
+		"hindi-urdu|punjabi": "Cao độ tiếng Punjab nhún mạnh, và nguyên âm thêm vào đứng sau S: “sapoons” so với “ispoons” của tiếng Hindi.",
+		"hindi-urdu|nepali": "Tiếng Nepal làm bẹt SH thành S (“see” thay cho “she”, “fres” thay cho “fresh”) và cao độ bằng phẳng hơn.",
+		"south-asian|middle-eastern": "T và D. Uốn và rỗng là Nam Á. Nếu T và D bình thường nhưng R rung mạnh hoặc P thành B, hãy nghĩ đến Trung Đông.",
+		"mandarin|cantonese": "Tiếng Quảng Đông cắt cuối từ đột ngột (“thick”, “snack”), đổi R thành L hoặc W và N thành L, và không có R sau nguyên âm. Tiếng Phổ thông miền bắc uốn âm R nặng trong “her”.",
+		"mandarin|japanese": "Tiếng Nhật thêm nguyên âm sau mỗi phụ âm (“su-na-kku”) và gộp L với R thành một âm vỗ. Tiếng Phổ thông bỏ cuối từ chứ không thêm vào.",
+		"mandarin|korean": "F và Z. Tiếng Hàn: “pibe” thay cho “five”, “cheej” thay cho “cheese”, và “Bob” bắt đầu như “Pop”. Tiếng Phổ thông giữ F và đổi TH thành S.",
+		"japanese|korean": "Tiếng Nhật: L và R là một âm vỗ, và nguyên âm được thêm khắp nơi (“fu-ro-ggu”). Tiếng Hàn: F thành P, Z thành J, và L cuối rõ.",
+		"chinese|vietnamese": "Tiếng Việt mất cuối từ nhiều hơn nữa (“fi” thay cho “five”, “plea” thay cho “please”) và đổi L cuối thành N: “cawn” thay cho “call”.",
+		"mandarin-mainland|mandarin-taiwan": "Âm R sau nguyên âm: nặng và uốn ở đại lục, không có ở Đài Loan. Đài Loan còn làm bẹt SH thành S: “see” thay cho “she”.",
+		"vietnamese|thai": "Tiếng Thái đổi R thành L (“led” thay cho “red”), thêm “sa-” trước cụm S và nhấn âm tiết cuối. Tiếng Việt chỉ đơn giản là bỏ cuối từ.",
+		"filipino|vietnamese": "Tiếng Anh Philippines giữ cuối từ, đọc mọi R bằng âm vỗ, và có thể nói “pibe” thay cho “five”. Trong tiếng Việt, cuối từ bị mất.",
+		"filipino|indonesian-malay": "Tiếng Anh Philippines có “ah” mở trong “snack” và “bags”. Tiếng Indonesia cắt “big” và “frog” bằng âm tắc thanh hầu.",
+		"thai|indonesian-malay": "R tiếng Thái thành L và âm tiết cuối dài, được nhấn. R tiếng Indonesia rung.",
+		"west-african|east-african": "Giọng Đông Phi bình thản hơn, có thể đổi chỗ L và R (“led” thay cho “red”) và thêm nguyên âm sau “big”. Tây Phi có cao độ bậc thang như thanh điệu.",
+		"west-african|ethiopian-eritrean": "Âm R sau nguyên âm: không có ở Tây Phi (“sto” thay cho “store”), rung ở Ethiopia. Người Ethiopia còn tách cụm phụ âm: “sipoons”.",
+		"arabic-gulf|arabic-levant": "TH: người vùng Vịnh giữ nó. Người thành thị ở Liban, Syria và Jordan nói “sings” và “zeez”.",
+		"spanish-spain|spanish-latam": "TH và S. Tây Ban Nha: TH chuẩn trong “things” và S dày, xì. Mỹ Latinh: “tings” hoặc “sings”, và S nhẹ.",
+		"french-france|french-canada": "TH: “ze” và “sings” ở Pháp, “de” và “tings” ở Québec.",
+		"romance|slavic": "W và H. Người Slav nói “ve vill” và H khàn; người nói ngôn ngữ Rôman giữ W và làm yếu H. Cuối từ của người Slav cứng lại: “backs” thay cho “bags”.",
+		"germanic|slavic": "Cả hai đều làm cứng cuối từ và nói V thay cho W. R Slav rung và I ngắn thành “ee” (“seeks”). Nhịp German gần tiếng Anh hơn.",
+		"romance|middle-eastern": "Nghe xem có âm họng và R rung cứng (Trung Đông) hay nguyên âm sạch và P, T, K mềm (Rôman). “blease” thay cho “please” là tiếng Ả Rập.",
+		"east-asian|southeast-asian": "Cả hai đều mất cuối từ. Đông Nam Á mất nhiều hơn và cắt mỗi âm tiết ngắn hơn; tiếng Nhật và tiếng Hàn thì ngược lại, thêm nguyên âm.",
+		"east-asian|south-asian": "Giọng Nam Á giữ cuối từ, uốn T và D, và trôi theo giai điệu như hát. Giọng Đông Á ngắt quãng hơn và bỏ hoặc biến đổi cuối từ."
+	}
+}

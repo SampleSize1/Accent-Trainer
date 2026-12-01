@@ -1,3 +1,4 @@
+// @ts-check
 /* What the learner has got right and wrong, per set of accents.
  *
  * Plain data in, plain data out: every function returns a new object and leaves its input alone,

@@ -1,3 +1,4 @@
+// @ts-check
 /* Progress: how each set is going, the accents most often mixed up, and flagged recordings. */
 import { h, pct } from '../dom.js';
 import { isWithin } from '../core/tree.js';
@@ -10,14 +11,14 @@ export function progressView({ model, store }) {
 	const started = decks.filter((d) => store.stats(d.key).n > 0 || Object.keys(store.stats(d.key).best).length);
 	const all = mergeStats(Object.values(store.allStats()));
 
-	const totals = h('section', { class: 'card' },
+	const totals = h('section', { class: 'acard' },
 		h('div', { class: 'eyebrow' }, t('mode.progress')),
 		h('h1', null, t(all.n ? 'how_doing' : 'nothing_yet')),
 		all.n ? null : h('p', null, t('nothing_text')),
 		facts([[String(all.n), t('fact.answers')], [all.n ? pct(all.ok / all.n) : '–', t('fact.right')], [t('heard_of', { n: store.heardCount(), total: model.speakers.length }), t('fact.heard')], [String(started.length), t('fact.sets')]]),
 	);
 
-	const sets = h('section', { class: 'card' },
+	const sets = h('section', { class: 'acard' },
 		h('h2', null, t('sets')),
 		h('div', { class: 'table' },
 			h('div', { class: 'trow head' }, h('span', { class: 'label' }, t('th_set')), h('span', { class: 'label' }, t('th_mastery')), h('span', { class: 'label num' }, t('th_recent')), h('span', { class: 'label num' }, t('th_best'))),
@@ -37,7 +38,7 @@ export function progressView({ model, store }) {
 	);
 
 	const mixes = topConfusions(all, 8);
-	const mixups = mixes.length ? h('section', { class: 'card' },
+	const mixups = mixes.length ? h('section', { class: 'acard' },
 		h('h2', null, t('mixups')),
 		h('p', null, t('mixups_text')),
 		h('div', null, mixes.map((x) => {
@@ -56,7 +57,7 @@ export function progressView({ model, store }) {
 	) : null;
 
 	const flagged = Object.entries(store.flags);
-	const flags = flagged.length ? h('section', { class: 'card' },
+	const flags = flagged.length ? h('section', { class: 'acard' },
 		h('h2', null, t('flagged')),
 		h('p', null, t('flagged_text')),
 		h('ul', { class: 'misses' }, flagged.map(([id, reason]) => h('li', null,
@@ -66,7 +67,7 @@ export function progressView({ model, store }) {
 		h('div', { class: 'row' }, h('button', { class: 'btn', type: 'button', 'data-act': 'copy-flags' }, t('copy_list'))),
 	) : null;
 
-	const reset = all.n || store.heardCount() ? h('section', { class: 'card' },
+	const reset = all.n || store.heardCount() ? h('section', { class: 'acard' },
 		h('h2', null, t('start_over')),
 		h('p', null, t('start_over_text')),
 		h('div', { class: 'row' }, h('button', { class: 'btn danger', type: 'button', 'data-act': 'reset-ask' }, t('clear_mine'))),

@@ -1,0 +1,2189 @@
+{
+	"ui": {
+		"home_aria": "Página inicial do SampleSize_1",
+		"sub": "Treine o ouvido para distinguir sotaques",
+		"modes_aria": "Modo",
+		"mode.progress": "Progresso",
+		"stat_acc": "Precisão",
+		"stat_streak": "Sequência",
+		"stat_heard": "Vozes ouvidas",
+		"course": "Curso",
+		"settings": "Configurações",
+		"clean_exit": "Sair da visão limpa",
+		"done": "Concluído",
+		"level_n": "Nível {n}",
+		"level_yours": "Nível seu",
+		"your_own": "Seu",
+		"change_set": "Mudar sua seleção",
+		"pick_yourself": "Escolher os sotaques você mesmo",
+		"clip_length": "Duração do trecho",
+		"help.learn": "Ouça cada sotaque e veja o que o denuncia. Coloque dois lado a lado para ouvir a diferença.",
+		"help.practice": "Ouça uma voz e escolha o sotaque. Você vê a resposta a cada vez, e os sotaques que você erra voltam com mais frequência.",
+		"clip.short": "Curto",
+		"clip.medium": "Médio",
+		"clip.full": "Inteiro",
+		"clip_note.short": "Trecho curto",
+		"clip_note.medium": "Trecho médio",
+		"clip_note.full": "Trecho inteiro",
+		"clips.short": "trechos curtos",
+		"clips.medium": "trechos médios",
+		"clips.full": "trechos inteiros",
+		"length_hint_phrase": "Trechos mais curtos são mais difíceis. Um trecho curto é uma frase, tirada de qualquer parte da leitura.",
+		"length_hint_start": "Trechos mais curtos são mais difíceis. Um trecho curto são os primeiros seis segundos da leitura.",
+		"hints_label": "Dicas nas respostas",
+		"hints_title": "Mostrar sob cada sotaque a descrição de uma linha (H)",
+		"autoplay_label": "Tocar automaticamente",
+		"autoplay_title": "Começar cada gravação assim que a pergunta aparece",
+		"this_set": "Esta seleção",
+		"open_in_learn": "Abrir {name} em Explorar",
+		"dropped": {
+			"one": "{names} fica de fora por enquanto: o arquivo tem menos de {min} vozes ({counts}).",
+			"other": "{names} ficam de fora por enquanto: o arquivo tem menos de {min} vozes ({counts})."
+		},
+		"best_at": "Melhor teste ({clips}): {score}/{total}",
+		"no_best": "Nenhum teste feito com esta duração de trecho",
+		"clean_view": "Visão limpa",
+		"keys_hint": "<kbd>Espaço</kbd> tocar · <kbd>1</kbd>–<kbd>9</kbd> responder · <kbd>Enter</kbd> próxima · <kbd>H</kbd> dicas · <kbd>C</kbd> visão limpa",
+		"credit": "Gravações: {archive}, Steven H. Weinberger, George Mason University, {licence}. Todos leem o mesmo parágrafo. Feito por @samplesize_1.",
+		"mastery.mastered": "Dominado",
+		"mastery.strong": "Firme",
+		"mastery.learning": "Aprendendo",
+		"mastery.started": "Começado",
+		"mastery.new": "Novo",
+		"play_recording": "Tocar a gravação",
+		"passage_aria": "O parágrafo que cada falante lê",
+		"shared_by": "Comum a todo o grupo: {name}",
+		"sex_f": "Mulher",
+		"sex_m": "Homem",
+		"born_in": "natural de {place}",
+		"speaker_native": "{who}.",
+		"speaker_l2": "{who}. Língua materna: {l1}{onset}.",
+		"onset_birth": ", inglês desde o nascimento",
+		"onset_age": ", inglês desde os {n} anos",
+		"l2_english": "Inglês como segunda língua",
+		"pair_name": "{a} ou {b}?",
+		"your_own_set": "Sua própria seleção",
+		"custom_blurb": "Sotaques que você mesmo escolheu.",
+		"cancel": "Cancelar",
+		"compare": "Comparar",
+		"full_reading": "Leitura inteira",
+		"varieties": "Variedades",
+		"any_accent": "Qualquer sotaque",
+		"compare_with": "Comparar com",
+		"nothing": "Nada",
+		"accents_group": "Sotaques",
+		"languages_group": "Mais línguas, para ouvir",
+		"no_recordings": "Ainda não há gravações deste sotaque.",
+		"play_opening": "Tocar as primeiras linhas, {name}",
+		"play_voice": "Tocar esta voz, {name}",
+		"voice_n": "Voz {i} de {n}",
+		"next_voice": "Próxima voz",
+		"previous": "Anterior",
+		"listen_for": "No que prestar atenção",
+		"no_notes_language": "Ainda não há notas de escuta para esta língua. Ouça várias vozes e descubra o que elas têm em comum.",
+		"cue_hint": "Escolha um traço para acender as palavras em que ele aparece. São tendências: um falante fluente pode mostrar só um ou dois. (As notas estão em inglês.)",
+		"keys_learn": "<kbd>Espaço</kbd> toca, <kbd>N</kbd> passa para a próxima voz.",
+		"compare_hint": "Cada botão redondo toca as mesmas primeiras linhas, para você ir e voltar nas mesmas palavras. <kbd>←</kbd> toca a primeira, <kbd>→</kbd> a segunda.",
+		"quickest_test": "Teste mais rápido",
+		"side_by_side": "Lado a lado",
+		"no_notes_pair": "Um dos dois não tem notas de escuta, então não há nada para pôr lado a lado. Compare de ouvido.",
+		"answers_aria": "Respostas",
+		"need_two": "Escolha pelo menos dois sotaques para praticar a distingui-los.",
+		"need_voices": "Esta seleção precisa de dois sotaques com pelo menos {min} vozes cada, e as gravações disponíveis ainda não cobrem isso.",
+		"pick_accents": "Escolher sotaques",
+		"which_accent": "Que sotaque é este?",
+		"play_space": "Tocar a gravação (Espaço)",
+		"listen_choose": "Ouça e depois escolha.",
+		"question_n": "Pergunta {n}",
+		"second_try": "de volta para uma segunda tentativa",
+		"practice_intro": "Você ouve uma gravação e escolhe entre {names}. Depois de cada resposta, você vê quem falava e o que entrega o sotaque. Os sotaques que você erra aparecem mais, e uma gravação errada volta algumas perguntas depois.",
+		"fact.accents": "sotaques",
+		"fact.practice_voices": "vozes de prática",
+		"fact.recent": "precisão recente",
+		"fact.level": "seu nível",
+		"carry_on": "Continuar praticando",
+		"start_practising": "Começar a praticar",
+		"learn_first": "Explore estes sotaques primeiro",
+		"right_name": "Certo: {name}",
+		"it_was": "Era: {name}",
+		"hear_again": "Ouvir de novo (Espaço)",
+		"you_chose": "você escolheu: {name}",
+		"tell_apart": "Distinga os dois",
+		"next": "Próxima",
+		"hear_voice": "Ouvir uma voz: {name}",
+		"compare_two": "Comparar os dois",
+		"flag_aria": "Sinalizar esta gravação",
+		"flag_title": "Deixar esta gravação de fora daqui em diante",
+		"flag_pick": "Sinalizar…",
+		"flag.unclear": "O sotaque é difícil de ouvir",
+		"flag.mislabelled": "Parece outro sotaque",
+		"flag.bad audio": "Som de má qualidade",
+		"gives_away": "O que o entrega: {name}",
+		"trouble_title": "As gravações não estão carregando",
+		"trouble_text": "Várias gravações seguidas não puderam ser tocadas. Verifique sua conexão; se estiver online, o site do Speech Accent Archive pode estar fora do ar por um momento.",
+		"try_again": "Tentar de novo",
+		"test_lede": "Vozes com que você nunca praticou, e nenhum retorno até o fim.",
+		"test_intro": "Cada um de {names} aparece {n} vezes. Uma voz em cada quatro fica fora de Aprender para isso, então a nota mostra se você conhece o sotaque, não as pessoas.",
+		"fact.questions": "perguntas",
+		"fact.clip_length": "duração do trecho",
+		"fact.best": "melhor até agora",
+		"fact.best_time": "melhor tempo",
+		"start_test": "Começar o teste",
+		"question_of": "Pergunta {i} de {n}",
+		"end_test": "Encerrar o teste",
+		"result_eyebrow": "Resultado do teste · {set}",
+		"fact.guessing": "chutando",
+		"borrowed": "{n} das vozes também aparecem em Aprender, porque um destes sotaques tem poucas gravações.",
+		"th_accent": "Sotaque",
+		"th_right": "Certas",
+		"practise_set": "Praticar esta seleção",
+		"missed": {
+			"=1": "A que você errou",
+			"other": "As {n} que você errou"
+		},
+		"play": "Tocar",
+		"chose": "Você escolheu: {name}",
+		"not_answered": "Sem resposta",
+		"end_title": "Encerrar este teste?",
+		"end_yes": "Encerrar o teste",
+		"end_no": "Continuar",
+		"end_message": "Você respondeu {n} de {total}. Um teste encerrado antes da hora não conta.",
+		"how_doing": "Como está o seu ouvido",
+		"nothing_yet": "Ainda não há nada para mostrar",
+		"nothing_text": "Pratique uma seleção e sua precisão, pontos fracos e notas de teste se juntam aqui. Tudo fica salvo só neste navegador: sem conta, nada é enviado.",
+		"fact.answers": "respostas de prática",
+		"fact.right": "certas no total",
+		"heard_of": "{n} de {total}",
+		"fact.heard": "vozes ouvidas",
+		"fact.sets": "seleções começadas",
+		"sets": "Seleções",
+		"th_set": "Seleção",
+		"th_mastery": "Domínio",
+		"th_recent": "Recente",
+		"th_best": "Melhor teste",
+		"mixups": "Sotaques que você confunde",
+		"mixups_text": "Treine um par sozinho: duas respostas, muitas vozes, até a diferença ficar óbvia.",
+		"heard_as": "{truth}, ouvido como {guess}",
+		"mix_count": {
+			"one": "{n} vez, {pct} das gravações de {name} que você recebeu",
+			"other": "{n} vezes, {pct} das gravações de {name} que você recebeu"
+		},
+		"drill_pair": "Treinar este par",
+		"flagged": "Gravações sinalizadas",
+		"flagged_text": "Ficam de fora de Explorar, Aprender e Teste. Copie a lista para tirá-las da ferramenta para todos (ela vai para o arquivo de exclusão da pasta de build).",
+		"put_back": "Devolver",
+		"copy_list": "Copiar a lista",
+		"start_over": "Começar do zero",
+		"start_over_text": "Apaga suas respostas, notas de teste e o registro das vozes que você ouviu. Configurações e gravações sinalizadas ficam.",
+		"clear_mine": "Apagar meu progresso",
+		"reset_title": "Apagar seu progresso?",
+		"reset_yes": "Apagar",
+		"reset_no": "Manter",
+		"reset_message": "Suas respostas, notas de teste e o registro de vozes ouvidas serão removidos deste navegador. Não dá para desfazer.",
+		"custom_intro": "Marque os sotaques que você quer distinguir: dois para um treino, mais para um desafio. Um sotaque precisa de {min} vozes para ser usado; o número ao lado diz quantas ele tem.",
+		"tick_two": "Marque pelo menos dois.",
+		"n_accents": {
+			"one": "{n} sotaque",
+			"other": "{n} sotaques"
+		},
+		"use_these": "Usar estes",
+		"toast_replaced": "Essa gravação não carregou, então aqui vai outra voz.",
+		"toast_dropped": "Essa gravação não carregou, então a pergunta foi tirada.",
+		"toast_failed": "Essa gravação não carregou.",
+		"toast_flagged": "Sinalizada. Essa gravação fica de fora daqui em diante.",
+		"toast_clip_locked": "A duração do trecho não muda até o teste acabar.",
+		"toast_copied": "Copiado. Cole em source/exclude.json, em \"speakers\".",
+		"toast_copy_failed": "Não deu para copiar. Selecione a lista e copie à mão.",
+		"toast_no_copy": "Copiar não está disponível neste navegador."
+	},
+	"levels": {
+		"1": [
+			"Partes do mundo",
+			"A divisão mais ampla. Comece aqui."
+		],
+		"2": [
+			"Países e idiomas",
+			"Um passo mais fino: qual idioma ou qual país."
+		],
+		"3": [
+			"Vizinhos próximos",
+			"Sotaques que compartilham a maioria dos sons."
+		],
+		"4": [
+			"Regiões",
+			"Variedades dentro de um país ou de um idioma."
+		]
+	},
+	"decks": {
+		"world-english": [
+			"Inglês pelo mundo",
+			"Pessoas que cresceram falando inglês. De onde?"
+		],
+		"world-regions": [
+			"Que parte do mundo?",
+			"Pessoas que aprenderam inglês como segunda língua. De que região elas são?"
+		],
+		"europe-west": [
+			"Europa Ocidental",
+			"Os seis grandes idiomas da Europa Ocidental."
+		],
+		"asia": [
+			"Pela Ásia",
+			"Do Golfo ao Japão."
+		],
+		"world-regions-all": [
+			"Todas as oito regiões",
+			"O mapa completo, com o Sudeste Asiático e a África."
+		],
+		"famous-ten": [
+			"Dez sotaques famosos",
+			"Os sotaques de segunda língua que as pessoas mais tentam identificar."
+		],
+		"east-asia": [
+			"Leste Asiático",
+			"Chinês, japonês ou coreano, e qual chinês."
+		],
+		"southeast-asia": [
+			"Sudeste Asiático",
+			"Quatro sotaques que engolem o fim das palavras, cada um do seu jeito."
+		],
+		"romance": [
+			"Línguas românicas",
+			"Cinco sotaques com o mesmo ritmo regular."
+		],
+		"germanic": [
+			"Línguas germânicas",
+			"Sotaques leves que se escondem em sons isolados."
+		],
+		"slavic": [
+			"Línguas eslavas",
+			"O russo e seus vizinhos."
+		],
+		"middle-east": [
+			"Oriente Médio",
+			"Quatro idiomas sem parentesco que muitas vezes são postos no mesmo saco."
+		],
+		"south-asia": [
+			"Sul da Ásia",
+			"Os vizinhos mais difíceis: compartilham quase tudo."
+		],
+		"africa": [
+			"África",
+			"Oeste, Leste e o Chifre."
+		],
+		"britain-ireland": [
+			"Grã-Bretanha e Irlanda",
+			"Norte ou sul da Inglaterra, Escócia, País de Gales ou um lado da fronteira irlandesa."
+		],
+		"north-america": [
+			"Americano ou canadense?",
+			"Uma dupla famosa por ser difícil."
+		],
+		"down-under": [
+			"Australiano ou neozelandês?",
+			"Uma vogal decide."
+		],
+		"us-regions": [
+			"Regiões dos Estados Unidos",
+			"Cinco regiões. Entre os mais jovens, as diferenças são pequenas."
+		],
+		"spanish-varieties": [
+			"Espanha ou América Latina?",
+			"Falantes de espanhol dos dois lados do Atlântico."
+		],
+		"arabic-varieties": [
+			"Árabe: três regiões",
+			"O Golfo, o Levante e o Iraque, ou o Norte da África."
+		],
+		"dutch-varieties": [
+			"Países Baixos ou Flandres?",
+			"Falantes de neerlandês dos dois lados da fronteira."
+		],
+		"french-varieties": [
+			"França ou Quebec?",
+			"Falantes de francês da Europa ou do Canadá."
+		],
+		"mandarin-varieties": [
+			"China continental ou Taiwan?",
+			"Falantes de mandarim do continente ou de Taiwan."
+		]
+	},
+	"accents": {
+		"native": "Inglês como primeira língua",
+		"north-american": "Norte-americano",
+		"american": "Americano",
+		"us-south": "Sul dos EUA",
+		"us-new-england": "Nova Inglaterra",
+		"us-new-york": "Cidade de Nova York",
+		"us-midwest": "Meio-Oeste e Grandes Lagos",
+		"us-west": "Oeste dos EUA",
+		"canadian": "Canadense",
+		"british-irish": "Britânico e irlandês",
+		"scottish": "Escocês",
+		"welsh": "Galês",
+		"northern-irish": "Norte-irlandês",
+		"english-england": "Inglês (Inglaterra)",
+		"england-south": "Sul da Inglaterra",
+		"england-north": "Norte da Inglaterra e Midlands",
+		"irish": "Irlandês",
+		"australasian": "Australiano e neozelandês",
+		"australian": "Australiano",
+		"new-zealand": "Neozelandês",
+		"caribbean": "Caribenho",
+		"south-african": "Sul-africano",
+		"l2": "Inglês como segunda língua",
+		"romance": "Românico",
+		"spanish": "Espanhol",
+		"spanish-spain": "Espanhol (Espanha)",
+		"spanish-latam": "Espanhol (América Latina)",
+		"portuguese": "Português",
+		"french": "Francês",
+		"french-france": "Francês (Europa)",
+		"french-canada": "Francês (Canadá)",
+		"italian": "Italiano",
+		"romanian": "Romeno",
+		"germanic": "Germânico",
+		"german": "Alemão",
+		"dutch": "Neerlandês",
+		"dutch-netherlands": "Neerlandês (Países Baixos)",
+		"dutch-belgium": "Neerlandês (Flandres)",
+		"scandinavian": "Escandinavo",
+		"slavic": "Eslavo",
+		"russian": "Russo",
+		"ukrainian": "Ucraniano",
+		"polish": "Polonês",
+		"czech-slovak": "Tcheco e eslovaco",
+		"bulgarian": "Búlgaro",
+		"macedonian": "Macedônio",
+		"serbo-croatian": "Sérvio, croata e bósnio",
+		"middle-eastern": "Do Oriente Médio",
+		"arabic": "Árabe",
+		"arabic-gulf": "Árabe do Golfo",
+		"arabic-levant": "Levante e Iraque",
+		"arabic-north-africa": "Árabe do Norte da África",
+		"persian": "Persa",
+		"turkish": "Turco",
+		"hebrew": "Hebraico",
+		"kurdish": "Curdo",
+		"south-asian": "Do Sul da Ásia",
+		"hindi-urdu": "Hindi e urdu",
+		"bengali": "Bengali",
+		"nepali": "Nepalês",
+		"punjabi": "Punjabi",
+		"gujarati": "Guzerate",
+		"dravidian": "Sul da Índia",
+		"pashto": "Pashto",
+		"east-asian": "Do Leste Asiático",
+		"chinese": "Chinês",
+		"mandarin": "Mandarim",
+		"mandarin-mainland": "Mandarim (China continental)",
+		"mandarin-taiwan": "Mandarim (Taiwan)",
+		"cantonese": "Cantonês",
+		"japanese": "Japonês",
+		"korean": "Coreano",
+		"mongolian": "Mongol",
+		"southeast-asian": "Do Sudeste Asiático",
+		"vietnamese": "Vietnamita",
+		"thai": "Tailandês",
+		"filipino": "Filipino",
+		"indonesian-malay": "Indonésio e malaio",
+		"african": "Africano",
+		"west-african": "Da África Ocidental",
+		"ethiopian-eritrean": "Etíope e eritreu",
+		"east-african": "Da África Oriental"
+	},
+	"kinds": {
+		"r": "Sons de R",
+		"th": "Sons de TH",
+		"vowel": "Vogais",
+		"l": "Sons de L",
+		"t": "Sons de T",
+		"final": "Finais de palavra",
+		"cluster": "Encontros consonantais",
+		"vw": "V e W",
+		"stops": "P, T, K, B, D, G",
+		"sib": "S, Z, SH, CH",
+		"h": "H",
+		"ng": "NG",
+		"rhythm": "Ritmo e melodia"
+	},
+	"notes": {
+		"native": [
+			"Inglês desde o berço. As palavras pequenas encolhem e as tônicas carregam o ritmo.",
+			[
+				[
+					"As palavras pequenas quase somem",
+					"Os nativos esmagam as palavrinhas: “to”, “of”, “and”, “a”, “for”, “at” ganham um “uh” rápido e neutro. Quem fala inglês como segunda língua costuma dar a elas o peso inteiro."
+				]
+			]
+		],
+		"north-american": [
+			"Todo R é pronunciado, e um T entre vogais vira um D rápido.",
+			[
+				[
+					"Todo R é pronunciado",
+					"O R depois de vogal é pronunciado por inteiro, com a língua recolhida ou curvada para trás."
+				],
+				[
+					"O T vira um D rápido",
+					"“meet her” se junta em “meeder”: o T é um toque suave, não um T nítido."
+				],
+				[
+					"Um só A achatado",
+					"“ask”, “plastic”, “snack” e “bags” têm todos o A achatado de “cat”. Não há “ah” longo em “ask”."
+				],
+				[
+					"“ah” aberto no O curto",
+					"“Bob” soa como “Bahb” e “frog” é aberto e sem arredondar."
+				]
+			]
+		],
+		"american": [
+			"A base norte-americana. A região aparece sobretudo nas vogais.",
+			[
+				[
+					"O A fica baixo antes de G",
+					"Fora do Meio-Oeste superior, “bags” mantém o mesmo A de “snack”. Um “bags” canadense costuma escorregar para “baygs”."
+				],
+				[
+					"A região mora nas vogais",
+					"As consoantes quase não mudam pelos EUA. Para situar um americano, ouça “five”, “call”, “Bob”, “bags” e “spoons”."
+				]
+			]
+		],
+		"us-south": [
+			"Uma fala arrastada mais lenta: “five” se achata em “fahv” e as vogais curtas se esticam em duas.",
+			[
+				[
+					"“five” se achata",
+					"O deslizamento de “five” desaparece: “fahv”. É o sinal sulista mais confiável."
+				],
+				[
+					"O arrastado",
+					"As vogais curtas se esticam e se partem em duas: “red” para “ray-ud”, “kids” para “kee-uds”, “bags” para “bay-ugs”."
+				],
+				[
+					"O E vira I antes de N",
+					"“Wednesday” começa como “Win-”; “things” e “bring” tendem a “thangs” e “brang”."
+				],
+				[
+					"OO e OH adiantados",
+					"“spoons”, “blue” e “scoop” começam bem na frente da boca, e “snow” e “go” começam com uma cor de “eh”."
+				],
+				[
+					"Melodia sem pressa",
+					"Um ritmo mais lento, com sílabas tônicas longas e uma subida e descida amplas."
+				]
+			]
+		],
+		"us-new-england": [
+			"O leste da Nova Inglaterra pode largar os R e arredondar a vogal de “Bob”.",
+			[
+				[
+					"O R pode sumir",
+					"Em Boston e subindo a costa, “store” vira “stoah” e “her” perde o R. Muitos jovens mantêm o R, então a ausência dele diz mais que a presença."
+				],
+				[
+					"“Bob” e “call” coincidem",
+					"“Bob”, “frog”, “call” e “small” dividem uma vogal arredondada, então “Bob” tende a “Bawb”."
+				],
+				[
+					"A largo em “ask”",
+					"Falantes tradicionais dão a “ask” um “ah” mais longo e aberto."
+				]
+			]
+		],
+		"us-new-york": [
+			"Um “aw” alto e arredondado em “call” e “small”, e um A curto que se divide em dois.",
+			[
+				[
+					"“aw” alto",
+					"“call”, “small”, “also” e “store” ganham uma vogal alta e arredondada que desliza para dentro: “caw-ul”, “smaw-ul”."
+				],
+				[
+					"Dois A curtos diferentes",
+					"“ask”, “bags” e “slabs” são tensos e altos (“eh-uhsk”), enquanto “snack” fica achatado. Ouvir os dois na mesma pessoa é a impressão digital de Nova York."
+				],
+				[
+					"O R pode sumir",
+					"A fala tradicional de Nova York larga o R depois de vogal: “brother” como “bruthuh”. Vai e vem na mesma pessoa."
+				],
+				[
+					"TH para D e T",
+					"“these” e “the” podem começar com um som parecido com D, e “things” com um parecido com T."
+				]
+			]
+		],
+		"us-midwest": [
+			"As cidades dos Grandes Lagos sobem o A de “snack”; o Meio-Oeste superior mantém O longos e puros.",
+			[
+				[
+					"A elevado",
+					"Em Chicago, Detroit e Cleveland o A de “snack”, “ask” e “plastic” sobe para “ee-ah”: “snee-ack”."
+				],
+				[
+					"“Bob” vai para a frente",
+					"Nessas mesmas cidades “Bob” escorrega para “Bab”."
+				],
+				[
+					"O longo e puro",
+					"Minnesota e Wisconsin seguram “snow”, “go” e “also” como um só “oh” longo e firme, e “bags” sobe para “baygs”."
+				],
+				[
+					"Um R forte",
+					"Pronunciado por inteiro, muitas vezes um pouco mais duro que nas costas."
+				]
+			]
+		],
+		"us-west": [
+			"O sotaque americano menos marcado. “Bob” e “call” dividem uma vogal, e o OO começa na frente.",
+			[
+				[
+					"“Bob” e “call” coincidem",
+					"“call”, “small”, “Bob” e “frog” dividem um “ah” aberto e sem arredondar."
+				],
+				[
+					"OO adiantado",
+					"Sobretudo na Califórnia, “spoons”, “blue” e “scoop” começam na frente, perto de “spewns”."
+				],
+				[
+					"O A abaixa, menos antes de N",
+					"“ask” e “snack” se abrem para “ahsk”, enquanto “and” e “can” continuam tensos."
+				],
+				[
+					"Nada se destaca",
+					"Nada de R engolidos, nada de arrastado, nada de vogais elevadas. A ausência de outros sinais é o sinal."
+				]
+			]
+		],
+		"canadian": [
+			"Perto do oeste dos EUA, com um A mais baixo e recuado e um “bags” que sobe para “baygs”.",
+			[
+				[
+					"“bags” sobe",
+					"Antes de G o A sobe: “bags” para “baygs”."
+				],
+				[
+					"A recuado",
+					"“ask”, “snack” e “plastic” se abrem para “ah”: “plahstic”. É o Canadian Shift."
+				],
+				[
+					"“Bob” e “call” coincidem",
+					"“Bob”, “frog”, “call”, “small” e “also” dividem uma vogal levemente arredondada."
+				],
+				[
+					"Vogais longas mais firmes",
+					"Nas Pradarias, “snow”, “go” e “maybe” deslizam menos que na maior parte dos EUA."
+				],
+				[
+					"Falta o sinal famoso",
+					"Este parágrafo não tem “about” nem “house”, então o OU elevado que entrega os canadenses nunca aparece. As vogais A é que têm de fazer o trabalho."
+				]
+			]
+		],
+		"british-irish": [
+			"Um T nítido em “meet her”. O R, o A de “ask” e a vogal de “brother” separam as regiões.",
+			[
+				[
+					"O T continua T",
+					"“meet her” mantém um T de verdade, ou uma parada na garganta, nunca o D americano."
+				],
+				[
+					"O curto e arredondado",
+					"“Bob” e “frog” têm um O curto e arredondado, com os lábios para a frente."
+				]
+			]
+		],
+		"scottish": [
+			"Um R batido em todo R, e vogais curtas e puras, sem deslizamento.",
+			[
+				[
+					"R batido em todo lugar",
+					"Todo R é pronunciado, como um toque rápido ou uma vibração curta, também depois de vogal."
+				],
+				[
+					"Vogais puras e secas",
+					"“snow” e “go” são um “oh” simples; “snake” e “train”, um “eh” simples. Nenhum deslizamento no fim."
+				],
+				[
+					"OO adiantado",
+					"“spoons”, “blue” e “scoop” são feitos bem na frente, como o “u” francês."
+				],
+				[
+					"Um só A curto",
+					"“ask”, “plastic”, “snack” e “bags” dividem um A curto e aberto."
+				],
+				[
+					"L escuro em todo lugar",
+					"O L é grosso mesmo no começo da sílaba."
+				]
+			]
+		],
+		"welsh": [
+			"Uma melodia cantada que sobe na sílaba tônica, e vogais longas e puras.",
+			[
+				[
+					"O cantado",
+					"O tom pula na sílaba tônica e fica lá, dando uma linha cantada."
+				],
+				[
+					"Vogais longas e puras",
+					"“snow”, “go”, “snake” e “train” são mantidos firmes, sem deslizar."
+				],
+				[
+					"Consoantes alongadas no meio",
+					"A consoante do meio da palavra é segurada: “Stel-la”."
+				],
+				[
+					"Sem R depois de vogal, batido no resto",
+					"“her” e “store” perdem o R; “three” e “red” ganham um toque leve."
+				]
+			]
+		],
+		"northern-irish": [
+			"Um R duro, um OO feito na frente da boca, e afirmações que sobem no fim.",
+			[
+				[
+					"Afirmações que sobem",
+					"Frases afirmativas terminam subindo, onde a maioria dos sotaques desce."
+				],
+				[
+					"OO muito adiantado",
+					"“spoons”, “blue” e “scoop” soam quase como “spyoons”."
+				],
+				[
+					"“snake” se parte em dois",
+					"“snake”, “train” e “station” vão para “snee-uk”, “tree-un”."
+				],
+				[
+					"Um R duro",
+					"Todo R é pronunciado, bem curvado, mais perto do americano que do escocês."
+				],
+				[
+					"I curto rebaixado",
+					"“six”, “big” e “kids” descem para “sex”, “beg”, “keds”."
+				]
+			]
+		],
+		"english-england": [
+			"O R some depois de vogal, e “snow” começa num “uh” neutro.",
+			[
+				[
+					"Sem R depois de vogal",
+					"“her” é “huh”, “store” é “staw”, “brother” termina em “-uh”."
+				],
+				[
+					"“snow” começa no centro",
+					"“snow”, “go” e “also” começam num “uh” neutro e deslizam para cima."
+				],
+				[
+					"T nítido ou engolido",
+					"O T de “meet her” ou é solto com clareza ou é trocado por uma parada na garganta."
+				]
+			]
+		],
+		"england-south": [
+			"“ask” com um “ah” longo, e “brother” com um “uh” aberto.",
+			[
+				[
+					"“ah” longo em “ask”",
+					"“ask” é “ahsk”, com a vogal de “father”."
+				],
+				[
+					"“uh” aberto em “brother”",
+					"“brother” tem um “uh” claro e aberto, diferente da vogal de “put”."
+				],
+				[
+					"Londres: T engolido",
+					"Em Londres e arredores o T de “meet her” e “at” vira uma parada na garganta."
+				],
+				[
+					"Londres: TH para F e V",
+					"“things” como “fings”, “three” como “free”, “brother” como “bruvver”, “with” como “wiv”."
+				],
+				[
+					"Londres: L para W",
+					"Um L no fim da sílaba vira um “w”: “call” como “caw-w”, “small”, “will”."
+				],
+				[
+					"Londres: “ay” largo",
+					"“snake”, “train” e “station” se abrem para “snike”, “trine”."
+				]
+			]
+		],
+		"england-north": [
+			"“ask” com o A curto de “cat”, e “brother” com a vogal de “put”.",
+			[
+				[
+					"A curto em “ask”",
+					"“ask” tem o A curto e achatado de “cat”, nunca “ahsk”."
+				],
+				[
+					"“brother” como “put”",
+					"“brother” fica perto de “broother”: não existe um “uh” aberto à parte."
+				],
+				[
+					"Vogais longas puras",
+					"Em Yorkshire e Lancashire, “snow” e “go” são um “oh” firme e “snake” e “train”, um “eh” firme."
+				],
+				[
+					"Liverpool: K e T soprados",
+					"Em Merseyside, K e T no fim da palavra chiam: “snack” como “snakh”, “thick” como “thikh”."
+				],
+				[
+					"Birmingham: “five” como “foive”",
+					"Nas West Midlands “five” começa arredondado, e “please” escorrega para “pleyz”."
+				]
+			]
+		],
+		"irish": [
+			"Um R suave em todo R, e o TH feito como T ou D contra os dentes.",
+			[
+				[
+					"TH como T e D",
+					"“things” como “tings”, “three” como “tree”, “thick” como “tick”, “these” como “dese”."
+				],
+				[
+					"R suave em todo lugar",
+					"Todo R é pronunciado, liso e delicado."
+				],
+				[
+					"T soprado no fim",
+					"Um T no fim de “meet” ou “at” é um chiado suave, perto de “sh”."
+				],
+				[
+					"Vogais longas puras",
+					"“snow”, “go”, “snake” e “train” são firmes, sem deslizar."
+				],
+				[
+					"L claro em todo lugar",
+					"O L é leve até no fim: “call”, “small”, “will”."
+				],
+				[
+					"Dublin: “five” como “foive”",
+					"A fala local de Dublin arredonda o começo de “five” e dá a “brother” a vogal de “put”."
+				]
+			]
+		],
+		"australasian": [
+			"Sem R depois de vogal, e um “snake” que se abre bastante para “snike”.",
+			[
+				[
+					"“snake” se abre bastante",
+					"“snake”, “maybe”, “train” e “station” começam baixos e abertos: “snike”, “mybe”."
+				],
+				[
+					"“five” começa lá atrás",
+					"“five” vai para “foive”."
+				],
+				[
+					"Sem R depois de vogal",
+					"“her” é “huh” e “store” é “staw”, como na Inglaterra."
+				],
+				[
+					"O T vira um D rápido",
+					"“meet her” pode se juntar em “meeder”, como na América do Norte."
+				],
+				[
+					"Finais que sobem",
+					"As afirmações muitas vezes terminam subindo."
+				]
+			]
+		],
+		"australian": [
+			"O I curto se tensiona para “ee”: “six” tende a “seex”.",
+			[
+				[
+					"I curto tenso",
+					"“six”, “thick”, “big” e “kids” são tensos e altos, e tendem a “seex” e “keeds”."
+				],
+				[
+					"“ah” longo em “ask”",
+					"“ask” é “ahsk”; “plastic” costuma manter o A curto."
+				],
+				[
+					"A para E",
+					"“snack” e “bags” tendem a “sneck” e “begs”, mas menos que na Nova Zelândia."
+				],
+				[
+					"OO adiantado",
+					"“spoons”, “blue” e “scoop” começam na frente e deslizam."
+				]
+			]
+		],
+		"new-zealand": [
+			"O I curto desaba em “uh” e o E curto sobe para “i”: “six red kids” como “sux rid kuds”.",
+			[
+				[
+					"“six” como “sux”",
+					"“six”, “thick”, “big” e “kids” caem num “uh” neutro: “sux”, “thuck”, “bug”, “kuds”. A Austrália vai para o outro lado, para “seex”."
+				],
+				[
+					"“red” como “rid”",
+					"“red”, “fresh”, “Stella” e “Wednesday” sobem para “rid”, “frish”, “Stilla”, “Widnesday”."
+				],
+				[
+					"“snack” como “sneck”",
+					"“snack”, “bags” e “plastic” sobem para “sneck”, “begs”, “plestic”."
+				]
+			]
+		],
+		"caribbean": [
+			"TH como T e D, vogais puras, e cada sílaba com o peso inteiro.",
+			[
+				[
+					"TH como T e D",
+					"“these” como “dese”, “things” como “tings”, “three” como “tree”, “brother” como “brudda”."
+				],
+				[
+					"Vogais puras",
+					"“snake”, “maybe” e “train” são um “eh” ou “ie” firme; “snow” e “go”, um “oh” firme."
+				],
+				[
+					"“Bob” como “Bab”",
+					"O O curto é aberto e sem arredondar: “Bab”, “frag”."
+				],
+				[
+					"Peso igual, tom amplo",
+					"As sílabas vêm num ritmo regular e as palavras pequenas não são esmagadas, com grandes oscilações de tom."
+				]
+			]
+		],
+		"south-african": [
+			"Sem R depois de vogal, um “ah” fundo e recuado em “ask”, e o E curto subindo para “i”.",
+			[
+				[
+					"O I curto se divide",
+					"“with” e “will” descem para “wuth” e “wull”, mas perto de K ou G o I continua agudo: “six”, “kids”, “big”, “thick”."
+				],
+				[
+					"“ah” fundo em “ask”",
+					"“ask” tem um “ah” longo e bem recuado, perto de “awsk”."
+				],
+				[
+					"“red” para “rid”",
+					"“red”, “fresh” e “Stella” sobem, e “snack” e “bags” tendem a “sneck”, “begs”."
+				],
+				[
+					"“five” se achata",
+					"Na fala mais carregada, “five” perde o deslizamento: “fahv”."
+				],
+				[
+					"Sem R depois de vogal",
+					"Como na Inglaterra; um R antes de vogal pode ser batido."
+				]
+			]
+		],
+		"l2": [
+			"Os sons e o ritmo de uma primeira língua levados para o inglês.",
+			[
+				[
+					"O mesmo peso em cada sílaba",
+					"A maioria das línguas dá a cada sílaba um tempo parecido. Repare se “to”, “of”, “and” e “for” são ditos por inteiro, onde um nativo os esmaga."
+				]
+			]
+		],
+		"romance": [
+			"Espanhol, português, francês, italiano, romeno: cinco vogais claras e sílabas num ritmo regular.",
+			[
+				[
+					"O I curto vira “ee”",
+					"“six”, “thick”, “big” e “kids” se alongam para “seeks”, “theek”, “beeg”, “keeds”."
+				],
+				[
+					"Sem sopro de ar",
+					"P, T e K começam sem o pequeno sopro: “please”, “call”, “toy” soam mais suaves, perto de B, D, G."
+				],
+				[
+					"Ritmo de metralhadora",
+					"As sílabas vêm num ritmo regular e as palavras pequenas são ditas por inteiro."
+				]
+			]
+		],
+		"spanish": [
+			"Uma vogal antes dos encontros com S (“eStella”), sem som de Z, e um R batido.",
+			[
+				[
+					"“eStella”",
+					"Aparece um “e” curto antes de S mais consoante: “eStella”, “espoons”, “esnow”, “esmall”, “estore”, “estation”."
+				],
+				[
+					"Sem Z",
+					"O Z sai como um S sibilado: “please”, “these”, “peas”, “cheese” e “bags” terminam todos em “ss”."
+				],
+				[
+					"R batido ou vibrante",
+					"O R é um toque rápido da ponta da língua, vibrante no começo da palavra."
+				],
+				[
+					"V para B",
+					"“five” tende a “fibe”: em espanhol, V e B são um só som."
+				],
+				[
+					"SH e CH se trocam",
+					"“she” pode sair como “chee”, e “cheese” como “sheese”."
+				],
+				[
+					"As consoantes finais somem",
+					"Os encontros no fim são cortados: “and” como “an”, “kids” como “kis”."
+				]
+			]
+		],
+		"spanish-spain": [
+			"O TH existe na Espanha, o S é grosso e chiado, e o H arranha.",
+			[
+				[
+					"Um bom TH",
+					"O castelhano tem o seu TH, então “things”, “thick” e “three” costumam sair certos."
+				],
+				[
+					"Um S grosso",
+					"O S é feito com a ponta da língua e soa um pouco como “sh”."
+				],
+				[
+					"Um H áspero",
+					"“her” começa com um som áspero do fundo da boca."
+				]
+			]
+		],
+		"spanish-latam": [
+			"O TH vira T ou S, e o S é leve, às vezes some no fim da palavra.",
+			[
+				[
+					"TH como T ou S",
+					"“things” como “tings” ou “sings”, “three” como “tree”, “these” como “dese”."
+				],
+				[
+					"Um S leve",
+					"O S é fino e limpo. Quem é do Caribe muitas vezes o perde no fim: “peas”, “kids”, “slabs”."
+				],
+				[
+					"Um H suave",
+					"“her” começa com um sopro leve, mais suave que na Espanha."
+				]
+			]
+		],
+		"portuguese": [
+			"Um “ee” acrescentado depois das consoantes finais, um L que vira W, e vogais nasais.",
+			[
+				[
+					"Um “ee” a mais",
+					"Um pequeno “ee” vem depois da consoante final: “big” como “biggy”, “Bob” como “Bobby”, “frog” como “froggy”, “snack” como “snacky”."
+				],
+				[
+					"T e D viram CH e J",
+					"Com esse “ee” depois, o T vira “ch” e o D, “j”: “meet” como “meechy”, “red” como “hedgy”, “plastic” como “plaschic”."
+				],
+				[
+					"O L final vira W",
+					"“call” como “caw”, “small” como “smaw”, “will” como “wiw”."
+				],
+				[
+					"R inicial como H",
+					"Os brasileiros pronunciam o R do começo da palavra como H: “red” como “hed”."
+				],
+				[
+					"Vogais nasais",
+					"Uma vogal antes de N ou M passa pelo nariz e o próprio N some: “and”, “can”, “train”, “station”, “from”."
+				]
+			]
+		],
+		"french": [
+			"Sem H, TH como Z e S, um R de garganta, e a tônica empurrada para a última sílaba.",
+			[
+				[
+					"TH como Z e S",
+					"“these” como “zeez”, “the” como “ze”, “things” como “sings”, “three” como “sree”, “brother” como “brozzer”."
+				],
+				[
+					"H que some",
+					"“her” perde o H: “’er”."
+				],
+				[
+					"R de garganta",
+					"O R é feito no fundo da garganta, como um gargarejo leve."
+				],
+				[
+					"Tônica na última sílaba",
+					"“StelLA”, “plasTIC”, “WednesDAY”, “staTION”: o fim de cada palavra e frase é a parte pesada."
+				],
+				[
+					"O I curto vira “ee”",
+					"“six” como “seeks”, “big” como “beeg”."
+				]
+			]
+		],
+		"french-france": [
+			"França, Bélgica, Suíça. O sotaque francês dos livros: TH como Z e S.",
+			[
+				[
+					"Z e S no lugar de TH",
+					"“the” como “ze” e “things” como “sings”."
+				]
+			]
+		],
+		"french-canada": [
+			"TH como D e T em vez de Z e S, com vogais mais norte-americanas.",
+			[
+				[
+					"D e T no lugar de TH",
+					"No Quebec se diz “dese tings” e “tree”, onde a França diz “zeez sings”."
+				],
+				[
+					"T e D com chiado",
+					"T e D antes de “ee” ganham um S ou Z: um leve “ts” em “plastic”."
+				],
+				[
+					"Vogais norte-americanas",
+					"As vogais de “snack”, “Bob” e “call” ficam mais perto do inglês canadense."
+				]
+			]
+		],
+		"italian": [
+			"Uma vogal acrescentada depois das consoantes finais (“big-a”), consoantes dobradas e um R vibrante.",
+			[
+				[
+					"Um “uh” a mais",
+					"Uma vogal pequena vem depois da consoante final: “big-a”, “frog-a”, “Bob-a”, “and-a”, “red-a”."
+				],
+				[
+					"Consoantes dobradas",
+					"A consoante do meio da palavra é segurada: “Stel-la”."
+				],
+				[
+					"R vibrante",
+					"O R vibra com a ponta da língua."
+				],
+				[
+					"H que some",
+					"“her” como “’er”."
+				],
+				[
+					"TH como T e D",
+					"“things” como “tings”, “three” como “tree”, “these” como “dese”."
+				],
+				[
+					"Uma melodia saltitante",
+					"As vogais tônicas se esticam, com o tom subindo e descendo em cada uma."
+				]
+			]
+		],
+		"romanian": [
+			"Um sotaque latino que mantém o H: R vibrante, vogais claras, nenhuma vogal a mais.",
+			[
+				[
+					"O H fica, e forte",
+					"“her” tem um H claro, um pouco áspero. Quem fala francês, italiano ou espanhol o enfraquece ou perde."
+				],
+				[
+					"R vibrante",
+					"Uma vibração firme, também depois de vogal."
+				],
+				[
+					"Finais limpos",
+					"Nenhuma vogal é acrescentada depois de “big” ou “frog”, o que o separa do italiano e do português."
+				],
+				[
+					"TH como T, D, S ou Z",
+					"“things” como “tings” ou “sings”."
+				]
+			]
+		],
+		"germanic": [
+			"Alemão, holandês, escandinavo: um ritmo parecido com o do inglês, com finais sonoros que endurecem.",
+			[
+				[
+					"Os finais endurecem",
+					"Uma consoante sonora no fim perde a voz: “bags” como “backs”, “kids” como “kits”, “frog” como “frock”, “Bob” como “Bop”, “red” como “ret”, “five” como “fife”."
+				],
+				[
+					"A para E",
+					"“snack” e “bags” sobem para “sneck” e “begs”."
+				],
+				[
+					"Perto do ritmo nativo",
+					"Tônica e tempo ficam perto do inglês, então o sotaque se esconde em sons isolados."
+				]
+			]
+		],
+		"german": [
+			"W como V, TH como S e Z, e finais endurecidos.",
+			[
+				[
+					"O W vira V",
+					"“we will” como “ve vill”, “with” como “vith”, “Wednesday” como “Vednesday”."
+				],
+				[
+					"TH como S e Z",
+					"“things” como “sings”, “these” como “zeez”, “three” como “sree”."
+				],
+				[
+					"S para Z e SH",
+					"Um S antes de vogal zumbe: “six” como “zix”, “also” como “alzo”. Alguns dizem “Shtella” e “shpoons”."
+				],
+				[
+					"R de garganta",
+					"O R é feito no fundo da garganta e some depois de vogal: “her” como “heah”."
+				]
+			]
+		],
+		"dutch": [
+			"Mais suave que o alemão: TH como T e D, um S chiado e um W a meio caminho do V.",
+			[
+				[
+					"TH como T e D",
+					"“these things” como “dese tings”, “three” como “tree”. Os alemães dizem S e Z aqui."
+				],
+				[
+					"Um S chiado",
+					"O S é feito mais atrás e soa um pouco como “sh”."
+				],
+				[
+					"W a meio caminho do V",
+					"O W é feito com lábio e dentes, mais suave que o V alemão."
+				],
+				[
+					"Os finais endurecem",
+					"“bags” como “backs”, “kids” como “kits”, “five” como “fife”."
+				]
+			]
+		],
+		"dutch-netherlands": [
+			"Um R grosso, quase americano, no fim da palavra, e vogais longas que deslizam.",
+			[
+				[
+					"R recolhido no fim",
+					"“her”, “store” e “brother” terminam num R grosso que soa americano."
+				],
+				[
+					"Vogais longas que deslizam",
+					"“snow”, “go” e “maybe” deslizam de forma clara."
+				],
+				[
+					"O S mais chiado",
+					"O S parecido com “sh” é mais forte nos Países Baixos."
+				]
+			]
+		],
+		"dutch-belgium": [
+			"Um R batido com a ponta da língua, vogais mais puras e um S mais limpo.",
+			[
+				[
+					"R batido",
+					"O R é um toque ou uma vibração curta da ponta da língua."
+				],
+				[
+					"Vogais longas mais firmes",
+					"“snow”, “go” e “maybe” são mantidos com pouco deslizamento."
+				],
+				[
+					"Uma fala mais suave",
+					"Mais delicada no geral, com um S mais limpo que nos Países Baixos."
+				]
+			]
+		],
+		"scandinavian": [
+			"Sueco, norueguês, dinamarquês: um tom cantado, sem Z, e CH como SH.",
+			[
+				[
+					"Tom cantado",
+					"O tom sobe e desce em cada palavra tônica, mais ainda em sueco e norueguês."
+				],
+				[
+					"Sem Z",
+					"“please”, “these”, “peas” e “cheese” terminam num S sibilado."
+				],
+				[
+					"CH como SH",
+					"“cheese” tende a “sheese”."
+				],
+				[
+					"W para V",
+					"“we”, “will” e “Wednesday” podem começar com V."
+				],
+				[
+					"TH como T e D",
+					"“things” como “tings”, “these” como “dese”."
+				]
+			]
+		],
+		"slavic": [
+			"O russo, o polonês e os vizinhos: um R vibrante, W como V e finais endurecidos.",
+			[
+				[
+					"O W vira V",
+					"“we will” como “ve vill”, “with” como “vit”."
+				],
+				[
+					"R vibrante",
+					"O R é batido ou vibrante, e pronunciado depois de vogal."
+				],
+				[
+					"O I curto vira “ee”",
+					"“six” como “seeks”, “big” como “beeg”; e “snack” sobe para “snek”."
+				],
+				[
+					"Os finais endurecem",
+					"“bags” como “backs”, “frog” como “frock”, “Bob” como “Bop”."
+				]
+			]
+		],
+		"russian": [
+			"O H como um “kh” áspero, consoantes amolecidas antes de “ee”, e um L escuro e pesado.",
+			[
+				[
+					"H como “kh”",
+					"“her” começa com um som áspero do fundo da boca: “kher”."
+				],
+				[
+					"Entra um “y”",
+					"As consoantes amolecem antes de “ee”: “need” como “nyeed”, “meet” como “myeet”, “peas” como “pyeez”."
+				],
+				[
+					"L escuro e pesado",
+					"O L é grosso e escuro em todo lugar: “please”, “blue”, “plastic”."
+				],
+				[
+					"NG termina em K",
+					"“things” como “sinks”, “bring” como “brink”."
+				],
+				[
+					"TH como S e Z, ou T e D",
+					"“things” como “sings”, “these” como “zeez”."
+				],
+				[
+					"Melodia pesada e descendente",
+					"Tônicas fortes, com o tom despencando depois de cada uma."
+				]
+			]
+		],
+		"ukrainian": [
+			"Perto do russo, mas com um H soprado de verdade e um som mais suave no geral.",
+			[
+				[
+					"Um H de verdade",
+					"“her” tem um H suave e sonoro, não o “kh” russo."
+				],
+				[
+					"V para W no fim",
+					"Um V final amolece para W: “five” como “fi-w”."
+				],
+				[
+					"Vogais átonas mais cheias",
+					"As vogais átonas mantêm a cor em vez de se borrarem."
+				]
+			]
+		],
+		"polish": [
+			"Tônica na penúltima sílaba, um L claro e um NG que termina em K ou G.",
+			[
+				[
+					"NG termina em K ou G",
+					"“bring” como “brink”, “things” como “tinks”."
+				],
+				[
+					"L claro",
+					"O L é leve, sem a escuridão pesada do russo."
+				],
+				[
+					"TH como T, D ou F",
+					"“things” como “tings” ou “fings”, “these” como “dese”."
+				],
+				[
+					"Um I curto abafado",
+					"Depois de uma consoante dura, o I curto fica abafado e central: “six”, “with”."
+				],
+				[
+					"Tônica fixa na penúltima",
+					"A tônica cai na penúltima sílaba, o que dá uma cadência regular."
+				]
+			]
+		],
+		"czech-slovak": [
+			"Tônica sempre na primeira sílaba, e um H de verdade.",
+			[
+				[
+					"Tônica na primeira sílaba",
+					"Toda palavra é acentuada na primeira sílaba, com vogais longas e curtas bem diferentes."
+				],
+				[
+					"Um H de verdade",
+					"“her” tem um H sonoro, não “kh”."
+				],
+				[
+					"Os finais endurecem",
+					"“bags” como “backs”, “kids” como “kits”."
+				]
+			]
+		],
+		"bulgarian": [
+			"Mais leve que o russo, com uma vogal “uh” forte e vogais átonas borradas.",
+			[
+				[
+					"Um “uh” forte",
+					"A vogal neutra é cheia e escura, e as vogais átonas se borram em direção a ela."
+				],
+				[
+					"Os finais endurecem",
+					"“bags” como “backs”, “frog” como “frock”."
+				],
+				[
+					"Pouco amolecimento",
+					"As consoantes continuam duras antes de “ee”: nada de “nyeed”."
+				]
+			]
+		],
+		"macedonian": [
+			"Vogais claras e sem redução, com a tônica puxada para o começo da palavra.",
+			[
+				[
+					"Tônica puxada para a frente",
+					"Nas palavras longas a tônica cai cedo, na antepenúltima sílaba."
+				],
+				[
+					"Vogais claras",
+					"Cinco vogais limpas, cada uma dita por inteiro, sem borrar."
+				],
+				[
+					"Os finais endurecem",
+					"“bags” como “backs”, “kids” como “kits”."
+				]
+			]
+		],
+		"serbo-croatian": [
+			"O sotaque eslavo cujos finais continuam sonoros, com um tom melódico.",
+			[
+				[
+					"Os finais continuam sonoros",
+					"“bags”, “kids” e “frog” mantêm os finais sonoros. Quem fala russo, polonês e búlgaro os endurece."
+				],
+				[
+					"Tom melódico",
+					"O tom sobe ou desce em cada sílaba tônica."
+				],
+				[
+					"Cinco vogais claras",
+					"As vogais átonas não se borram."
+				]
+			]
+		],
+		"middle-eastern": [
+			"Árabe, persa, turco, hebraico: um R vibrante ou de garganta e vogais que quebram os encontros consonantais.",
+			[
+				[
+					"Os encontros se quebram",
+					"Uma vogal entra antes ou dentro de um grupo de consoantes: “Stella”, “spoons”, “plastic”, “three”."
+				],
+				[
+					"Um R forte",
+					"O R é batido, vibrante ou feito na garganta, e pronunciado em todo lugar."
+				]
+			]
+		],
+		"arabic": [
+			"P como B, V como F, um R vibrante, e o I e o E curtos que trocam de lugar.",
+			[
+				[
+					"O P vira B",
+					"“please” como “blease”, “peas” como “beas”, “plastic” como “blastic”, “scoop” como “scoob”."
+				],
+				[
+					"O V vira F",
+					"“five” como “fife”."
+				],
+				[
+					"I e E trocam de lugar",
+					"“six” para “sex”, “big” para “beg”, “red” para “rid”."
+				],
+				[
+					"Uma vogal dentro dos encontros",
+					"“spoons” como “sipoons”, “plastic” como “bilastic”, “three” como “thiree”."
+				],
+				[
+					"R vibrante, sempre pronunciado",
+					"Um toque ou uma vibração firme, também depois de vogal."
+				],
+				[
+					"Um G duro depois de NG",
+					"“things” como “thing-gz”, “bring” como “bring-g”."
+				]
+			]
+		],
+		"arabic-gulf": [
+			"O TH fica intacto, e o P como B mais forte.",
+			[
+				[
+					"Um bom TH",
+					"Os dialetos do Golfo têm TH, então “these”, “things” e “three” costumam sair certos."
+				],
+				[
+					"P como B bem marcado",
+					"“blease”, “blastic”, “sboons”."
+				],
+				[
+					"Um passo pesado e deliberado",
+					"Consoantes fundas e enfáticas, e um ritmo medido."
+				]
+			]
+		],
+		"arabic-levant": [
+			"Um sotaque mais leve e melódico. Na cidade, o TH vira S e Z.",
+			[
+				[
+					"TH como S e Z",
+					"Em Beirute, Damasco e Amã, “things” é “sings” e “these” é “zeez”. Os iraquianos costumam manter o TH."
+				],
+				[
+					"O P é menos problema",
+					"O árabe iraquiano tem P, então “please” e “peas” muitas vezes saem certos."
+				],
+				[
+					"Melodia mais leve",
+					"Consoantes mais suaves e uma linha mais musical que no Golfo."
+				]
+			]
+		],
+		"arabic-north-africa": [
+			"Os egípcios dizem S e Z no lugar de TH; os marroquinos encurtam as vogais e lidam bem com encontros.",
+			[
+				[
+					"Egito: TH como S e Z",
+					"“things” como “sings”, “these” como “zeez”, “three” como “sree”."
+				],
+				[
+					"Marrocos: encontros limpos",
+					"O árabe marroquino é cheio de encontros consonantais, então “spoons” e “plastic” não ganham vogal a mais e as vogais curtas são encurtadas."
+				],
+				[
+					"Marrocos: às vezes um R francês",
+					"A escola em francês pode trazer um R de garganta e a tônica na última sílaba."
+				]
+			]
+		],
+		"persian": [
+			"Uma vogal antes dos encontros com S como no espanhol, W como V, e um bom P e V, ao contrário do árabe.",
+			[
+				[
+					"“eStella”, “pelastic”",
+					"Um “e” antes dos encontros com S (“espoons”, “estore”) e dentro dos outros: “pelastic”, “bolu”, “teree”, “terain”."
+				],
+				[
+					"O W vira V",
+					"“we will” como “ve vill”, “Wednesday” como “Vednesday”."
+				],
+				[
+					"P e V saem certos",
+					"“please” e “five” saem certos. Quem fala árabe diz “blease” e “fife”."
+				],
+				[
+					"Um “aw” arredondado",
+					"“call”, “small” e “also”, e muitas vezes “Bob” e “frog”, ganham uma vogal funda e arredondada."
+				],
+				[
+					"TH como T e D",
+					"“things” como “tings”, “these” como “dese”."
+				],
+				[
+					"Tônica na última sílaba",
+					"Uma linha suave que sobe para o fim de cada frase."
+				]
+			]
+		],
+		"turkish": [
+			"Uma vogal enfiada em cada encontro (“sipoons”), W como V, e finais endurecidos.",
+			[
+				[
+					"Uma vogal dentro do encontro",
+					"“spoons” como “sipoons”, “snow” como “sinow”, “Stella” como “Sitella”, “plastic” como “pilastic”, “train” como “tiren”. O espanhol e o persa põem a vogal antes."
+				],
+				[
+					"O W vira V",
+					"“we will” como “ve vill”."
+				],
+				[
+					"Os finais endurecem",
+					"“Bob” como “Bop”, “bags” como “backs”, “red” como “ret”."
+				],
+				[
+					"Um R sussurrado no fim",
+					"O R é batido, e no fim da palavra vira um chiado soprado."
+				],
+				[
+					"Plano e regular",
+					"Tom uniforme, com uma tônica leve na última sílaba."
+				]
+			]
+		],
+		"hebrew": [
+			"Um R de garganta como o francês, cinco vogais simples e uma fala direta e descendente.",
+			[
+				[
+					"R de garganta",
+					"O R é feito no fundo da garganta, e é pronunciado também depois de vogal."
+				],
+				[
+					"Cinco vogais simples",
+					"“six” como “seeks”, “snack” como “snek”."
+				],
+				[
+					"H fraco",
+					"“her” tem um H fraco ou nenhum."
+				],
+				[
+					"TH como T e D, ou S e Z",
+					"“these things” como “dese tings” ou “zeez sings”."
+				],
+				[
+					"Direto e descendente",
+					"Tônica no fim da palavra e uma linha plana que cai no final."
+				]
+			]
+		],
+		"kurdish": [
+			"Perto do persa, mas com um W próprio.",
+			[
+				[
+					"Um bom W",
+					"“we will” mantém o W. Quem fala persa e turco diz V."
+				],
+				[
+					"R vibrante",
+					"Uma vibração firme."
+				],
+				[
+					"Uma vogal nos encontros",
+					"“spoons” e “plastic” ganham uma vogal a mais."
+				]
+			]
+		],
+		"south-asian": [
+			"Índia, Paquistão, Bangladesh, Nepal: T e D com a língua curvada para trás, e V e W como um só som.",
+			[
+				[
+					"T e D retroflexos",
+					"T e D são feitos com a ponta da língua curvada para trás contra o céu da boca, o que dá um som oco e duro. É a assinatura."
+				],
+				[
+					"V e W são um só som",
+					"“five”, “we”, “will” e “Wednesday” dividem um som a meio caminho entre V e W."
+				],
+				[
+					"TH contra os dentes",
+					"“things” e “three” começam com um T soprado nos dentes; “these” e “brother”, com um D."
+				],
+				[
+					"Vogais longas e puras",
+					"“snake”, “maybe” e “train” são um “eh” firme; “snow”, “go” e “also”, um “oh” firme."
+				],
+				[
+					"R batido, sempre pronunciado",
+					"O R é um toque leve e é pronunciado depois de vogal."
+				],
+				[
+					"Cantado que sobe",
+					"Sílabas iguais, com o tom subindo na palavra tônica."
+				]
+			]
+		],
+		"hindi-urdu": [
+			"O som sul-asiático de referência, muitas vezes com uma vogal antes dos encontros com S.",
+			[
+				[
+					"“iStella”",
+					"Um “i” curto antes de S mais consoante: “ispoons”, “ismall”, “istore”, “istation”."
+				],
+				[
+					"Z para J",
+					"Alguns falantes de híndi dizem “pleaj” e “cheej”. Os de urdu mantêm o Z."
+				],
+				[
+					"A para E",
+					"“snack” e “bags” sobem para “snek” e “begs”."
+				]
+			]
+		],
+		"bengali": [
+			"S para SH, F e V como P e B soprados, e vogais mais redondas.",
+			[
+				[
+					"O S vira SH",
+					"“six” como “shix”, “Stella” como “Shtella”, “small” como “shmall”, “also” como “olsho”."
+				],
+				[
+					"F e V como PH e BH",
+					"“five” como “phibe”, “fresh” como “phresh”, “frog” como “phrog”."
+				],
+				[
+					"O Z vira J",
+					"“please” como “pleej”, “cheese” como “cheej”, “these” como “deej”."
+				],
+				[
+					"Vogais mais redondas",
+					"O A curto se arredonda para “aw”, e vogais longas e curtas soam iguais: “six” e “seeks”."
+				],
+				[
+					"T e D mais suaves",
+					"Menos curvados para trás que no híndi."
+				]
+			]
+		],
+		"nepali": [
+			"O SH se achata em S, F e V viram PH e B, e a melodia é plana.",
+			[
+				[
+					"O SH vira S",
+					"“she” como “see”, “fresh” como “fres”, “station” como “stesan”."
+				],
+				[
+					"F e V como PH e B",
+					"“five” como “phibe”."
+				],
+				[
+					"O Z vira J",
+					"“please” como “pleej”."
+				],
+				[
+					"Melodia plana",
+					"Regular e plana, com menos subida que o híndi."
+				]
+			]
+		],
+		"punjabi": [
+			"Um tom saltitante de língua tonal, e “sa-” antes dos encontros com S.",
+			[
+				[
+					"Tom saltitante",
+					"O punjabi é tonal: o tom desce e sobe com força nas sílabas tônicas."
+				],
+				[
+					"“sa-poons”",
+					"A vogal a mais vem depois do S: “sapoons”, “satore”. Quem fala híndi a põe antes: “ispoons”."
+				],
+				[
+					"Consoantes pesadas",
+					"T e D bem retroflexos, e consoantes seguradas por muito tempo."
+				]
+			]
+		],
+		"gujarati": [
+			"Uma voz soprada, Z para J e F como P soprado.",
+			[
+				[
+					"O Z vira J",
+					"“please” como “pleej”, “cheese” como “cheej”."
+				],
+				[
+					"F como PH",
+					"“five” como “phive”, “fresh” como “phresh”."
+				],
+				[
+					"Voz soprada",
+					"Um timbre suave e murmurado em muitas vogais."
+				]
+			]
+		],
+		"dravidian": [
+			"Tâmil, telugo, malaiala, canarês: até o L e o N se curvam para trás, e o ritmo é rápido e regular.",
+			[
+				[
+					"L e N retroflexos",
+					"O L e o N também são feitos com a língua curvada para trás."
+				],
+				[
+					"Um “u” a mais",
+					"Um “u” curto vem depois da consoante final: “and-u”, “big-u”, “Bob-u”."
+				],
+				[
+					"Entra um “y” ou um “w”",
+					"Uma palavra que começa com vogal pode ganhar uma semivogal: “ask” e “and” com um leve “y”, “also” com um leve “w”."
+				],
+				[
+					"Rápido e regular",
+					"Sílabas rápidas e picadas, todas do mesmo tamanho."
+				]
+			]
+		],
+		"pashto": [
+			"Afeganistão e noroeste do Paquistão: F como P, com T e D retroflexos.",
+			[
+				[
+					"O F vira P",
+					"“five” como “pive”, “fresh” como “presh”, “frog” como “prog”."
+				],
+				[
+					"T e D retroflexos",
+					"T e D são feitos com a ponta da língua curvada para trás, como no híndi."
+				],
+				[
+					"TH como T e D",
+					"“things” como “tings”."
+				]
+			]
+		],
+		"east-asian": [
+			"Chinês, japonês, coreano: sílabas ditas uma de cada vez. L e R separam os três.",
+			[
+				[
+					"Sílaba por sílaba",
+					"Cada sílaba tem duração parecida e o seu próprio tom, e as palavras não se emendam."
+				],
+				[
+					"L e R",
+					"Cada língua trata o L e o R de um jeito, então “Stella”, “red”, “bring” e “call” são as palavras para comparar."
+				],
+				[
+					"Finais fracos",
+					"As consoantes no fim da palavra caem, são cortadas ou ganham uma vogal."
+				]
+			]
+		],
+		"chinese": [
+			"Sílabas tonais e picadas, finais que caem e TH como S.",
+			[
+				[
+					"Os finais caem",
+					"As consoantes finais somem ou enfraquecem: “big” como “bi”, “frog” como “fro”, “need” como “nee”, “and” como “an”."
+				],
+				[
+					"TH como S e Z",
+					"“things” como “sings”, “thick” como “sick”, “three” como “sree”, “these” como “zeez”."
+				],
+				[
+					"O L final vira “o”",
+					"“call” como “caw”, “small” como “smaw”, “will” como “wiw”."
+				],
+				[
+					"Um tom em cada sílaba",
+					"Cada sílaba carrega o seu tom, o que dá uma linha picada, em degraus."
+				]
+			]
+		],
+		"mandarin": [
+			"Finais que caem, TH como S, V como W, e no norte um R bem curvado.",
+			[
+				[
+					"O V vira W",
+					"“five” termina em W ou em nada: “fi-w”."
+				],
+				[
+					"Um R curvado depois de vogal",
+					"Quem é do norte tem o seu próprio R, então “her”, “store” e “brother” ficam bem curvados."
+				],
+				[
+					"N e NG se trocam",
+					"“things” como “thins”, “bring” como “brin”."
+				],
+				[
+					"N e L se trocam",
+					"Quem é do sul e do centro diz “need” como “leed” e “snow” como “slow”."
+				],
+				[
+					"A para E",
+					"“snack” como “snek”, “bags” como “begs”."
+				]
+			]
+		],
+		"mandarin-mainland": [
+			"Um R curvado e SH, CH e S claros.",
+			[
+				[
+					"R curvado",
+					"“her”, “store” e “brother” terminam num R pesado, sobretudo em Pequim e no norte."
+				],
+				[
+					"SH e S ficam separados",
+					"“she” e “fresh” têm um SH claro; “six” e “snow”, um S claro."
+				]
+			]
+		],
+		"mandarin-taiwan": [
+			"Sem R curvado, o SH achatado em S, e uma linha mais leve e suave.",
+			[
+				[
+					"Sem R depois de vogal",
+					"“her”, “store” e “brother” terminam sem R."
+				],
+				[
+					"O SH vira S",
+					"“she” como “see”, “fresh” como “fres”, “station” como “stasion”."
+				],
+				[
+					"F para HW",
+					"Quem fala hokkien taiwanês em casa pode dizer “five” como “hwive”."
+				],
+				[
+					"Uma melodia mais suave",
+					"Mais leve e delicada que no norte do continente."
+				]
+			]
+		],
+		"cantonese": [
+			"Finais cortados secos, R como L ou W, N como L, e vogais à britânica.",
+			[
+				[
+					"Finais cortados",
+					"Um P, T ou K final é cortado sem soltar: “thick”, “snack”, “big”, “meet” e “red” param de repente."
+				],
+				[
+					"O R vira L ou W",
+					"“red” como “wed”, “bring” como “bling”, “fresh” como “flesh”, “frog” como “fog”, “train” como “chain”."
+				],
+				[
+					"O N vira L",
+					"“need” como “leed”, “snow” como “slow”, “snake” como “slake”."
+				],
+				[
+					"TH como F e D",
+					"“things” como “fings”, “three” como “free”, “thick” como “fick”."
+				],
+				[
+					"Z como S, SH como S",
+					"“please” e “cheese” terminam em S; “she” como “see”."
+				],
+				[
+					"Sem R depois de vogal",
+					"O inglês de Hong Kong segue o britânico: “her” e “store” não têm R, e “ask” é “ahsk”."
+				]
+			]
+		],
+		"japanese": [
+			"L e R fundidos num só toque, uma vogal depois de cada consoante e uma linha plana e regular.",
+			[
+				[
+					"L e R são um só toque",
+					"“Stella” como “Sutera”, “please” como “purizu”, “blue” como “buru”, “call” como “koru”."
+				],
+				[
+					"Uma vogal depois de cada consoante",
+					"“snack” como “su-na-kku”, “big” como “bi-ggu”, “frog” como “fu-ro-ggu”, “and” como “an-do”."
+				],
+				[
+					"TH como S e Z",
+					"“things” como “sings”, “thick” como “sick”, “these” como “zeez”, “brother” como “buraza”."
+				],
+				[
+					"O V vira B, o F é soprado",
+					"“five” como “faibu”, com um F suave soprado entre os dois lábios."
+				],
+				[
+					"“si” vira “shi”",
+					"“six” como “shikkusu”."
+				],
+				[
+					"Plano e regular",
+					"Batidas iguais, pequenos degraus de tom e quase nenhuma tônica."
+				]
+			]
+		],
+		"korean": [
+			"F como P, V como B, Z como J, e um B que endurece em P no começo da palavra.",
+			[
+				[
+					"O F vira P, o V vira B",
+					"“five” como “pibe”, “fresh” como “presh”, “frog” como “prog”, “for” como “por”."
+				],
+				[
+					"O Z vira J",
+					"“please” como “pleej”, “cheese” como “cheej”, “these” como “deej”."
+				],
+				[
+					"O B endurece em P",
+					"B, D e G no começo da palavra perdem a voz: “Bob” para “Pop”, “big” para “pig”, “bags” para “pags”."
+				],
+				[
+					"Um “uh” a mais",
+					"Um “uh” curto vem depois de alguns finais: “cheese-uh”, “snake-uh”, “fresh-ee”."
+				],
+				[
+					"Um L final claro",
+					"O L final é forte e leve: “call”, “small”, “will”. Entre vogais, L e R se fundem num toque."
+				],
+				[
+					"Plano, com a última sílaba longa",
+					"Sílabas iguais e uma subida ou descida esticada no fim de cada frase."
+				]
+			]
+		],
+		"mongolian": [
+			"Um R vibrante, um L soprado e sibilante, e a tônica na primeira sílaba.",
+			[
+				[
+					"Um L sibilante",
+					"O L é feito com ar escapando pelos lados da língua, perto de “hl” ou “shl”."
+				],
+				[
+					"R vibrante",
+					"Uma vibração firme, pronunciada depois de vogal."
+				],
+				[
+					"Tônica na primeira sílaba",
+					"Tônica na primeira sílaba, com as vogais seguintes encurtadas."
+				]
+			]
+		],
+		"southeast-asian": [
+			"Vietnamita, tailandês, filipino, indonésio: os finais de palavra se perdem e cada sílaba é curta.",
+			[
+				[
+					"Finais que faltam",
+					"As consoantes finais, e sobretudo os encontros finais, caem ou são cortados: “six” como “sik”, “kids” como “kit”, “things” como “ting”."
+				],
+				[
+					"TH como T e D",
+					"“things” como “tings”, “these” como “dese”, “three” como “tree”."
+				],
+				[
+					"Sílabas curtas e separadas",
+					"Cada sílaba é breve e fica sozinha."
+				]
+			]
+		],
+		"vietnamese": [
+			"Os finais de palavra somem, o L final vira N e cada sílaba tem o seu tom.",
+			[
+				[
+					"Os finais somem",
+					"“six” como “sik”, “five” como “fi”, “please” como “plea”, “kids” como “kit”, “snake” como “sney”."
+				],
+				[
+					"O L final vira N",
+					"“call” como “cawn”, “small” como “smawn”, “will” como “win”."
+				],
+				[
+					"P inicial para B",
+					"O vietnamita não tem P no começo da palavra: “please” como “blease”, “peas” como “bea”."
+				],
+				[
+					"TR como CH",
+					"“train” como “chain”, “three” como “chee”."
+				],
+				[
+					"Um tom em cada sílaba",
+					"Sílabas curtas e secas, cada uma com o seu tom, sem ligação entre as palavras."
+				]
+			]
+		],
+		"thai": [
+			"R como L, finais reduzidos a P, T, K ou N, “sa-” antes dos encontros com S, e a tônica na última sílaba.",
+			[
+				[
+					"O R vira L, ou cai",
+					"“red” como “led”, “bring” como “bing”, “fresh” como “fet”, “three” como “tee”, “frog” como “fog”, “blue” como “boo”."
+				],
+				[
+					"Finais reduzidos",
+					"Só alguns sons podem fechar uma palavra tailandesa: “call” como “cawn”, “fresh” como “fret”, “cheese” como “cheet”, “bags” como “bak”."
+				],
+				[
+					"“sa-poon”",
+					"Uma vogal depois do S: “sa-poon”, “sa-now”, “sa-tella”, “sa-nack”, “sa-mall”."
+				],
+				[
+					"O SH vira CH",
+					"“she” como “chee”, “station” como “stay-chan”."
+				],
+				[
+					"Tônica na última sílaba",
+					"A última sílaba de cada palavra é longa e leva uma subida ou descida: “Stel-LA”, “plas-TIC”."
+				]
+			]
+		],
+		"filipino": [
+			"Um R à americana, mas batido; F como P, V como B, e vogais “ah” abertas.",
+			[
+				[
+					"F como P, V como B",
+					"“five” como “pibe”, “fresh” como “presh”, “frog” como “prog”. Os mais jovens costumam evitar isso."
+				],
+				[
+					"R batido, sempre pronunciado",
+					"O R é pronunciado em todo lugar como no inglês americano, mas batido ou com uma vibração curta."
+				],
+				[
+					"“ah” aberto",
+					"“snack”, “bags”, “plastic” e “ask” têm um “ah” largo: “snahk”, “bahgs”."
+				],
+				[
+					"TH como T e D",
+					"“things” como “tings”, “these” como “dese”, “brother” como “brader”."
+				],
+				[
+					"O Z vira S",
+					"“please” como “pleass”, “cheese” como “chiss”."
+				],
+				[
+					"Nítido e regular",
+					"Sílabas limpas e regulares, sem sopro no P, no T e no K."
+				]
+			]
+		],
+		"indonesian-malay": [
+			"As oclusivas finais cortadas na garganta, F e V para P, e um R vibrante.",
+			[
+				[
+					"Finais cortados na garganta",
+					"Um P, T, K, B, D ou G final vira uma parada na garganta: “big”, “snack”, “frog”, “Bob”, “red”."
+				],
+				[
+					"F e V para P",
+					"“five” como “pife” ou “faif”."
+				],
+				[
+					"R vibrante",
+					"Os indonésios fazem vibrar todo R. Os malaios muitas vezes seguem o inglês britânico e o perdem depois de vogal."
+				],
+				[
+					"SH como S, Z como S ou J",
+					"“she” como “see”, “please” como “pleass”."
+				],
+				[
+					"Regular, com a última sílaba longa",
+					"Tônica plana e uma sílaba final esticada."
+				]
+			]
+		],
+		"african": [
+			"África Ocidental e Oriental: poucas vogais puras, TH como T e D, e cada sílaba com o peso inteiro.",
+			[
+				[
+					"Poucas vogais puras",
+					"“her” como “heh” ou “ha”, “brother” como “broda”, “snake” com um “eh” firme, “snow” com um “oh” firme."
+				],
+				[
+					"TH como T e D",
+					"“things” como “tings”, “these” como “dese”, “three” como “tree”."
+				],
+				[
+					"Peso inteiro do começo ao fim",
+					"Nenhuma sílaba é esmagada, e o tom se move em degraus como numa língua tonal."
+				]
+			]
+		],
+		"west-african": [
+			"Nigéria, Gana, Serra Leoa: sem R depois de vogal, vogais “ah” abertas e um tom em degraus, tonal.",
+			[
+				[
+					"Sem R depois de vogal",
+					"“store” como “sto”, “for” como “fo”, “brother” como “broda”."
+				],
+				[
+					"“ah” aberto",
+					"“snack”, “bags”, “ask” e “plastic” têm todos um “ah” largo, e “six” soa como “seeks”."
+				],
+				[
+					"Encontros finais cortados",
+					"“kids” como “kid”, “things” como “ting”, “slabs” como “slab”."
+				],
+				[
+					"Tom em degraus, tonal",
+					"Tons altos e baixos se alternam de uma sílaba para outra."
+				]
+			]
+		],
+		"ethiopian-eritrean": [
+			"Amárico e tigrínia: um R vibrante, uma vogal enfiada nos encontros e consoantes dobradas.",
+			[
+				[
+					"R vibrante, sempre pronunciado",
+					"Uma vibração clara, também depois de vogal. Quem é da África Ocidental e Oriental costuma perder esse R."
+				],
+				[
+					"Uma vogal nos encontros",
+					"“spoons” como “sipoons” ou “ispoons”, “plastic” como “pilastic”, “three” como “tiree”."
+				],
+				[
+					"TH como S e Z, ou T e D",
+					"“these” como “zeez”, “things” como “sings”."
+				],
+				[
+					"Consoantes secas e estaladas",
+					"P, T e K podem sair com um estalo duro, e as consoantes do meio são seguradas por muito tempo."
+				]
+			]
+		],
+		"east-african": [
+			"Quênia, Uganda, Tanzânia: cinco vogais puras, L e R que se trocam, e um ritmo calmo e regular.",
+			[
+				[
+					"Cinco vogais puras",
+					"“her” como “ha”, “brother” como “bratha”, “six” como “seeks”, “call” como “col”."
+				],
+				[
+					"L e R se trocam",
+					"Quem fala quicuio e outras línguas bantas pode dizer “red” como “led”, “please” como “prease”, “frog” como “flog”."
+				],
+				[
+					"Uma vogal a mais",
+					"Uma vogal pequena depois da consoante final: “big-i”, “and-i”."
+				],
+				[
+					"SH e S se trocam",
+					"“she” como “see”, “fresh” como “fres”, ou “cheese” como “sheese”."
+				],
+				[
+					"Calmo e regular",
+					"Um ritmo medido, com a tônica na penúltima sílaba."
+				]
+			]
+		]
+	},
+	"tips": {
+		"australian|new-zealand": "Ouça “six” e “kids”. Um “seex” tenso é australiano; “sux” e “kuds” são neozelandeses. Depois “red”: “rid” é Nova Zelândia.",
+		"american|canadian": "Vá ao A. No Canadá, “plastic” e “ask” se abrem para “ah”, e “bags” sobe para “baygs”. Este parágrafo não tem “about”, então só sobram as vogais.",
+		"north-american|irish": "Os dois pronunciam todo R. No irlandês, “things” e “three” começam com um T nos dentes, e “snow” e “snake” não deslizam.",
+		"north-american|scottish": "Os dois pronunciam todo R, mas o R escocês é batido ou vibrante, e “snow” e “go” são um “oh” seco.",
+		"english-england|australian": "Nenhum dos dois tem R depois de vogal. No australiano, “snake” se abre em “snike” e “five” em “foive”, e as afirmações sobem no fim.",
+		"scottish|irish": "O R escocês é batido e duro, e as vogais curtas e secas. O R irlandês é liso, e o TH vira T: “tings”, “tree”.",
+		"scottish|northern-irish": "Na Irlanda do Norte as afirmações sobem no fim e o R é curvado, não batido. “snake” se parte em “snee-uk”.",
+		"irish|northern-irish": "A Irlanda do Norte sobe no fim das afirmações e mantém um TH de verdade. Na República, o TH vira T e D.",
+		"england-south|england-north": "Duas palavras decidem. “ask”: um “ahsk” longo é o Sul, um “ask” curto e achatado, o Norte. “brother”: um “uh” aberto é o Sul, a vogal de “put”, o Norte.",
+		"english-england|south-african": "No sul-africano, “with” e “will” descem para “wuth” e “wull”, “red” sobe para “rid”, e “ask” tem um “ah” bem fundo.",
+		"us-south|us-midwest": "“five” é o teste: “fahv” é o Sul. Um “snee-ack” elevado no lugar de “snack” aponta para os Grandes Lagos.",
+		"us-new-england|us-new-york": "Os dois podem largar o R. Nova York sobe “call” e “small” para um “caw-ul” apertado; Boston abre “Bob” para “Bawb” e deixa “call” mais baixo.",
+		"us-west|us-midwest": "Procure um A elevado em “snack” e “ask” (Grandes Lagos) ou um “oh” longo e firme em “snow” (Meio-Oeste superior). Se não houver nenhum dos dois, pense no Oeste.",
+		"spanish|portuguese": "O espanhol põe uma vogal na frente: “eStella”, “espoons”. O português põe uma no fim: “biggy”, “froggy”, e troca o L final por W: “caw” no lugar de “call”.",
+		"spanish|italian": "O espanhol põe uma vogal antes dos encontros com S (“eStella”) e não tem Z. O italiano põe uma depois das consoantes finais (“big-a”) e perde o H.",
+		"spanish|french": "O R decide: batido com a ponta da língua é espanhol, gargarejado na garganta é francês. O francês também perde o H e diz “ze” no lugar de “the”.",
+		"french|italian": "Os dois perdem o H. O R francês fica na garganta e o TH vira Z e S; o italiano é vibrante, o TH vira T e D, e uma vogal vem depois de “big” e “frog”.",
+		"italian|portuguese": "Os dois põem uma vogal no fim. O português transforma “meet” em “meechy” e “call” em “caw”, e passa as vogais pelo nariz.",
+		"italian|romanian": "O romeno mantém um H forte em “her” e não põe vogal depois de “big” ou “frog”.",
+		"spanish|romanian": "Nada de “eStella” no romeno, e o Z sai bem: “please” e “cheese” zumbem no fim.",
+		"german|dutch": "TH: o alemão diz S e Z (“sings”, “zeez”), o holandês, T e D (“tings”, “dese”). W: um V duro no alemão, mais suave no holandês. O S holandês é chiado.",
+		"german|scandinavian": "O tom escandinavo sobe e desce e “cheese” tende a “sheese”. O alemão é mais plano, com “ve vill” e um R de garganta.",
+		"dutch|scandinavian": "O holandês tem o S chiado e finais duros (“backs” no lugar de “bags”). O escandinavo tem o tom cantado.",
+		"dutch-netherlands|dutch-belgium": "O R no fim de “her” e “store”: grosso e com cara de americano nos Países Baixos, batido em Flandres.",
+		"russian|polish": "O H russo é “kh” (“kher”), o L é pesado e escuro, e um “y” entra em “need”. O polonês tem um L claro e uma tônica fixa na penúltima.",
+		"russian|serbo-croatian": "O russo endurece os finais (“backs” no lugar de “bags”) e amolece as consoantes (“nyeed”). O sérvio e o croata mantêm os finais sonoros e as consoantes duras.",
+		"russian|bulgarian": "O búlgaro tem pouco do “y” russo em “need” e “meet”, e um “uh” cheio e escuro nas palavras pequenas.",
+		"bulgarian|macedonian": "O búlgaro borra as vogais átonas em direção a “uh”. O macedônio mantém cada vogal clara e puxa a tônica para o começo da palavra.",
+		"arabic|persian": "P e V. Árabe: “blease”, “fife”. O persa tem os dois sons, mas troca o W por V (“ve vill”) e diz “eStella”.",
+		"arabic|turkish": "O árabe troca o P por B e o V por F. O turco os mantém, troca o W por V e endurece os finais: “Bop” no lugar de “Bob”.",
+		"persian|turkish": "Onde vai a vogal a mais. O persa a põe na frente (“eStella”, “espoons”); o turco a enfia dentro (“Sitella”, “sipoons”). O turco também endurece os finais.",
+		"arabic|hebrew": "O R: vibrante com a ponta da língua no árabe, na garganta no hebraico. O hebraico não tem problema com o P.",
+		"hindi-urdu|bengali": "No bengali, o S vira SH (“shix”) e o F, um P soprado (“phibe”). O híndi mantém o S e o F e curva mais o T e o D.",
+		"hindi-urdu|dravidian": "A fala do sul da Índia é mais rápida e também curva o L e o N. Repare num “u” depois de “and” e “big”.",
+		"hindi-urdu|punjabi": "O tom do punjabi salta com força, e a vogal a mais vem depois do S: “sapoons” contra o “ispoons” do híndi.",
+		"hindi-urdu|nepali": "O nepali achata o SH em S (“see” no lugar de “she”, “fres” no lugar de “fresh”) e tem um tom mais plano.",
+		"south-asian|middle-eastern": "O T e o D. Curvados e ocos é sul-asiático. Se o T e o D são normais mas o R vibra forte ou o P vira B, pense no Oriente Médio.",
+		"mandarin|cantonese": "O cantonês corta os finais secos (“thick”, “snack”), troca o R por L ou W e o N por L, e não tem R depois de vogal. O mandarim do norte curva um R pesado em “her”.",
+		"mandarin|japanese": "O japonês põe uma vogal depois de cada consoante (“su-na-kku”) e funde o L e o R num toque. O mandarim perde os finais em vez de acrescentar algo.",
+		"mandarin|korean": "F e Z. Coreano: “pibe” no lugar de “five”, “cheej” no lugar de “cheese”, e “Bob” começa como “Pop”. O mandarim mantém o F e troca o TH por S.",
+		"japanese|korean": "Japonês: L e R são um só toque, e vogais são acrescentadas em todo lugar (“fu-ro-ggu”). Coreano: o F vira P, o Z vira J, e o L final é claro.",
+		"chinese|vietnamese": "O vietnamita perde ainda mais finais (“fi” no lugar de “five”, “plea” no lugar de “please”) e troca o L final por N: “cawn” no lugar de “call”.",
+		"mandarin-mainland|mandarin-taiwan": "O R depois de vogal: pesado e curvado no continente, ausente em Taiwan. Taiwan também achata o SH em S: “see” no lugar de “she”.",
+		"vietnamese|thai": "O tailandês troca o R por L (“led” no lugar de “red”), põe “sa-” antes dos encontros com S e acentua a última sílaba. O vietnamita simplesmente perde os finais.",
+		"filipino|vietnamese": "O filipino mantém os finais, pronuncia todo R batido e pode dizer “pibe” no lugar de “five”. No vietnamita, os finais se perdem.",
+		"filipino|indonesian-malay": "O filipino tem um “ah” aberto em “snack” e “bags”. O indonésio corta “big” e “frog” com uma parada na garganta.",
+		"thai|indonesian-malay": "O R tailandês vira L e a última sílaba é longa e tônica. O R indonésio é vibrante.",
+		"west-african|east-african": "A fala da África Oriental é mais calma, pode trocar L e R (“led” no lugar de “red”) e põe uma vogal depois de “big”. A da África Ocidental tem um tom em degraus, tonal.",
+		"west-african|ethiopian-eritrean": "O R depois de vogal: ausente na África Ocidental (“sto” no lugar de “store”), vibrante na Etiópia. Os etíopes também quebram os encontros: “sipoons”.",
+		"arabic-gulf|arabic-levant": "TH: quem é do Golfo o mantém. Quem é das cidades do Líbano, da Síria e da Jordânia diz “sings” e “zeez”.",
+		"spanish-spain|spanish-latam": "TH e S. Espanha: um bom TH em “things” e um S grosso e chiado. América Latina: “tings” ou “sings”, e um S leve.",
+		"french-france|french-canada": "TH: “ze” e “sings” na França, “de” e “tings” no Quebec.",
+		"romance|slavic": "W e H. Os eslavos dizem “ve vill” e um H áspero; quem fala línguas latinas mantém o W e enfraquece o H. Os finais eslavos endurecem: “backs” no lugar de “bags”.",
+		"germanic|slavic": "Os dois endurecem os finais e dizem V no lugar de W. O R eslavo é vibrante e o I curto vira “ee” (“seeks”). O ritmo germânico fica mais perto do inglês.",
+		"romance|middle-eastern": "Procure sons de garganta e um R vibrante e duro (Oriente Médio) contra vogais limpas e P, T, K suaves (línguas latinas). “blease” no lugar de “please” é árabe.",
+		"east-asian|southeast-asian": "Os dois perdem finais. A fala do Sudeste Asiático perde mais e encurta ainda mais cada sílaba; o japonês e o coreano acrescentam vogais.",
+		"east-asian|south-asian": "A fala sul-asiática mantém os finais, curva o T e o D e segue num cantado. A do Leste Asiático é mais picada e perde ou muda os finais."
+	}
+}

@@ -1,3 +1,4 @@
+// @ts-check
 /* A small helper for building page elements, so views read like the markup they produce. */
 
 /**

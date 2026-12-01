@@ -1,3 +1,4 @@
+// @ts-check
 /* Chooses the next practice question.
  *
  * Three ideas from the research on training the ear for speech sounds:

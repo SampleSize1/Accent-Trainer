@@ -1,0 +1,2189 @@
+{
+	"ui": {
+		"home_aria": "SampleSize_1 ana sayfası",
+		"sub": "Kulağınızı aksanları ayırt etmeye alıştırın",
+		"modes_aria": "Mod",
+		"mode.progress": "İlerleme",
+		"stat_acc": "İsabet",
+		"stat_streak": "Seri",
+		"stat_heard": "Duyulan sesler",
+		"course": "Kurs",
+		"settings": "Ayarlar",
+		"clean_exit": "Sade görünümden çık",
+		"done": "Bitti",
+		"level_n": "Seviye {n}",
+		"level_yours": "Kendi seviyeniz",
+		"your_own": "Kendi seçiminiz",
+		"change_set": "Setinizi değiştirin",
+		"pick_yourself": "Aksanları kendiniz seçin",
+		"clip_length": "Kayıt uzunluğu",
+		"help.learn": "Her aksanı dinleyin ve onu neyin ele verdiğini görün. Farkı duymak için ikisini yan yana koyun.",
+		"help.practice": "Bir sesi dinleyip aksanını seçin. Her seferinde cevabı görürsünüz; kaçırdığınız aksanlar daha sık gelir.",
+		"clip.short": "Kısa",
+		"clip.medium": "Orta",
+		"clip.full": "Tam",
+		"clip_note.short": "Kısa kayıt",
+		"clip_note.medium": "Orta kayıt",
+		"clip_note.full": "Tam kayıt",
+		"clips.short": "kısa kayıtlar",
+		"clips.medium": "orta kayıtlar",
+		"clips.full": "tam kayıtlar",
+		"length_hint_phrase": "Kısa kayıtlar daha zordur. Kısa bir kayıt, okumanın herhangi bir yerinden alınmış tek bir ifadedir.",
+		"length_hint_start": "Kısa kayıtlar daha zordur. Kısa bir kayıt, okumanın ilk altı saniyesidir.",
+		"hints_label": "Cevaplarda ipuçları",
+		"hints_title": "Her aksanın adının altında tek satırlık açıklamasını göster (H)",
+		"autoplay_label": "Otomatik çal",
+		"autoplay_title": "Sorusu görünür görünmez her kaydı başlat",
+		"this_set": "Bu set",
+		"open_in_learn": "Keşfet’de aç: {name}",
+		"dropped": {
+			"one": "Şimdilik dışarıda: {names}. Arşivde {min} sesten az var ({counts}).",
+			"other": "Şimdilik dışarıda: {names}. Arşivde {min} sesten az var ({counts})."
+		},
+		"best_at": "En iyi test ({clips}): {score}/{total}",
+		"no_best": "Bu kayıt uzunluğunda henüz test yapılmadı",
+		"clean_view": "Sade görünüm",
+		"keys_hint": "<kbd>Boşluk</kbd> çal · <kbd>1</kbd>–<kbd>9</kbd> cevap · <kbd>Enter</kbd> sonraki · <kbd>H</kbd> ipuçları · <kbd>C</kbd> sade görünüm",
+		"credit": "Kayıtlar: {archive}, Steven H. Weinberger, George Mason University, {licence}. Herkes aynı paragrafı okur. Yapan: @samplesize_1.",
+		"mastery.mastered": "Ustalaşıldı",
+		"mastery.strong": "Güçlü",
+		"mastery.learning": "Öğreniliyor",
+		"mastery.started": "Başlandı",
+		"mastery.new": "Yeni",
+		"play_recording": "Kaydı çal",
+		"passage_aria": "Her konuşmacının okuduğu paragraf",
+		"shared_by": "Ortak aksanlar: {name}",
+		"sex_f": "Kadın",
+		"sex_m": "Erkek",
+		"born_in": "doğum yeri: {place}",
+		"speaker_native": "{who}.",
+		"speaker_l2": "{who}. Ana dili: {l1}{onset}.",
+		"onset_birth": ", doğuştan İngilizce",
+		"onset_age": ", İngilizceye başlama yaşı: {n}",
+		"l2_english": "İkinci dil olarak İngilizce",
+		"pair_name": "{a} mı, {b} mi?",
+		"your_own_set": "Kendi setiniz",
+		"custom_blurb": "Kendi seçtiğiniz aksanlar.",
+		"cancel": "Vazgeç",
+		"compare": "Karşılaştır",
+		"full_reading": "Okumanın tamamı",
+		"varieties": "Türler",
+		"any_accent": "Herhangi bir aksan",
+		"compare_with": "Karşılaştırılacak",
+		"nothing": "Hiçbiri",
+		"accents_group": "Aksanlar",
+		"languages_group": "Dinlemek için başka diller",
+		"no_recordings": "Bu aksan için henüz kayıt yok.",
+		"play_opening": "Başlangıç satırlarını çal: {name}",
+		"play_voice": "Bu sesi çal: {name}",
+		"voice_n": "Ses {i} / {n}",
+		"next_voice": "Sonraki ses",
+		"previous": "Önceki",
+		"listen_for": "Neye kulak vermeli",
+		"no_notes_language": "Bu dil için henüz dinleme notu yok. Birkaç ses dinleyin ve ortak noktalarını bulun.",
+		"cue_hint": "Duyulduğu kelimeleri yakmak için bir ipucu seçin. Bunlar eğilimlerdir: akıcı bir konuşmacı yalnızca bir ya da ikisini gösterebilir. (Notlar İngilizcedir.)",
+		"keys_learn": "<kbd>Boşluk</kbd> çalar, <kbd>N</kbd> sonraki sese geçer.",
+		"compare_hint": "Her yuvarlak düğme aynı başlangıç satırlarını çalar, böylece aynı kelimeler üzerinde gidip gelebilirsiniz. <kbd>←</kbd> birinciyi, <kbd>→</kbd> ikinciyi çalar.",
+		"quickest_test": "En hızlı ayırt etme yolu",
+		"side_by_side": "Yan yana",
+		"no_notes_pair": "Bunlardan biri için dinleme notu yok, dolayısıyla eşleştirilecek bir şey yok. Kulakla karşılaştırın.",
+		"answers_aria": "Cevaplar",
+		"need_two": "Ayırt etmeyi çalışmak için en az iki aksan seçin.",
+		"need_voices": "Bu set her biri en az {min} sesli iki aksan gerektiriyor ve eldeki kayıtlar henüz bunu karşılamıyor.",
+		"pick_accents": "Aksan seçin",
+		"which_accent": "Bu hangi aksan?",
+		"play_space": "Kaydı çal (Boşluk)",
+		"listen_choose": "Dinleyin, sonra seçin.",
+		"question_n": "Soru {n}",
+		"second_try": "ikinci deneme için geri geldi",
+		"practice_intro": "Bir kayıt duyar ve şunlar arasından seçersiniz: {names}. Her cevaptan sonra kimin konuştuğunu ve aksanı neyin ele verdiğini görürsünüz. Kaçırdığınız aksanlar daha sık gelir ve kaçırılan bir kayıt birkaç soru sonra geri döner.",
+		"fact.accents": "aksan",
+		"fact.practice_voices": "alıştırma sesi",
+		"fact.recent": "son isabet",
+		"fact.level": "seviyeniz",
+		"carry_on": "Alıştırmaya devam",
+		"start_practising": "Alıştırmaya başla",
+		"learn_first": "Önce bu aksanları keşfedin",
+		"right_name": "Doğru: {name}",
+		"it_was": "Doğrusu: {name}",
+		"hear_again": "Yeniden dinle (Boşluk)",
+		"you_chose": "seçiminiz: {name}",
+		"tell_apart": "Nasıl ayırt edilir",
+		"next": "Sonraki",
+		"hear_voice": "Bir ses dinleyin: {name}",
+		"compare_two": "İkisini karşılaştır",
+		"flag_aria": "Bu kaydı işaretle",
+		"flag_title": "Bu kaydı bundan sonra kullanma",
+		"flag_pick": "İşaretle…",
+		"flag.unclear": "Aksan zor duyuluyor",
+		"flag.mislabelled": "Başka bir aksana benziyor",
+		"flag.bad audio": "Ses kalitesi kötü",
+		"gives_away": "Ele veren ipuçları: {name}",
+		"trouble_title": "Kayıtlar yüklenmiyor",
+		"trouble_text": "Art arda birkaç kayıt çalınamadı. Bağlantınızı kontrol edin; çevrim içiyseniz Speech Accent Archive’ın sitesi bir süreliğine çalışmıyor olabilir.",
+		"try_again": "Yeniden dene",
+		"test_lede": "Hiç alıştırma yapmadığınız sesler ve sona kadar geri bildirim yok.",
+		"test_intro": "Her aksan ({names}) {n} kez sorulur. Bunun için her dört sesten biri Öğren’nın dışında tutulur, böylece puan insanları değil aksanı bilip bilmediğinizi gösterir.",
+		"fact.questions": "soru",
+		"fact.clip_length": "kayıt uzunluğu",
+		"fact.best": "şimdiye kadarki en iyi",
+		"fact.best_time": "en iyi süre",
+		"start_test": "Testi başlat",
+		"question_of": "Soru {i} / {n}",
+		"end_test": "Testi bitir",
+		"result_eyebrow": "Test sonucu · {set}",
+		"fact.guessing": "tahminle",
+		"borrowed": "Öğren’da da geçen sesler: {n}. Bu aksanlardan birinin az kaydı var.",
+		"th_accent": "Aksan",
+		"th_right": "Doğru",
+		"practise_set": "Bu seti çalış",
+		"missed": {
+			"=1": "Kaçırdığınız tek soru",
+			"other": "Kaçırdığınız {n} soru"
+		},
+		"play": "Çal",
+		"chose": "Seçiminiz: {name}",
+		"not_answered": "Cevaplanmadı",
+		"end_title": "Bu test bitirilsin mi?",
+		"end_yes": "Testi bitir",
+		"end_no": "Devam et",
+		"end_message": "{total} sorudan {n} tanesini cevapladınız. Erken bitirilen bir test puanlanmaz.",
+		"how_doing": "Kulağınız nasıl gidiyor",
+		"nothing_yet": "Henüz gösterilecek bir şey yok",
+		"nothing_text": "Bir seti çalışın; isabetiniz, zayıf noktalarınız ve test puanlarınız burada toplansın. Her şey yalnızca bu tarayıcıda saklanır: hesap yok, hiçbir yere gönderilmez.",
+		"fact.answers": "alıştırma cevabı",
+		"fact.right": "genel doğru",
+		"heard_of": "{n} / {total}",
+		"fact.heard": "duyulan ses",
+		"fact.sets": "başlanan set",
+		"sets": "Setler",
+		"th_set": "Set",
+		"th_mastery": "Ustalık",
+		"th_recent": "Son",
+		"th_best": "En iyi test",
+		"mixups": "Karıştırdığınız aksanlar",
+		"mixups_text": "Bir çifti tek başına çalışın: iki cevap, çok ses, fark apaçık olana kadar.",
+		"heard_as": "{truth}, {guess} olarak duyuldu",
+		"mix_count": {
+			"one": "{n} kez, size sorulan {name} kayıtlarının {pct} kadarı",
+			"other": "{n} kez, size sorulan {name} kayıtlarının {pct} kadarı"
+		},
+		"drill_pair": "Bu çifti çalış",
+		"flagged": "İşaretlenen kayıtlar",
+		"flagged_text": "Bunlar Keşfet, Öğren ve Test’te kullanılmaz. Herkes için araçtan kaldırmak üzere listeyi kopyalayın (derleme klasöründeki dışlama dosyasına girer).",
+		"put_back": "Geri koy",
+		"copy_list": "Listeyi kopyala",
+		"start_over": "Baştan başla",
+		"start_over_text": "Cevaplarınızı, test puanlarınızı ve hangi sesleri duyduğunuzun kaydını siler. Ayarlar ve işaretlenen kayıtlar kalır.",
+		"clear_mine": "İlerlememi sil",
+		"reset_title": "İlerlemeniz silinsin mi?",
+		"reset_yes": "Sil",
+		"reset_no": "Kalsın",
+		"reset_message": "Cevaplarınız, test puanlarınız ve duyulan seslerin kaydı bu tarayıcıdan silinecek. Bu geri alınamaz.",
+		"custom_intro": "Ayırt etmek istediğiniz aksanları işaretleyin: bir alıştırma için iki, meydan okuma için daha fazla. Bir aksanın kullanılması için {min} sesi olmalı; yanındaki sayı kaç tane olduğunu gösterir.",
+		"tick_two": "En az ikisini işaretleyin.",
+		"n_accents": {
+			"one": "{n} aksan",
+			"other": "{n} aksan"
+		},
+		"use_these": "Bunları kullan",
+		"toast_replaced": "O kayıt yüklenmedi, bu yüzden işte başka bir ses.",
+		"toast_dropped": "O kayıt yüklenmedi, bu yüzden soru çıkarıldı.",
+		"toast_failed": "O kayıt yüklenmedi.",
+		"toast_flagged": "İşaretlendi. Bu kayıt bundan sonra kullanılmayacak.",
+		"toast_clip_locked": "Kayıt uzunluğu test bitene kadar aynı kalır.",
+		"toast_copied": "Kopyalandı. source/exclude.json içinde \"speakers\" altına yapıştırın.",
+		"toast_copy_failed": "Kopyalanamadı. Listeyi seçip elle kopyalayın.",
+		"toast_no_copy": "Bu tarayıcıda kopyalama kullanılamıyor."
+	},
+	"levels": {
+		"1": [
+			"Dünyanın bölgeleri",
+			"En geniş ayrım. Buradan başlayın."
+		],
+		"2": [
+			"Ülkeler ve diller",
+			"Bir adım daha ince: hangi dil, hangi ülke."
+		],
+		"3": [
+			"Yakın komşular",
+			"Seslerinin çoğunu paylaşan aksanlar."
+		],
+		"4": [
+			"Bölgeler",
+			"Tek bir ülkenin ya da tek bir dilin içindeki çeşitler."
+		]
+	},
+	"decks": {
+		"world-english": [
+			"Dünyada İngilizce",
+			"İngilizce konuşarak büyüyen insanlar. Nereli?"
+		],
+		"world-regions": [
+			"Dünyanın hangi bölgesi?",
+			"İngilizceyi ikinci dil olarak öğrenen insanlar. Hangi bölgeden?"
+		],
+		"europe-west": [
+			"Batı Avrupa",
+			"Batı Avrupa’nın altı büyük dili."
+		],
+		"asia": [
+			"Asya boyunca",
+			"Körfez’den Japonya’ya."
+		],
+		"world-regions-all": [
+			"Sekiz bölgenin hepsi",
+			"Güneydoğu Asya ve Afrika eklenmiş tam harita."
+		],
+		"famous-ten": [
+			"On ünlü aksan",
+			"İnsanların en çok tahmin etmeye çalıştığı ikinci dil aksanları."
+		],
+		"east-asia": [
+			"Doğu Asya",
+			"Çince, Japonca mı Korece mi, ve hangi Çince."
+		],
+		"southeast-asia": [
+			"Güneydoğu Asya",
+			"Kelime sonlarını yutan dört aksan, her biri kendi yoluyla."
+		],
+		"romance": [
+			"Roman dilleri",
+			"Aynı düzgün ritme sahip beş aksan."
+		],
+		"germanic": [
+			"Cermen dilleri",
+			"Tek tek seslerde saklanan hafif aksanlar."
+		],
+		"slavic": [
+			"Slav dilleri",
+			"Rusça ve komşuları."
+		],
+		"middle-east": [
+			"Orta Doğu",
+			"Sık sık aynı kefeye konan, akraba olmayan dört dil."
+		],
+		"south-asia": [
+			"Güney Asya",
+			"En zor komşular: neredeyse her şeyi paylaşırlar."
+		],
+		"africa": [
+			"Afrika",
+			"Batı, Doğu ve Afrika Boynuzu."
+		],
+		"britain-ireland": [
+			"Britanya ve İrlanda",
+			"İngiltere’nin kuzeyi ya da güneyi, İskoçya, Galler ya da İrlanda sınırının bir yakası."
+		],
+		"north-america": [
+			"Amerikan mı Kanadalı mı?",
+			"Zorluğuyla ünlü bir ikili."
+		],
+		"down-under": [
+			"Avustralyalı mı Yeni Zelandalı mı?",
+			"Tek bir ünlü belirler."
+		],
+		"us-regions": [
+			"ABD’nin bölgeleri",
+			"Beş bölge. Gençler arasında farklar küçük."
+		],
+		"spanish-varieties": [
+			"İspanya mı Latin Amerika mı?",
+			"Atlantik’in iki yakasından İspanyolca konuşanlar."
+		],
+		"arabic-varieties": [
+			"Arapça: üç bölge",
+			"Körfez, Levant ve Irak ya da Kuzey Afrika."
+		],
+		"dutch-varieties": [
+			"Hollanda mı Flandre mı?",
+			"Sınırın iki yanından Felemenkçe konuşanlar."
+		],
+		"french-varieties": [
+			"Fransa mı Quebec mi?",
+			"Avrupa’dan ya da Kanada’dan Fransızca konuşanlar."
+		],
+		"mandarin-varieties": [
+			"Anakara Çin mi Tayvan mı?",
+			"Anakaradan ya da Tayvan’dan Mandarin konuşanlar."
+		]
+	},
+	"accents": {
+		"native": "Ana dili İngilizce",
+		"north-american": "Kuzey Amerika",
+		"american": "Amerikan",
+		"us-south": "ABD’nin güneyi",
+		"us-new-england": "New England",
+		"us-new-york": "New York",
+		"us-midwest": "Orta Batı ve Büyük Göller",
+		"us-west": "ABD’nin batısı",
+		"canadian": "Kanada",
+		"british-irish": "Britanya ve İrlanda",
+		"scottish": "İskoç",
+		"welsh": "Galler",
+		"northern-irish": "Kuzey İrlanda",
+		"english-england": "İngiliz (İngiltere)",
+		"england-south": "Güney İngiltere",
+		"england-north": "Kuzey İngiltere ve Midlands",
+		"irish": "İrlanda",
+		"australasian": "Avustralya ve Yeni Zelanda",
+		"australian": "Avustralya",
+		"new-zealand": "Yeni Zelanda",
+		"caribbean": "Karayip",
+		"south-african": "Güney Afrika",
+		"l2": "İkinci dil İngilizce",
+		"romance": "Roman",
+		"spanish": "İspanyolca",
+		"spanish-spain": "İspanyolca (İspanya)",
+		"spanish-latam": "İspanyolca (Latin Amerika)",
+		"portuguese": "Portekizce",
+		"french": "Fransızca",
+		"french-france": "Fransızca (Avrupa)",
+		"french-canada": "Fransızca (Kanada)",
+		"italian": "İtalyanca",
+		"romanian": "Rumence",
+		"germanic": "Cermen",
+		"german": "Almanca",
+		"dutch": "Felemenkçe",
+		"dutch-netherlands": "Felemenkçe (Hollanda)",
+		"dutch-belgium": "Felemenkçe (Flandre)",
+		"scandinavian": "İskandinav",
+		"slavic": "Slav",
+		"russian": "Rusça",
+		"ukrainian": "Ukraynaca",
+		"polish": "Lehçe",
+		"czech-slovak": "Çekçe ve Slovakça",
+		"bulgarian": "Bulgarca",
+		"macedonian": "Makedonca",
+		"serbo-croatian": "Sırpça, Hırvatça ve Boşnakça",
+		"middle-eastern": "Orta Doğu",
+		"arabic": "Arapça",
+		"arabic-gulf": "Körfez Arapçası",
+		"arabic-levant": "Levant ve Irak",
+		"arabic-north-africa": "Kuzey Afrika Arapçası",
+		"persian": "Farsça",
+		"turkish": "Türkçe",
+		"hebrew": "İbranice",
+		"kurdish": "Kürtçe",
+		"south-asian": "Güney Asya",
+		"hindi-urdu": "Hintçe ve Urduca",
+		"bengali": "Bengalce",
+		"nepali": "Nepalce",
+		"punjabi": "Pencapça",
+		"gujarati": "Guceratça",
+		"dravidian": "Güney Hindistan",
+		"pashto": "Peştuca",
+		"east-asian": "Doğu Asya",
+		"chinese": "Çince",
+		"mandarin": "Mandarin",
+		"mandarin-mainland": "Mandarin (Anakara Çin)",
+		"mandarin-taiwan": "Mandarin (Tayvan)",
+		"cantonese": "Kantonca",
+		"japanese": "Japonca",
+		"korean": "Korece",
+		"mongolian": "Moğolca",
+		"southeast-asian": "Güneydoğu Asya",
+		"vietnamese": "Vietnamca",
+		"thai": "Tayca",
+		"filipino": "Filipin",
+		"indonesian-malay": "Endonezce ve Malayca",
+		"african": "Afrika",
+		"west-african": "Batı Afrika",
+		"ethiopian-eritrean": "Etiyopya ve Eritre",
+		"east-african": "Doğu Afrika"
+	},
+	"kinds": {
+		"r": "R sesleri",
+		"th": "TH sesleri",
+		"vowel": "Ünlüler",
+		"l": "L sesleri",
+		"t": "T sesleri",
+		"final": "Kelime sonları",
+		"cluster": "Ünsüz kümeleri",
+		"vw": "V ve W",
+		"stops": "P, T, K, B, D, G",
+		"sib": "S, Z, SH, CH",
+		"h": "H",
+		"ng": "NG",
+		"rhythm": "Ritim ve ezgi"
+	},
+	"notes": {
+		"native": [
+			"Doğuştan İngilizce. Küçük kelimeler küçülür, vurgulu olanlar ritmi taşır.",
+			[
+				[
+					"Küçük kelimeler neredeyse kaybolur",
+					"Anadili İngilizce olanlar küçük kelimeleri ezer: “to”, “of”, “and”, “a”, “for”, “at” hızlı ve nötr bir “uh” olur. İngilizceyi ikinci dil olarak konuşanlar onları genellikle tam söyler."
+				]
+			]
+		],
+		"north-american": [
+			"Her R söylenir, iki ünlü arasındaki T hızlı bir D olur.",
+			[
+				[
+					"Her R söylenir",
+					"Ünlüden sonraki R de dil toplanmış ya da geriye kıvrılmış hâlde tam söylenir."
+				],
+				[
+					"T hızlı bir D olur",
+					"“meet her” birleşip “meeder” olur: T keskin bir T değil, hafif bir dokunuştur."
+				],
+				[
+					"Tek bir düz A",
+					"“ask”, “plastic”, “snack” ve “bags” hepsi “cat” kelimesindeki düz A’yı taşır. “ask” içinde uzun bir “ah” yoktur."
+				],
+				[
+					"Kısa O yerine açık “ah”",
+					"“Bob” “Bahb” gibi duyulur, “frog” açık ve yuvarlaklaşmamıştır."
+				]
+			]
+		],
+		"american": [
+			"Kuzey Amerika’nın temel sesi. Bölge çoğunlukla ünlülerde belli olur.",
+			[
+				[
+					"G önünde A alçak kalır",
+					"Kuzey Orta Batı dışında “bags”, “snack” ile aynı A’yı korur. Kanadalı bir “bags” çoğu zaman “baygs” yönüne kayar."
+				],
+				[
+					"Bölge ünlülerde saklı",
+					"Ünsüzler ABD genelinde neredeyse hiç değişmez. Bir Amerikalının nereli olduğunu anlamak için “five”, “call”, “Bob”, “bags” ve “spoons” kelimelerini dinleyin."
+				]
+			]
+		],
+		"us-south": [
+			"Daha yavaş bir uzatma: “five” düzleşip “fahv” olur, kısa ünlüler ikiye uzar.",
+			[
+				[
+					"“five” düzleşir",
+					"“five” içindeki kayma kaybolur: “fahv”. Güney’in en güvenilir işaretidir."
+				],
+				[
+					"Uzatma",
+					"Kısa ünlüler uzayıp ikiye bölünür: “red” “ray-ud” yönüne, “kids” “kee-uds” yönüne, “bags” “bay-ugs” yönüne."
+				],
+				[
+					"N önünde E, I olur",
+					"“Wednesday” “Win-” gibi başlar; “things” ve “bring” “thangs” ve “brang” yönüne kayar."
+				],
+				[
+					"Öne kaymış OO ve OH",
+					"“spoons”, “blue” ve “scoop” ağzın çok önünde başlar, “snow” ve “go” bir “eh” rengiyle başlar."
+				],
+				[
+					"Acelesiz ezgi",
+					"Daha yavaş tempo, uzun vurgulu heceler ve geniş iniş çıkışlar."
+				]
+			]
+		],
+		"us-new-england": [
+			"Doğu New England R’leri düşürebilir ve “Bob” ünlüsünü yuvarlaklaştırabilir.",
+			[
+				[
+					"R kaybolabilir",
+					"Boston çevresinde ve kıyı boyunca “store” “stoah” olur, “her” R’sini kaybeder. Gençlerin çoğu R’yi korur, bu yüzden R’nin yokluğu varlığından daha çok şey söyler."
+				],
+				[
+					"“Bob” ve “call” aynı",
+					"“Bob”, “frog”, “call” ve “small” tek bir yuvarlak ünlüyü paylaşır, bu yüzden “Bob” “Bawb” yönüne kayar."
+				],
+				[
+					"“ask” içinde geniş A",
+					"Geleneksel konuşanlar “ask” kelimesine daha uzun, daha açık bir “ah” verir."
+				]
+			]
+		],
+		"us-new-york": [
+			"“call” ve “small” içinde yüksek, yuvarlak bir “aw” ve ikiye bölünen kısa bir A.",
+			[
+				[
+					"Yüksek “aw”",
+					"“call”, “small”, “also” ve “store” içeri doğru kayan yüksek, yuvarlak bir ünlü alır: “caw-ul”, “smaw-ul”."
+				],
+				[
+					"İki farklı kısa A",
+					"“ask”, “bags” ve “slabs” gergin ve yüksektir (“eh-uhsk”), “snack” ise düz kalır. İkisini aynı kişide duymak New York’un parmak izidir."
+				],
+				[
+					"R kaybolabilir",
+					"Geleneksel New York konuşması ünlülerden sonra R’yi düşürür: “brother” “bruthuh” olur. Aynı kişide gelip gider."
+				],
+				[
+					"TH, D ve T yönüne",
+					"“these” ve “the” D’ye benzer bir sesle, “things” T’ye benzer bir sesle başlayabilir."
+				]
+			]
+		],
+		"us-midwest": [
+			"Büyük Göller şehirleri “snack” içindeki A’yı yükseltir; kuzey Orta Batı uzun, saf O’ları korur.",
+			[
+				[
+					"Yükselmiş A",
+					"Chicago, Detroit ve Cleveland çevresinde “snack”, “ask” ve “plastic” içindeki A “ee-ah” yönüne tırmanır: “snee-ack”."
+				],
+				[
+					"“Bob” öne kayar",
+					"Aynı şehirlerde “Bob” “Bab” yönüne kayar."
+				],
+				[
+					"Uzun, saf O",
+					"Minnesota ve Wisconsin “snow”, “go” ve “also” kelimelerini tek, uzun, sabit bir “oh” olarak tutar, “bags” de “baygs” olur."
+				],
+				[
+					"Güçlü bir R",
+					"Tam söylenir, çoğu zaman kıyılardakinden biraz daha serttir."
+				]
+			]
+		],
+		"us-west": [
+			"En az belirgin Amerikan aksanı. “Bob” ve “call” aynı ünlüyü paylaşır, OO önde başlar.",
+			[
+				[
+					"“Bob” ve “call” aynı",
+					"“call”, “small”, “Bob” ve “frog” hepsi açık, yuvarlaklaşmamış bir “ah” paylaşır."
+				],
+				[
+					"Öne kaymış OO",
+					"Özellikle Kaliforniya’da “spoons”, “blue” ve “scoop” önde başlar, “spewns” sesine yakındır."
+				],
+				[
+					"A alçalır, N önü hariç",
+					"“ask” ve “snack” “ahsk” yönüne açılır, “and” ve “can” ise gergin kalır."
+				],
+				[
+					"Göze batan bir şey yok",
+					"Düşen R yok, uzatma yok, yükselmiş ünlü yok. Başka işaretin olmaması işaretin ta kendisidir."
+				]
+			]
+		],
+		"canadian": [
+			"Batı ABD’ye yakın, daha alçak ve geride bir A ile “baygs” olan bir “bags”.",
+			[
+				[
+					"“bags” yükselir",
+					"G önünde A tırmanır: “bags” “baygs” yönüne."
+				],
+				[
+					"Geriye çekilmiş A",
+					"“ask”, “snack” ve “plastic” “ah” yönüne açılır: “plahstic”. Bu Canadian Shift denen kaymadır."
+				],
+				[
+					"“Bob” ve “call” aynı",
+					"“Bob”, “frog”, “call”, “small” ve “also” hafifçe yuvarlak tek bir ünlüyü paylaşır."
+				],
+				[
+					"Daha sabit uzun ünlüler",
+					"Preryalarda “snow”, “go” ve “maybe” ABD’nin çoğundan daha az kayar."
+				],
+				[
+					"Ünlü işaret burada yok",
+					"Bu paragrafta ne “about” ne “house” var, bu yüzden Kanadalıları ele veren yükselmiş OU hiç çıkmaz. İşi A ünlüleri görmek zorunda."
+				]
+			]
+		],
+		"british-irish": [
+			"“meet her” içinde keskin bir T. R, “ask” içindeki A ve “brother” ünlüsü bölgeleri ayırır.",
+			[
+				[
+					"T, T olarak kalır",
+					"“meet her” gerçek bir T ya da gırtlak durması kullanır, asla Amerikan D’sini değil."
+				],
+				[
+					"Kısa, yuvarlak O",
+					"“Bob” ve “frog”, dudaklar öne itilmiş kısa ve yuvarlak bir O taşır."
+				]
+			]
+		],
+		"scottish": [
+			"Her R’de dokunmalı R, kaymasız kısa ve saf ünlüler.",
+			[
+				[
+					"Her yerde dokunmalı R",
+					"Her R, ünlülerden sonra da, hızlı bir dokunuş ya da kısa bir titreme olarak söylenir."
+				],
+				[
+					"Saf, kesik ünlüler",
+					"“snow” ve “go” düz bir “oh”; “snake” ve “train” düz bir “eh” olur. Sonda kayma yoktur."
+				],
+				[
+					"Öne kaymış OO",
+					"“spoons”, “blue” ve “scoop” Fransızcadaki “u” gibi çok önde yapılır."
+				],
+				[
+					"Tek bir kısa A",
+					"“ask”, “plastic”, “snack” ve “bags” tek, kısa, açık bir A paylaşır."
+				],
+				[
+					"Her yerde kalın L",
+					"L hece başında bile kalındır."
+				]
+			]
+		],
+		"welsh": [
+			"Vurgulu hecede yükselen şarkımsı bir ezgi ve uzun, saf ünlüler.",
+			[
+				[
+					"Şarkımsı ezgi",
+					"Ses vurgulu hecede yukarı sıçrar ve orada kalır, bu da şarkı gibi bir çizgi verir."
+				],
+				[
+					"Uzun, saf ünlüler",
+					"“snow”, “go”, “snake” ve “train” kaymadan sabit tutulur."
+				],
+				[
+					"Ortada uzayan ünsüzler",
+					"Kelimenin ortasındaki ünsüz tutulur: “Stel-la”."
+				],
+				[
+					"Ünlüden sonra R yok, başka yerde dokunmalı",
+					"“her” ve “store” R’sini kaybeder; “three” ve “red” hafif bir dokunuş alır."
+				]
+			]
+		],
+		"northern-irish": [
+			"Sert bir R, ağzın önünde yapılan bir OO ve sonda yükselen cümleler.",
+			[
+				[
+					"Yükselen cümleler",
+					"Düz cümleler, çoğu aksanın alçaldığı yerde yükselerek biter."
+				],
+				[
+					"Çok önde OO",
+					"“spoons”, “blue” ve “scoop” neredeyse “spyoons” gibi duyulur."
+				],
+				[
+					"“snake” ikiye bölünür",
+					"“snake”, “train” ve “station” “snee-uk”, “tree-un” yönüne gider."
+				],
+				[
+					"Sert bir R",
+					"Her R güçlüce kıvrılarak söylenir, İskoç’tan çok Amerikan’a yakındır."
+				],
+				[
+					"Alçalmış kısa I",
+					"“six”, “big” ve “kids” “sex”, “beg”, “keds” yönüne iner."
+				]
+			]
+		],
+		"english-england": [
+			"Ünlülerden sonra R kaybolur, “snow” nötr bir “uh” ile başlar.",
+			[
+				[
+					"Ünlüden sonra R yok",
+					"“her” “huh”, “store” “staw” olur, “brother” “-uh” ile biter."
+				],
+				[
+					"“snow” ortadan başlar",
+					"“snow”, “go” ve “also” nötr bir “uh” ile başlayıp yukarı kayar."
+				],
+				[
+					"Keskin ya da yutulmuş T",
+					"“meet her” içindeki T ya net biçimde bırakılır ya da gırtlak durmasıyla değiştirilir."
+				]
+			]
+		],
+		"england-south": [
+			"Uzun bir “ah” ile “ask” ve açık bir “uh” ile “brother”.",
+			[
+				[
+					"“ask” içinde uzun “ah”",
+					"“ask”, “father” ünlüsüyle “ahsk” olur."
+				],
+				[
+					"“brother” içinde açık “uh”",
+					"“brother” net, açık bir “uh” taşır, “put” ünlüsünden farklıdır."
+				],
+				[
+					"Londra: yutulmuş T",
+					"Londra ve çevresinde “meet her” ve “at” içindeki T gırtlak durmasına dönüşür."
+				],
+				[
+					"Londra: TH, F ve V yönüne",
+					"“things” “fings”, “three” “free”, “brother” “bruvver”, “with” “wiv” olur."
+				],
+				[
+					"Londra: L, W yönüne",
+					"Hece sonundaki L bir “w” olur: “call” “caw-w” olur, “small” ve “will” de öyle."
+				],
+				[
+					"Londra: geniş “ay”",
+					"“snake”, “train” ve “station” “snike”, “trine” yönüne açılır."
+				]
+			]
+		],
+		"england-north": [
+			"“cat” içindeki kısa A ile “ask” ve “put” ünlüsüyle “brother”.",
+			[
+				[
+					"“ask” içinde kısa A",
+					"“ask”, “cat” içindeki kısa, düz A’yı taşır, asla “ahsk” olmaz."
+				],
+				[
+					"“put” gibi “brother”",
+					"“brother” “broother” sesine yakındır: ayrı bir açık “uh” yoktur."
+				],
+				[
+					"Saf uzun ünlüler",
+					"Yorkshire ve Lancashire’da “snow” ve “go” sabit bir “oh”, “snake” ve “train” sabit bir “eh” olur."
+				],
+				[
+					"Liverpool: nefesli K ve T",
+					"Merseyside’da kelime sonundaki K ve T tıslar: “snack” “snakh”, “thick” “thikh” olur."
+				],
+				[
+					"Birmingham: “five” yerine “foive”",
+					"West Midlands’ta “five” yuvarlak başlar, “please” “pleyz” yönüne kayar."
+				]
+			]
+		],
+		"irish": [
+			"Her R’de yumuşak bir R ve dişlere dayanan T ya da D olarak TH.",
+			[
+				[
+					"TH yerine T ve D",
+					"“things” “tings”, “three” “tree”, “thick” “tick”, “these” “dese” olur."
+				],
+				[
+					"Her yerde yumuşak R",
+					"Her R düzgün ve yumuşak biçimde söylenir."
+				],
+				[
+					"Sonda nefesli T",
+					"“meet” ya da “at” sonundaki T, “sh” sesine yakın yumuşak bir tıslamadır."
+				],
+				[
+					"Saf uzun ünlüler",
+					"“snow”, “go”, “snake” ve “train” kaymadan sabittir."
+				],
+				[
+					"Her yerde ince L",
+					"L sonda bile hafiftir: “call”, “small”, “will”."
+				],
+				[
+					"Dublin: “five” yerine “foive”",
+					"Yerel Dublin konuşması “five” başlangıcını yuvarlar ve “brother” kelimesine “put” ünlüsünü verir."
+				]
+			]
+		],
+		"australasian": [
+			"Ünlülerden sonra R yok ve “snike” yönüne genişçe açılan bir “snake”.",
+			[
+				[
+					"“snake” genişçe açılır",
+					"“snake”, “maybe”, “train” ve “station” alçak ve açık başlar: “snike”, “mybe”."
+				],
+				[
+					"“five” arkadan başlar",
+					"“five” “foive” yönüne gider."
+				],
+				[
+					"Ünlüden sonra R yok",
+					"İngiltere’deki gibi “her” “huh”, “store” “staw” olur."
+				],
+				[
+					"T hızlı bir D olur",
+					"Kuzey Amerika’daki gibi “meet her” birleşip “meeder” olabilir."
+				],
+				[
+					"Yükselen sonlar",
+					"Düz cümleler çoğu zaman yükselerek biter."
+				]
+			]
+		],
+		"australian": [
+			"Kısa I “ee” yönüne gerilir: “six” “seex” sesine yaklaşır.",
+			[
+				[
+					"Gergin kısa I",
+					"“six”, “thick”, “big” ve “kids” gergin ve yüksektir, “seex” ve “keeds” yönüne kayar."
+				],
+				[
+					"“ask” içinde uzun “ah”",
+					"“ask” “ahsk” olur; “plastic” genellikle kısa A’yı korur."
+				],
+				[
+					"A, E yönüne",
+					"“snack” ve “bags” “sneck” ve “begs” yönüne kayar, ama Yeni Zelanda kadar değil."
+				],
+				[
+					"Öne kaymış OO",
+					"“spoons”, “blue” ve “scoop” önde başlayıp kayar."
+				]
+			]
+		],
+		"new-zealand": [
+			"Kısa I “uh” sesine çöker, kısa E “i” sesine çıkar: “six red kids” “sux rid kuds” olur.",
+			[
+				[
+					"“six” yerine “sux”",
+					"“six”, “thick”, “big” ve “kids” nötr bir “uh” sesine düşer: “sux”, “thuck”, “bug”, “kuds”. Avustralya ters yöne, “seex” yönüne gider."
+				],
+				[
+					"“red” yerine “rid”",
+					"“red”, “fresh”, “Stella” ve “Wednesday” “rid”, “frish”, “Stilla”, “Widnesday” yönüne yükselir."
+				],
+				[
+					"“snack” yerine “sneck”",
+					"“snack”, “bags” ve “plastic” “sneck”, “begs”, “plestic” yönüne yükselir."
+				]
+			]
+		],
+		"caribbean": [
+			"TH yerine T ve D, saf ünlüler ve her hece tam ağırlığıyla.",
+			[
+				[
+					"TH yerine T ve D",
+					"“these” “dese”, “things” “tings”, “three” “tree”, “brother” “brudda” olur."
+				],
+				[
+					"Saf ünlüler",
+					"“snake”, “maybe” ve “train” sabit bir “eh” ya da “ie”; “snow” ve “go” sabit bir “oh” olur."
+				],
+				[
+					"“Bob” yerine “Bab”",
+					"Kısa O yuvarlaklaşmamış ve açıktır: “Bab”, “frag”."
+				],
+				[
+					"Eşit ağırlık, geniş ses aralığı",
+					"Heceler eşit bir hızla gelir, küçük kelimeler ezilmez ve ses yüksekliği geniş salınır."
+				]
+			]
+		],
+		"south-african": [
+			"Ünlülerden sonra R yok, “ask” içinde derin ve geride bir “ah”, “i” yönüne yükselmiş kısa E.",
+			[
+				[
+					"Kısa I ikiye ayrılır",
+					"“with” ve “will” “wuth” ve “wull” yönüne iner, ama K ya da G yanında I keskin kalır: “six”, “kids”, “big”, “thick”."
+				],
+				[
+					"“ask” içinde derin “ah”",
+					"“ask”, “awsk” sesine yakın, uzun ve çok geride bir “ah” taşır."
+				],
+				[
+					"“red”, “rid” yönüne",
+					"“red”, “fresh” ve “Stella” yükselir, “snack” ve “bags” “sneck”, “begs” yönüne kayar."
+				],
+				[
+					"“five” düzleşir",
+					"Daha ağır konuşmada “five” kaymasını kaybeder: “fahv”."
+				],
+				[
+					"Ünlüden sonra R yok",
+					"İngiltere’deki gibi; ünlüden önceki R dokunmalı olabilir."
+				]
+			]
+		],
+		"l2": [
+			"Bir anadilin sesleri ve ritmi İngilizceye taşınmış.",
+			[
+				[
+					"Her hecede eşit ağırlık",
+					"Çoğu dil her heceye benzer bir süre verir. Anadili İngilizce olanın ezdiği “to”, “of”, “and” ve “for” kelimelerinin tam söylenip söylenmediğini dinleyin."
+				]
+			]
+		],
+		"romance": [
+			"İspanyolca, Portekizce, Fransızca, İtalyanca, Rumence: beş net ünlü ve eşit hızda heceler.",
+			[
+				[
+					"Kısa I, “ee” olur",
+					"“six”, “thick”, “big” ve “kids” “seeks”, “theek”, “beeg”, “keeds” yönüne uzar."
+				],
+				[
+					"Hava püskürmesi yok",
+					"P, T ve K küçük nefes patlaması olmadan başlar: “please”, “call”, “toy” daha yumuşak, B, D, G’ye yakın duyulur."
+				],
+				[
+					"Makineli tüfek ritmi",
+					"Heceler eşit hızla gelir, küçük kelimeler tam söylenir."
+				]
+			]
+		],
+		"spanish": [
+			"S’li kümelerden önce ünlü (“eStella”), Z sesi yok ve dokunmalı R.",
+			[
+				[
+					"“eStella”",
+					"S artı ünsüzden önce kısa bir “e” belirir: “eStella”, “espoons”, “esnow”, “esmall”, “estore”, “estation”."
+				],
+				[
+					"Z yok",
+					"Z tıslayan bir S olarak çıkar: “please”, “these”, “peas”, “cheese” ve “bags” hepsi “ss” ile biter."
+				],
+				[
+					"Dokunmalı ya da titrek R",
+					"R dil ucuyla hızlı bir dokunuştur, kelime başında titretilir."
+				],
+				[
+					"V, B yönüne",
+					"“five” “fibe” yönüne kayar: İspanyolcada V ve B tek sestir."
+				],
+				[
+					"SH ve CH yer değiştirir",
+					"“she” “chee”, “cheese” de “sheese” olarak çıkabilir."
+				],
+				[
+					"Son ünsüzler solar",
+					"Sondaki kümeler kırpılır: “and” “an”, “kids” “kis” olur."
+				]
+			]
+		],
+		"spanish-spain": [
+			"TH İspanya’nın kendi sesidir, S kalın ve hışırtılı, H ise hırıltılıdır.",
+			[
+				[
+					"İyi bir TH",
+					"Kastilya İspanyolcasının kendi TH sesi var, bu yüzden “things”, “thick” ve “three” genellikle doğru çıkar."
+				],
+				[
+					"Kalın bir S",
+					"S dil ucuyla yapılır ve biraz “sh” gibi duyulur."
+				],
+				[
+					"Hırıltılı bir H",
+					"“her” ağzın arkasından gelen pürüzlü bir sesle başlar."
+				]
+			]
+		],
+		"spanish-latam": [
+			"TH, T ya da S olur; S hafiftir, kelime sonunda bazen düşer.",
+			[
+				[
+					"TH yerine T ya da S",
+					"“things” “tings” ya da “sings”, “three” “tree”, “these” “dese” olur."
+				],
+				[
+					"Hafif bir S",
+					"S ince ve temizdir. Karayipliler onu sonda sık sık düşürür: “peas”, “kids”, “slabs”."
+				],
+				[
+					"Yumuşak bir H",
+					"“her” hafif bir nefesle başlar, İspanya’dakinden yumuşaktır."
+				]
+			]
+		],
+		"portuguese": [
+			"Son ünsüzlerden sonra eklenen bir “ee”, W’ye dönen L ve genizsi ünlüler.",
+			[
+				[
+					"Eklenen “ee”",
+					"Son ünsüzü küçük bir “ee” izler: “big” “biggy”, “Bob” “Bobby”, “frog” “froggy”, “snack” “snacky” olur."
+				],
+				[
+					"T ve D, CH ve J olur",
+					"Arkalarındaki o “ee” ile T “ch”, D “j” olur: “meet” “meechy”, “red” “hedgy”, “plastic” “plaschic” olur."
+				],
+				[
+					"Son L, W olur",
+					"“call” “caw”, “small” “smaw”, “will” “wiw” olur."
+				],
+				[
+					"Baştaki R, H gibi",
+					"Brezilyalılar kelime başındaki R’yi H gibi söyler: “red” “hed” olur."
+				],
+				[
+					"Genizsi ünlüler",
+					"N ya da M önündeki ünlü burundan mırıldanılır, N’nin kendisi solar: “and”, “can”, “train”, “station”, “from”."
+				]
+			]
+		],
+		"french": [
+			"H düşer, TH yerine Z ve S, gırtlaktan bir R ve son heceye itilen vurgu.",
+			[
+				[
+					"TH yerine Z ve S",
+					"“these” “zeez”, “the” “ze”, “things” “sings”, “three” “sree”, “brother” “brozzer” olur."
+				],
+				[
+					"Düşen H",
+					"“her” H’sini kaybeder: “’er”."
+				],
+				[
+					"Gırtlaktan R",
+					"R boğazın arkasında yapılır, hafif bir gargara gibi."
+				],
+				[
+					"Son hecede vurgu",
+					"“StelLA”, “plasTIC”, “WednesDAY”, “staTION”: her kelimenin ve öbeğin sonu ağır kısımdır."
+				],
+				[
+					"Kısa I, “ee” olur",
+					"“six” “seeks”, “big” “beeg” olur."
+				]
+			]
+		],
+		"french-france": [
+			"Fransa, Belçika, İsviçre. Ders kitabındaki Fransız aksanı: TH yerine Z ve S.",
+			[
+				[
+					"TH yerine Z ve S",
+					"“the” “ze”, “things” “sings” olur."
+				]
+			]
+		],
+		"french-canada": [
+			"TH, Z ve S yerine D ve T olur; ünlüler daha Kuzey Amerikalıdır.",
+			[
+				[
+					"TH yerine D ve T",
+					"Quebecliler “dese tings” ve “tree” der, Fransa ise “zeez sings” der."
+				],
+				[
+					"Tıslamalı T ve D",
+					"“ee” önündeki T ve D bir S ya da Z kapar: “plastic” içinde hafif bir “ts”."
+				],
+				[
+					"Kuzey Amerika ünlüleri",
+					"“snack”, “Bob” ve “call” ünlüleri Kanada İngilizcesine daha yakındır."
+				]
+			]
+		],
+		"italian": [
+			"Son ünsüzlerden sonra eklenen ünlü (“big-a”), ikiz ünsüzler ve titrek R.",
+			[
+				[
+					"Eklenen “uh”",
+					"Son ünsüzü küçük bir ünlü izler: “big-a”, “frog-a”, “Bob-a”, “and-a”, “red-a”."
+				],
+				[
+					"İkiz ünsüzler",
+					"Kelimenin ortasındaki ünsüz tutulur: “Stel-la”."
+				],
+				[
+					"Titrek R",
+					"R dil ucuyla titretilir."
+				],
+				[
+					"Düşen H",
+					"“her” “’er” olur."
+				],
+				[
+					"TH yerine T ve D",
+					"“things” “tings”, “three” “tree”, “these” “dese” olur."
+				],
+				[
+					"Zıplayan bir ezgi",
+					"Vurgulu ünlüler uzatılır, her birinde ses yükselip alçalır."
+				]
+			]
+		],
+		"romanian": [
+			"H’sini koruyan bir Roman aksanı: titrek R, net ünlüler, eklenen ünlü yok.",
+			[
+				[
+					"H kalır, hem de güçlü",
+					"“her” net, biraz pürüzlü bir H taşır. Fransızca, İtalyanca ve İspanyolca konuşanlar onu zayıflatır ya da düşürür."
+				],
+				[
+					"Titrek R",
+					"Ünlülerden sonra da söylenen sağlam bir titreme."
+				],
+				[
+					"Temiz sonlar",
+					"“big” ya da “frog” sonrasına ünlü eklenmez, bu onu İtalyanca ve Portekizceden ayırır."
+				],
+				[
+					"TH yerine T, D, S ya da Z",
+					"“things” “tings” ya da “sings” olur."
+				]
+			]
+		],
+		"germanic": [
+			"Almanca, Felemenkçe, İskandinav dilleri: İngilizceye benzer bir ritim ve sertleşen ötümlü sonlar.",
+			[
+				[
+					"Sonlar sertleşir",
+					"Sondaki ötümlü ünsüz ötümünü kaybeder: “bags” “backs”, “kids” “kits”, “frog” “frock”, “Bob” “Bop”, “red” “ret”, “five” “fife” olur."
+				],
+				[
+					"A, E yönüne",
+					"“snack” ve “bags” “sneck” ve “begs” yönüne yükselir."
+				],
+				[
+					"Anadil ritmine yakın",
+					"Vurgu ve zamanlama İngilizceye yakındır, bu yüzden aksan tek tek seslerde saklanır."
+				]
+			]
+		],
+		"german": [
+			"W yerine V, TH yerine S ve Z, sertleşen sonlar.",
+			[
+				[
+					"W, V olur",
+					"“we will” “ve vill”, “with” “vith”, “Wednesday” “Vednesday” olur."
+				],
+				[
+					"TH yerine S ve Z",
+					"“things” “sings”, “these” “zeez”, “three” “sree” olur."
+				],
+				[
+					"S, Z ve SH yönüne",
+					"Ünlü önündeki S vızıldar: “six” “zix”, “also” “alzo” olur. Bazıları “Shtella” ve “shpoons” der."
+				],
+				[
+					"Gırtlaktan R",
+					"R boğazın arkasında yapılır ve ünlüden sonra solar: “her” “heah” olur."
+				]
+			]
+		],
+		"dutch": [
+			"Almancadan yumuşak: TH yerine T ve D, hışırtılı bir S ve V ile W arası bir W.",
+			[
+				[
+					"TH yerine T ve D",
+					"“these things” “dese tings”, “three” “tree” olur. Almanlar burada S ve Z der."
+				],
+				[
+					"Hışırtılı bir S",
+					"S daha geride yapılır ve biraz “sh” gibi duyulur."
+				],
+				[
+					"V ile W arası bir W",
+					"W dudak ve dişle yapılır, Almanca V’den yumuşaktır."
+				],
+				[
+					"Sonlar sertleşir",
+					"“bags” “backs”, “kids” “kits”, “five” “fife” olur."
+				]
+			]
+		],
+		"dutch-netherlands": [
+			"Kelime sonunda kalın, Amerikan’a benzer bir R ve kayan uzun ünlüler.",
+			[
+				[
+					"Sonda toplanmış R",
+					"“her”, “store” ve “brother” kalın, Amerikan gibi duyulan bir R ile biter."
+				],
+				[
+					"Kayan uzun ünlüler",
+					"“snow”, “go” ve “maybe” belirgin biçimde kayar."
+				],
+				[
+					"En hışırtılı S",
+					"“sh” benzeri S en güçlü Hollanda’dadır."
+				]
+			]
+		],
+		"dutch-belgium": [
+			"Dil ucunda dokunmalı bir R, daha saf ünlüler ve daha temiz bir S.",
+			[
+				[
+					"Dokunmalı R",
+					"R dil ucunun bir dokunuşu ya da kısa bir titremesidir."
+				],
+				[
+					"Daha sabit uzun ünlüler",
+					"“snow”, “go” ve “maybe” az kaymayla tutulur."
+				],
+				[
+					"Daha yumuşak bir söyleyiş",
+					"Genel olarak daha nazik, Hollanda’dakinden daha temiz bir S ile."
+				]
+			]
+		],
+		"scandinavian": [
+			"İsveççe, Norveççe, Danca: şarkımsı bir ses yüksekliği, Z yok, CH yerine SH.",
+			[
+				[
+					"Şarkımsı ses",
+					"Ses her vurgulu kelimede aşağı yukarı zıplar, en çok İsveççe ve Norveççede."
+				],
+				[
+					"Z yok",
+					"“please”, “these”, “peas” ve “cheese” tıslayan bir S ile biter."
+				],
+				[
+					"CH yerine SH",
+					"“cheese” “sheese” yönüne kayar."
+				],
+				[
+					"W, V yönüne",
+					"“we”, “will” ve “Wednesday” V ile başlayabilir."
+				],
+				[
+					"TH yerine T ve D",
+					"“things” “tings”, “these” “dese” olur."
+				]
+			]
+		],
+		"slavic": [
+			"Rusça, Lehçe ve komşuları: titrek R, W yerine V ve sertleşen sonlar.",
+			[
+				[
+					"W, V olur",
+					"“we will” “ve vill”, “with” “vit” olur."
+				],
+				[
+					"Titrek R",
+					"R dokunmalı ya da titrektir ve ünlülerden sonra söylenir."
+				],
+				[
+					"Kısa I, “ee” olur",
+					"“six” “seeks”, “big” “beeg” olur; “snack” de “snek” yönüne yükselir."
+				],
+				[
+					"Sonlar sertleşir",
+					"“bags” “backs”, “frog” “frock”, “Bob” “Bop” olur."
+				]
+			]
+		],
+		"russian": [
+			"Pürüzlü bir “kh” olarak H, “ee” önünde yumuşayan ünsüzler ve ağır, kalın bir L.",
+			[
+				[
+					"H yerine “kh”",
+					"“her” ağzın arkasından gelen pürüzlü bir sesle başlar: “kher”."
+				],
+				[
+					"Araya bir “y” girer",
+					"Ünsüzler “ee” önünde yumuşar: “need” “nyeed”, “meet” “myeet”, “peas” “pyeez” olur."
+				],
+				[
+					"Ağır, kalın L",
+					"L her yerde kalın ve koyudur: “please”, “blue”, “plastic”."
+				],
+				[
+					"NG, K ile biter",
+					"“things” “sinks”, “bring” “brink” olur."
+				],
+				[
+					"TH yerine S ve Z ya da T ve D",
+					"“things” “sings”, “these” “zeez” olur."
+				],
+				[
+					"Ağır, alçalan ezgi",
+					"Güçlü vurgular, her birinden sonra ses dik bir şekilde düşer."
+				]
+			]
+		],
+		"ukrainian": [
+			"Rusçaya yakın ama gerçek, nefesli bir H ve genel olarak daha yumuşak bir ses.",
+			[
+				[
+					"Gerçek bir H",
+					"“her” yumuşak, ötümlü bir H taşır, Rusçadaki “kh” değil."
+				],
+				[
+					"Sondaki V, W yönüne",
+					"Sondaki V, W yönüne yumuşar: “five” “fi-w” olur."
+				],
+				[
+					"Daha dolgun vurgusuz ünlüler",
+					"Vurgusuz ünlüler bulanıklaşmak yerine renklerini korur."
+				]
+			]
+		],
+		"polish": [
+			"Sondan ikinci hecede vurgu, ince bir L ve K ya da G ile biten NG.",
+			[
+				[
+					"NG, K ya da G ile biter",
+					"“bring” “brink”, “things” “tinks” olur."
+				],
+				[
+					"İnce L",
+					"L hafiftir, Rusçadaki ağır koyuluk yoktur."
+				],
+				[
+					"TH yerine T, D ya da F",
+					"“things” “tings” ya da “fings”, “these” “dese” olur."
+				],
+				[
+					"Donuk bir kısa I",
+					"Sert bir ünsüzden sonra kısa I donuk ve merkezî bir ses olur: “six”, “with”."
+				],
+				[
+					"Sondan ikinciye sabit vurgu",
+					"Vurgu sondan ikinci heceye oturur, bu da düzenli bir tempo verir."
+				]
+			]
+		],
+		"czech-slovak": [
+			"Vurgu her zaman ilk hecede ve gerçek bir H.",
+			[
+				[
+					"İlk hecede vurgu",
+					"Her kelime ilk hecesinden vurgulanır, uzun ve kısa ünlüler açıkça farklıdır."
+				],
+				[
+					"Gerçek bir H",
+					"“her” ötümlü bir H taşır, “kh” değil."
+				],
+				[
+					"Sonlar sertleşir",
+					"“bags” “backs”, “kids” “kits” olur."
+				]
+			]
+		],
+		"bulgarian": [
+			"Rusçadan hafif, güçlü bir “uh” ünlüsü ve bulanıklaşan vurgusuz ünlüler.",
+			[
+				[
+					"Güçlü bir “uh”",
+					"Nötr ünlü dolgun ve koyudur, vurgusuz ünlüler ona doğru bulanıklaşır."
+				],
+				[
+					"Sonlar sertleşir",
+					"“bags” “backs”, “frog” “frock” olur."
+				],
+				[
+					"Az yumuşama",
+					"Ünsüzler “ee” önünde sert kalır: “nyeed” olmaz."
+				]
+			]
+		],
+		"macedonian": [
+			"Net, kısalmayan ünlüler ve kelime başına çekilen vurgu.",
+			[
+				[
+					"Öne çekilen vurgu",
+					"Uzun kelimelerde vurgu erken, sondan üçüncü hecede düşer."
+				],
+				[
+					"Net ünlüler",
+					"Beş temiz ünlü, her biri bulanıklaşmadan tam söylenir."
+				],
+				[
+					"Sonlar sertleşir",
+					"“bags” “backs”, “kids” “kits” olur."
+				]
+			]
+		],
+		"serbo-croatian": [
+			"Sonları ötümlü kalan, ezgili ses yüksekliğine sahip Slav aksanı.",
+			[
+				[
+					"Sonlar ötümlü kalır",
+					"“bags”, “kids” ve “frog” ötümlü sonlarını korur. Rusça, Lehçe ve Bulgarca konuşanlar onları sertleştirir."
+				],
+				[
+					"Ezgili ses",
+					"Ses her vurgulu hecede yükselir ya da alçalır."
+				],
+				[
+					"Beş net ünlü",
+					"Vurgusuz ünlüler bulanıklaşmaz."
+				]
+			]
+		],
+		"middle-eastern": [
+			"Arapça, Farsça, Türkçe, İbranice: titrek ya da gırtlaktan bir R ve ünsüz kümelerini bölen ünlüler.",
+			[
+				[
+					"Kümeler bölünür",
+					"Bir ünsüz grubunun önüne ya da içine bir ünlü girer: “Stella”, “spoons”, “plastic”, “three”."
+				],
+				[
+					"Güçlü bir R",
+					"R dokunmalı, titrek ya da gırtlaktandır ve her yerde söylenir."
+				]
+			]
+		],
+		"arabic": [
+			"P yerine B, V yerine F, titrek R ve yer değiştiren kısa I ile E.",
+			[
+				[
+					"P, B olur",
+					"“please” “blease”, “peas” “beas”, “plastic” “blastic”, “scoop” “scoob” olur."
+				],
+				[
+					"V, F olur",
+					"“five” “fife” olur."
+				],
+				[
+					"I ve E yer değiştirir",
+					"“six” “sex”, “big” “beg”, “red” “rid” yönüne kayar."
+				],
+				[
+					"Kümelerin içinde ünlü",
+					"“spoons” “sipoons”, “plastic” “bilastic”, “three” “thiree” olur."
+				],
+				[
+					"Titrek R, her zaman söylenir",
+					"Ünlülerden sonra da sağlam bir dokunuş ya da titreme."
+				],
+				[
+					"NG’den sonra sert bir G",
+					"“things” “thing-gz”, “bring” “bring-g” olur."
+				]
+			]
+		],
+		"arabic-gulf": [
+			"TH bozulmadan kalır, en güçlü P yerine B burada.",
+			[
+				[
+					"İyi bir TH",
+					"Körfez lehçelerinde TH vardır, bu yüzden “these”, “things” ve “three” genellikle doğru çıkar."
+				],
+				[
+					"Güçlü P yerine B",
+					"“blease”, “blastic”, “sboons”."
+				],
+				[
+					"Ağır, ölçülü bir tempo",
+					"Derin, vurgulu ünsüzler ve ölçülü bir hız."
+				]
+			]
+		],
+		"arabic-levant": [
+			"Daha hafif, daha ezgili bir aksan. Şehirliler TH’yi S ve Z yapar.",
+			[
+				[
+					"TH yerine S ve Z",
+					"Beyrut, Şam ve Amman’da “things” “sings”, “these” “zeez” olur. Iraklılar TH’yi genellikle korur."
+				],
+				[
+					"P daha az sorun",
+					"Irak Arapçasında P vardır, bu yüzden “please” ve “peas” çoğu zaman doğru çıkar."
+				],
+				[
+					"Daha hafif ezgi",
+					"Körfezdekinden daha yumuşak ünsüzler ve daha müzikal bir çizgi."
+				]
+			]
+		],
+		"arabic-north-africa": [
+			"Mısırlılar TH yerine S ve Z der; Faslılar ünlülerini kırpar ve kümelerle kolayca başa çıkar.",
+			[
+				[
+					"Mısır: TH yerine S ve Z",
+					"“things” “sings”, “these” “zeez”, “three” “sree” olur."
+				],
+				[
+					"Fas: temiz kümeler",
+					"Fas Arapçası ünsüz kümeleriyle doludur, bu yüzden “spoons” ve “plastic” fazladan ünlü almaz, kısa ünlüler kırpılır."
+				],
+				[
+					"Fas: bazen Fransız R’si",
+					"Fransızca eğitim gırtlaktan bir R ve son hecede vurgu getirebilir."
+				]
+			]
+		],
+		"persian": [
+			"İspanyolcadaki gibi S’li kümelerden önce ünlü, W yerine V, Arapçanın aksine sorunsuz P ve V.",
+			[
+				[
+					"“eStella”, “pelastic”",
+					"S’li kümelerden önce bir “e” (“espoons”, “estore”), diğerlerinin içinde de: “pelastic”, “bolu”, “teree”, “terain”."
+				],
+				[
+					"W, V olur",
+					"“we will” “ve vill”, “Wednesday” “Vednesday” olur."
+				],
+				[
+					"P ve V sorunsuz",
+					"“please” ve “five” doğru çıkar. Arapça konuşan biri “blease” ve “fife” der."
+				],
+				[
+					"Yuvarlak bir “aw”",
+					"“call”, “small” ve “also”, çoğu zaman da “Bob” ve “frog” derin, yuvarlak bir ünlü alır."
+				],
+				[
+					"TH yerine T ve D",
+					"“things” “tings”, “these” “dese” olur."
+				],
+				[
+					"Son hecede vurgu",
+					"Her öbeğin sonuna doğru yükselen yumuşak bir çizgi."
+				]
+			]
+		],
+		"turkish": [
+			"Her kümenin içine bir ünlü (“sipoons”), W yerine V ve sertleşen sonlar.",
+			[
+				[
+					"Kümenin içinde ünlü",
+					"“spoons” “sipoons”, “snow” “sinow”, “Stella” “Sitella”, “plastic” “pilastic”, “train” “tiren” olur. İspanyolca ve Farsça ünlüyü öne koyar."
+				],
+				[
+					"W, V olur",
+					"“we will” “ve vill” olur."
+				],
+				[
+					"Sonlar sertleşir",
+					"“Bob” “Bop”, “bags” “backs”, “red” “ret” olur."
+				],
+				[
+					"Sonda fısıltılı R",
+					"R dokunmalıdır, kelime sonunda nefesli bir tıslamaya dönüşür."
+				],
+				[
+					"Düz ve eşit",
+					"Sabit ses yüksekliği, son hecede hafif bir vurgu."
+				]
+			]
+		],
+		"hebrew": [
+			"Fransızcadaki gibi gırtlaktan bir R, beş sade ünlü ve doğrudan, alçalan bir söyleyiş.",
+			[
+				[
+					"Gırtlaktan R",
+					"R boğazın arkasında yapılır ve ünlülerden sonra da söylenir."
+				],
+				[
+					"Beş sade ünlü",
+					"“six” “seeks”, “snack” “snek” olur."
+				],
+				[
+					"Zayıf H",
+					"“her” zayıf bir H taşır ya da hiç taşımaz."
+				],
+				[
+					"TH yerine T ve D ya da S ve Z",
+					"“these things” “dese tings” ya da “zeez sings” olur."
+				],
+				[
+					"Doğrudan ve alçalan",
+					"Kelimede geç gelen vurgu ve sonda düşen düz bir çizgi."
+				]
+			]
+		],
+		"kurdish": [
+			"Farsçaya yakın ama kendine ait bir W ile.",
+			[
+				[
+					"İyi bir W",
+					"“we will” W’sini korur. Farsça ve Türkçe konuşanlar V der."
+				],
+				[
+					"Titrek R",
+					"Sağlam bir titreme."
+				],
+				[
+					"Kümelerde ünlü",
+					"“spoons” ve “plastic” fazladan bir ünlü alır."
+				]
+			]
+		],
+		"south-asian": [
+			"Hindistan, Pakistan, Bangladeş, Nepal: dil geriye kıvrık T ve D, tek ses olarak V ve W.",
+			[
+				[
+					"Geriye kıvrık T ve D",
+					"T ve D dil ucu damağa doğru geriye kıvrılarak yapılır, bu da oyuk, sert bir ses verir. İmza budur."
+				],
+				[
+					"V ve W tek sestir",
+					"“five”, “we”, “will” ve “Wednesday” V ile W arasında aynı sesi paylaşır."
+				],
+				[
+					"Dişlere dayanan TH",
+					"“things” ve “three” dişlerde nefesli bir T ile, “these” ve “brother” bir D ile başlar."
+				],
+				[
+					"Uzun, saf ünlüler",
+					"“snake”, “maybe” ve “train” sabit bir “eh”; “snow”, “go” ve “also” sabit bir “oh” olur."
+				],
+				[
+					"Dokunmalı R, her zaman söylenir",
+					"R hafif bir dokunuştur ve ünlülerden sonra söylenir."
+				],
+				[
+					"Yükselen şarkımsı ezgi",
+					"Eşit heceler ve vurgulu kelimede yükselen ses."
+				]
+			]
+		],
+		"hindi-urdu": [
+			"Güney Asya’nın örnek sesi, çoğu zaman S’li kümelerden önce bir ünlüyle.",
+			[
+				[
+					"“iStella”",
+					"S artı ünsüzden önce kısa bir “i”: “ispoons”, “ismall”, “istore”, “istation”."
+				],
+				[
+					"Z, J yönüne",
+					"Bazı Hintçe konuşanlar “pleaj” ve “cheej” der. Urduca konuşanlar Z’yi korur."
+				],
+				[
+					"A, E yönüne",
+					"“snack” ve “bags” “snek” ve “begs” yönüne yükselir."
+				]
+			]
+		],
+		"bengali": [
+			"S, SH yönüne; F ve V nefesli P ve B olarak; daha yuvarlak ünlüler.",
+			[
+				[
+					"S, SH olur",
+					"“six” “shix”, “Stella” “Shtella”, “small” “shmall”, “also” “olsho” olur."
+				],
+				[
+					"F ve V yerine PH ve BH",
+					"“five” “phibe”, “fresh” “phresh”, “frog” “phrog” olur."
+				],
+				[
+					"Z, J olur",
+					"“please” “pleej”, “cheese” “cheej”, “these” “deej” olur."
+				],
+				[
+					"Daha yuvarlak ünlüler",
+					"Kısa A “aw” yönüne yuvarlaklaşır, uzun ve kısa ünlüler aynı duyulur: “six” ve “seeks”."
+				],
+				[
+					"Daha yumuşak T ve D",
+					"Hintçedekinden daha az geriye kıvrık."
+				]
+			]
+		],
+		"nepali": [
+			"SH düzleşip S olur, F ve V PH ve B olur, ezgi düzdür.",
+			[
+				[
+					"SH, S olur",
+					"“she” “see”, “fresh” “fres”, “station” “stesan” olur."
+				],
+				[
+					"F ve V yerine PH ve B",
+					"“five” “phibe” olur."
+				],
+				[
+					"Z, J olur",
+					"“please” “pleej” olur."
+				],
+				[
+					"Düz ezgi",
+					"Eşit ve düz, Hintçeden daha az yükselişle."
+				]
+			]
+		],
+		"punjabi": [
+			"Ton dilinden gelen zıplayan bir ses ve S’li kümelerden önce “sa-”.",
+			[
+				[
+					"Zıplayan ses",
+					"Pencapça bir ton dilidir: ses vurgulu hecelerde keskin biçimde iner ve tırmanır."
+				],
+				[
+					"“sa-poons”",
+					"Fazladan ünlü S’den sonra gelir: “sapoons”, “satore”. Hintçe konuşanlar onu öne koyar: “ispoons”."
+				],
+				[
+					"Ağır ünsüzler",
+					"Güçlüce kıvrık T ve D, uzun tutulan ünsüzler."
+				]
+			]
+		],
+		"gujarati": [
+			"Nefesli bir ses, Z yerine J’ye yakın bir ses ve nefesli bir P olarak F.",
+			[
+				[
+					"Z, J olur",
+					"“please” “pleej”, “cheese” “cheej” olur."
+				],
+				[
+					"F yerine PH",
+					"“five” “phive”, “fresh” “phresh” olur."
+				],
+				[
+					"Nefesli ses",
+					"Pek çok ünlüde yumuşak, mırıltılı bir tını."
+				]
+			]
+		],
+		"dravidian": [
+			"Tamilce, Teluguca, Malayalamca, Kannada: L ve N bile kıvrılır, tempo hızlı ve eşittir.",
+			[
+				[
+					"Geriye kıvrık L ve N",
+					"L ve N de geriye kıvrık dille yapılır."
+				],
+				[
+					"Eklenen “u”",
+					"Son ünsüzü kısa bir “u” izler: “and-u”, “big-u”, “Bob-u”."
+				],
+				[
+					"Araya “y” ya da “w” kayar",
+					"Ünlüyle başlayan bir kelime bir kayma sesi alabilir: “ask” ve “and” hafif bir “y”, “also” hafif bir “w” ile."
+				],
+				[
+					"Hızlı ve eşit",
+					"Eşit uzunlukta hızlı, kesik kesik heceler."
+				]
+			]
+		],
+		"pashto": [
+			"Afganistan ve kuzeybatı Pakistan: F yerine P, geriye kıvrık T ve D ile.",
+			[
+				[
+					"F, P olur",
+					"“five” “pive”, “fresh” “presh”, “frog” “prog” olur."
+				],
+				[
+					"Geriye kıvrık T ve D",
+					"T ve D, Hintçedeki gibi dil ucu geriye kıvrılarak yapılır."
+				],
+				[
+					"TH yerine T ve D",
+					"“things” “tings” olur."
+				]
+			]
+		],
+		"east-asian": [
+			"Çince, Japonca, Korece: heceler tek tek söylenir. L ve R üçünü birbirinden ayırır.",
+			[
+				[
+					"Hece hece",
+					"Her hece benzer uzunlukta ve kendi ses yüksekliğindedir, kelimeler birbirine bağlanmaz."
+				],
+				[
+					"L ve R",
+					"Her dil L ve R’yi farklı ele alır, bu yüzden karşılaştırılacak kelimeler “Stella”, “red”, “bring” ve “call”."
+				],
+				[
+					"Zayıf sonlar",
+					"Kelime sonundaki ünsüzler düşer, kırpılır ya da bir ünlü alır."
+				]
+			]
+		],
+		"chinese": [
+			"Tonlu, kesik kesik heceler, düşen sonlar ve S olarak TH.",
+			[
+				[
+					"Sonlar düşer",
+					"Son ünsüzler kaybolur ya da zayıflar: “big” “bi”, “frog” “fro”, “need” “nee”, “and” “an” olur."
+				],
+				[
+					"TH yerine S ve Z",
+					"“things” “sings”, “thick” “sick”, “three” “sree”, “these” “zeez” olur."
+				],
+				[
+					"Son L, “o” olur",
+					"“call” “caw”, “small” “smaw”, “will” “wiw” olur."
+				],
+				[
+					"Her hecede bir ton",
+					"Her hece kendi ses yüksekliğini taşır, bu da kesik, basamaklı bir çizgi verir."
+				]
+			]
+		],
+		"mandarin": [
+			"Düşen sonlar, S olarak TH, W olarak V ve kuzeyde güçlüce kıvrık bir R.",
+			[
+				[
+					"V, W olur",
+					"“five” W ile ya da hiçbir şeyle bitmez: “fi-w”."
+				],
+				[
+					"Ünlüden sonra kıvrık R",
+					"Kuzeylilerin kendi R’si vardır, bu yüzden “her”, “store” ve “brother” güçlüce kıvrılır."
+				],
+				[
+					"N ve NG yer değiştirir",
+					"“things” “thins”, “bring” “brin” olur."
+				],
+				[
+					"N ve L yer değiştirir",
+					"Güneyden ve orta bölgeden gelenler “need” yerine “leed”, “snow” yerine “slow” der."
+				],
+				[
+					"A, E yönüne",
+					"“snack” “snek”, “bags” “begs” olur."
+				]
+			]
+		],
+		"mandarin-mainland": [
+			"Kıvrık bir R ve net SH, CH ve S.",
+			[
+				[
+					"Kıvrık R",
+					"“her”, “store” ve “brother” ağır bir R ile biter, en çok Pekin’de ve kuzeyde."
+				],
+				[
+					"SH ve S ayrı kalır",
+					"“she” ve “fresh” net bir SH, “six” ve “snow” net bir S taşır."
+				]
+			]
+		],
+		"mandarin-taiwan": [
+			"Kıvrık R yok, SH düzleşip S olur, daha hafif ve yumuşak bir çizgi.",
+			[
+				[
+					"Ünlüden sonra R yok",
+					"“her”, “store” ve “brother” R olmadan biter."
+				],
+				[
+					"SH, S olur",
+					"“she” “see”, “fresh” “fres”, “station” “stasion” olur."
+				],
+				[
+					"F, HW yönüne",
+					"Evde Tayvanca (Hokkien) konuşanlar “five” yerine “hwive” diyebilir."
+				],
+				[
+					"Daha yumuşak ezgi",
+					"Anakaranın kuzeyinden daha hafif ve nazik."
+				]
+			]
+		],
+		"cantonese": [
+			"Kısa kesilen sonlar, L ya da W olarak R, L olarak N ve İngiliz tarzı ünlüler.",
+			[
+				[
+					"Kesilen sonlar",
+					"Sondaki P, T ya da K bırakılmadan kesilir: “thick”, “snack”, “big”, “meet” ve “red” birden durur."
+				],
+				[
+					"R, L ya da W olur",
+					"“red” “wed”, “bring” “bling”, “fresh” “flesh”, “frog” “fog”, “train” “chain” olur."
+				],
+				[
+					"N, L olur",
+					"“need” “leed”, “snow” “slow”, “snake” “slake” olur."
+				],
+				[
+					"TH yerine F ve D",
+					"“things” “fings”, “three” “free”, “thick” “fick” olur."
+				],
+				[
+					"Z yerine S, SH yerine S",
+					"“please” ve “cheese” S ile biter; “she” “see” olur."
+				],
+				[
+					"Ünlüden sonra R yok",
+					"Hong Kong İngilizcesi İngiliz İngilizcesini izler: “her” ve “store” R taşımaz, “ask” “ahsk” olur."
+				]
+			]
+		],
+		"japanese": [
+			"Tek bir dokunuşta birleşen L ve R, her ünsüzden sonra bir ünlü ve düz, eşit bir çizgi.",
+			[
+				[
+					"L ve R tek dokunuş",
+					"“Stella” “Sutera”, “please” “purizu”, “blue” “buru”, “call” “koru” olur."
+				],
+				[
+					"Her ünsüzden sonra ünlü",
+					"“snack” “su-na-kku”, “big” “bi-ggu”, “frog” “fu-ro-ggu”, “and” “an-do” olur."
+				],
+				[
+					"TH yerine S ve Z",
+					"“things” “sings”, “thick” “sick”, “these” “zeez”, “brother” “buraza” olur."
+				],
+				[
+					"V, B olur; F üflenir",
+					"“five” “faibu” olur; F iki dudak arasından üflenen yumuşak bir sestir."
+				],
+				[
+					"“si”, “shi” olur",
+					"“six” “shikkusu” olur."
+				],
+				[
+					"Düz ve eşit",
+					"Eşit vuruşlar, küçük ses basamakları ve neredeyse hiç vurgu yok."
+				]
+			]
+		],
+		"korean": [
+			"F yerine P, V yerine B, Z yerine J ve kelime başında sertleşip P olan B.",
+			[
+				[
+					"F, P olur; V, B olur",
+					"“five” “pibe”, “fresh” “presh”, “frog” “prog”, “for” “por” olur."
+				],
+				[
+					"Z, J olur",
+					"“please” “pleej”, “cheese” “cheej”, “these” “deej” olur."
+				],
+				[
+					"B sertleşip P olur",
+					"Kelime başındaki B, D ve G ötümünü kaybeder: “Bob” “Pop”, “big” “pig”, “bags” “pags” yönüne."
+				],
+				[
+					"Eklenen “uh”",
+					"Bazı sonları kısa bir “uh” izler: “cheese-uh”, “snake-uh”, “fresh-ee”."
+				],
+				[
+					"Net bir son L",
+					"Sondaki L güçlü ve incedir: “call”, “small”, “will”. Ünlüler arasında L ve R tek bir dokunuşta birleşir."
+				],
+				[
+					"Düz, uzun son hece",
+					"Eşit heceler ve her öbeğin sonunda uzatılmış bir yükseliş ya da alçalış."
+				]
+			]
+		],
+		"mongolian": [
+			"Titrek bir R, nefesli ve tıslayan bir L ve ilk hecede vurgu.",
+			[
+				[
+					"Tıslayan L",
+					"L, dilin yanından kaçan havayla yapılır, “hl” ya da “shl” sesine yakındır."
+				],
+				[
+					"Titrek R",
+					"Ünlülerden sonra söylenen sağlam bir titreme."
+				],
+				[
+					"İlk hecede vurgu",
+					"İlk hecede vurgu, sonraki ünlüler kısa kesilir."
+				]
+			]
+		],
+		"southeast-asian": [
+			"Vietnamca, Tayca, Filipince, Endonezce: kelime sonları kaybolur ve her hece kısadır.",
+			[
+				[
+					"Kayıp sonlar",
+					"Son ünsüzler, özellikle sondaki kümeler, düşer ya da kırpılır: “six” “sik”, “kids” “kit”, “things” “ting” olur."
+				],
+				[
+					"TH yerine T ve D",
+					"“things” “tings”, “these” “dese”, “three” “tree” olur."
+				],
+				[
+					"Kısa, ayrık heceler",
+					"Her hece kısadır ve tek başına durur."
+				]
+			]
+		],
+		"vietnamese": [
+			"Kelime sonları kaybolur, son L, N olur ve her hecenin kendi tonu vardır.",
+			[
+				[
+					"Kelime sonları kaybolur",
+					"“six” “sik”, “five” “fi”, “please” “plea”, “kids” “kit”, “snake” “sney” olur."
+				],
+				[
+					"Son L, N olur",
+					"“call” “cawn”, “small” “smawn”, “will” “win” olur."
+				],
+				[
+					"Baştaki P, B yönüne",
+					"Vietnamcada kelime başında P yoktur: “please” “blease”, “peas” “bea” olur."
+				],
+				[
+					"TR yerine CH",
+					"“train” “chain”, “three” “chee” olur."
+				],
+				[
+					"Her hecede bir ton",
+					"Kısa, kesik heceler, her biri kendi sesiyle, kelimeler arasında bağlantı yok."
+				]
+			]
+		],
+		"thai": [
+			"R yerine L, P, T, K ya da N’ye indirgenen sonlar, S’li kümelerden önce “sa-” ve son hecede vurgu.",
+			[
+				[
+					"R, L olur ya da düşer",
+					"“red” “led”, “bring” “bing”, “fresh” “fet”, “three” “tee”, “frog” “fog”, “blue” “boo” olur."
+				],
+				[
+					"İndirgenen sonlar",
+					"Bir Tayca kelimeyi yalnızca birkaç ses bitirebilir: “call” “cawn”, “fresh” “fret”, “cheese” “cheet”, “bags” “bak” olur."
+				],
+				[
+					"“sa-poon”",
+					"S’den sonra bir ünlü: “sa-poon”, “sa-now”, “sa-tella”, “sa-nack”, “sa-mall”."
+				],
+				[
+					"SH, CH olur",
+					"“she” “chee”, “station” “stay-chan” olur."
+				],
+				[
+					"Son hecede vurgu",
+					"Her kelimenin son hecesi uzundur ve bir yükseliş ya da alçalış taşır: “Stel-LA”, “plas-TIC”."
+				]
+			]
+		],
+		"filipino": [
+			"Amerikan tarzı ama dokunmalı R; F yerine P, V yerine B ve açık “ah” ünlüleri.",
+			[
+				[
+					"F yerine P, V yerine B",
+					"“five” “pibe”, “fresh” “presh”, “frog” “prog” olur. Gençler bundan çoğu zaman kaçınır."
+				],
+				[
+					"Dokunmalı R, her zaman söylenir",
+					"R, Amerikan İngilizcesindeki gibi her yerde söylenir, ama dokunuşla ya da kısa titremeyle."
+				],
+				[
+					"Açık “ah”",
+					"“snack”, “bags”, “plastic” ve “ask” geniş bir “ah” taşır: “snahk”, “bahgs”."
+				],
+				[
+					"TH yerine T ve D",
+					"“things” “tings”, “these” “dese”, “brother” “brader” olur."
+				],
+				[
+					"Z, S olur",
+					"“please” “pleass”, “cheese” “chiss” olur."
+				],
+				[
+					"Net ve eşit",
+					"Temiz, eşit aralıklı heceler; P, T ve K’de hava püskürmesi yok."
+				]
+			]
+		],
+		"indonesian-malay": [
+			"Gırtlakta kesilen son patlamalılar, P yönüne giden F ve V ve titrek bir R.",
+			[
+				[
+					"Gırtlakta kesilen sonlar",
+					"Sondaki P, T, K, B, D ya da G gırtlak durmasına dönüşür: “big”, “snack”, “frog”, “Bob”, “red”."
+				],
+				[
+					"F ve V, P yönüne",
+					"“five” “pife” ya da “faif” olur."
+				],
+				[
+					"Titrek R",
+					"Endonezyalılar her R’yi titretir. Malezyalılar çoğu zaman İngiliz İngilizcesini izler ve ünlüden sonra onu düşürür."
+				],
+				[
+					"SH yerine S, Z yerine S ya da J",
+					"“she” “see”, “please” “pleass” olur."
+				],
+				[
+					"Eşit, uzun son hece",
+					"Düz vurgu ve uzatılmış son hece."
+				]
+			]
+		],
+		"african": [
+			"Batı ve Doğu Afrika: az sayıda saf ünlü, TH yerine T ve D ve her hece tam ağırlığıyla.",
+			[
+				[
+					"Az sayıda saf ünlü",
+					"“her” “heh” ya da “ha”, “brother” “broda” olur; “snake” sabit bir “eh”, “snow” sabit bir “oh” taşır."
+				],
+				[
+					"TH yerine T ve D",
+					"“things” “tings”, “these” “dese”, “three” “tree” olur."
+				],
+				[
+					"Baştan sona tam ağırlık",
+					"Hiçbir hece ezilmez, ses bir ton dilindeki gibi basamak basamak hareket eder."
+				]
+			]
+		],
+		"west-african": [
+			"Nijerya, Gana, Sierra Leone: ünlülerden sonra R yok, açık “ah” ünlüleri ve basamaklı, tonal bir ses.",
+			[
+				[
+					"Ünlüden sonra R yok",
+					"“store” “sto”, “for” “fo”, “brother” “broda” olur."
+				],
+				[
+					"Açık “ah”",
+					"“snack”, “bags”, “ask” ve “plastic” hepsi geniş bir “ah” taşır, “six” de “seeks” gibi duyulur."
+				],
+				[
+					"Kırpılan son kümeler",
+					"“kids” “kid”, “things” “ting”, “slabs” “slab” olur."
+				],
+				[
+					"Basamaklı, tonal ses",
+					"Yüksek ve alçak sesler heceden heceye değişir."
+				]
+			]
+		],
+		"ethiopian-eritrean": [
+			"Amharca ve Tigrinya: titrek bir R, kümelere giren bir ünlü ve ikiz ünsüzler.",
+			[
+				[
+					"Titrek R, her zaman söylenir",
+					"Ünlülerden sonra da net bir titreme. Batı ve Doğu Afrikalılar bu R’yi genellikle düşürür."
+				],
+				[
+					"Kümelerde ünlü",
+					"“spoons” “sipoons” ya da “ispoons”, “plastic” “pilastic”, “three” “tiree” olur."
+				],
+				[
+					"TH yerine S ve Z ya da T ve D",
+					"“these” “zeez”, “things” “sings” olur."
+				],
+				[
+					"Keskin, patlayan ünsüzler",
+					"P, T ve K sert bir patlamayla çıkabilir, ortadaki ünsüzler uzun tutulur."
+				]
+			]
+		],
+		"east-african": [
+			"Kenya, Uganda, Tanzanya: beş saf ünlü, yer değiştiren L ve R ve sakin, eşit bir tempo.",
+			[
+				[
+					"Beş saf ünlü",
+					"“her” “ha”, “brother” “bratha”, “six” “seeks”, “call” “col” olur."
+				],
+				[
+					"L ve R yer değiştirir",
+					"Kikuyu ve diğer Bantu dillerini konuşanlar “red” yerine “led”, “please” yerine “prease”, “frog” yerine “flog” diyebilir."
+				],
+				[
+					"Eklenen ünlü",
+					"Son ünsüzden sonra küçük bir ünlü: “big-i”, “and-i”."
+				],
+				[
+					"SH ve S yer değiştirir",
+					"“she” “see”, “fresh” “fres” ya da “cheese” “sheese” olur."
+				],
+				[
+					"Sakin ve eşit",
+					"Ölçülü bir tempo ve sondan ikinci hecede vurgu."
+				]
+			]
+		]
+	},
+	"tips": {
+		"australian|new-zealand": "“six” ve “kids” kelimelerini dinleyin. Gergin bir “seex” Avustralya’dır; “sux” ve “kuds” Yeni Zelanda’dır. Sonra “red”: “rid” Yeni Zelanda’dır.",
+		"american|canadian": "A’ya bakın. Kanada’da “plastic” ve “ask” “ah” yönüne açılır, “bags” de “baygs” olur. Bu paragrafta “about” yok, bu yüzden elinizde yalnızca ünlüler var.",
+		"north-american|irish": "İkisi de her R’yi söyler. İrlanda’da “things” ve “three” dişlere dayanan bir T ile başlar, “snow” ve “snake” kaymaz.",
+		"north-american|scottish": "İkisi de her R’yi söyler, ama İskoç R’si dokunmalı ya da titrektir ve “snow” ile “go” kesik bir “oh” olur.",
+		"english-england|australian": "İkisinde de ünlüden sonra R yok. Avustralya’da “snake” “snike”, “five” “foive” olarak açılır ve cümleler sonda yükselir.",
+		"scottish|irish": "İskoç R’si dokunmalı ve serttir, ünlüler kısa ve kesiktir. İrlanda R’si düzgündür ve TH, T olur: “tings”, “tree”.",
+		"scottish|northern-irish": "Kuzey İrlanda cümleleri sonda yükselir ve R dokunmalı değil, kıvrıktır. “snake” “snee-uk” olarak bölünür.",
+		"irish|northern-irish": "Kuzey İrlanda cümle sonlarında yükselir ve gerçek bir TH’yi korur. Cumhuriyet’te TH, T ve D olur.",
+		"england-south|england-north": "İki kelime karar verir. “ask”: uzun “ahsk” Güney, kısa düz “ask” Kuzey’dir. “brother”: açık “uh” Güney, “put” ünlüsü Kuzey’dir.",
+		"english-england|south-african": "Güney Afrika’da “with” ve “will” “wuth” ve “wull” yönüne iner, “red” “rid” yönüne yükselir, “ask” de çok derin bir “ah” taşır.",
+		"us-south|us-midwest": "Test “five”: “fahv” Güney’dir. “snack” için yükselmiş bir “snee-ack” Büyük Göller’i gösterir.",
+		"us-new-england|us-new-york": "İkisi de R’yi düşürebilir. New York “call” ve “small” kelimelerini dar bir “caw-ul” sesine yükseltir; Boston “Bob” kelimesini “Bawb” yönüne açar ve “call” sesini daha alçak tutar.",
+		"us-west|us-midwest": "“snack” ve “ask” içinde yükselmiş bir A (Büyük Göller) ya da “snow” içinde uzun, sabit bir “oh” (kuzey Orta Batı) arayın. İkisi de yoksa Batı’yı düşünün.",
+		"spanish|portuguese": "İspanyolca öne bir ünlü ekler: “eStella”, “espoons”. Portekizce sona ekler: “biggy”, “froggy”, ve son L’yi W yapar: “call” yerine “caw”.",
+		"spanish|italian": "İspanyolca S’li kümelerden önce ünlü ekler (“eStella”) ve Z’si yoktur. İtalyanca son ünsüzlerden sonra ekler (“big-a”) ve H’yi düşürür.",
+		"spanish|french": "R karar verir: dil ucunda dokunmalıysa İspanyolca, boğazda gargara gibiyse Fransızca. Fransızca ayrıca H’yi düşürür ve “the” yerine “ze” der.",
+		"french|italian": "İkisi de H’yi düşürür. Fransız R’si boğazdadır ve TH, Z ile S olur; İtalyan R’si titrektir, TH, T ile D olur ve “big” ile “frog” sonrasında bir ünlü sürüklenir.",
+		"italian|portuguese": "İkisi de sona bir ünlü ekler. Portekizce “meet” kelimesini “meechy”, “call” kelimesini “caw” yapar ve ünlülerini burundan mırıldanır.",
+		"italian|romanian": "Rumence “her” içinde güçlü bir H korur ve “big” ya da “frog” sonrasına ünlü eklemez.",
+		"spanish|romanian": "Rumencede “eStella” yoktur ve Z sorunsuzdur: “please” ve “cheese” sonda vızıldar.",
+		"german|dutch": "TH: Almanca S ve Z der (“sings”, “zeez”), Felemenkçe T ve D (“tings”, “dese”). W: Almancada sert bir V, Felemenkçede daha yumuşak. Felemenkçe S hışırtılıdır.",
+		"german|scandinavian": "İskandinav sesi aşağı yukarı zıplar ve “cheese” “sheese” yönüne kayar. Almanca daha düzdür, “ve vill” ve gırtlaktan bir R ile.",
+		"dutch|scandinavian": "Felemenkçede hışırtılı S ve sert sonlar (“bags” yerine “backs”) vardır. İskandinav dillerinde şarkımsı ses vardır.",
+		"dutch-netherlands|dutch-belgium": "“her” ve “store” sonundaki R: Hollanda’da kalın ve Amerikan gibi, Flandre’de dokunmalı.",
+		"russian|polish": "Rus H’si “kh”dir (“kher”), L ağır ve koyudur, “need” içine bir “y” girer. Lehçede ince bir L ve sondan ikinciye sabit bir vurgu vardır.",
+		"russian|serbo-croatian": "Rusça sonları sertleştirir (“bags” yerine “backs”) ve ünsüzleri yumuşatır (“nyeed”). Sırpça ve Hırvatça sonları ötümlü, ünsüzleri sert tutar.",
+		"russian|bulgarian": "Bulgarcada “need” ve “meet” içindeki Rus “y”sinden pek az vardır, küçük kelimelerde dolgun, koyu bir “uh” vardır.",
+		"bulgarian|macedonian": "Bulgarca vurgusuz ünlüleri “uh” yönüne bulanıklaştırır. Makedonca her ünlüyü net tutar ve vurguyu kelime başına çeker.",
+		"arabic|persian": "P ve V. Arapça: “blease”, “fife”. Farsçada iki ses de vardır, ama W’yi V yapar (“ve vill”) ve “eStella” der.",
+		"arabic|turkish": "Arapça P’yi B, V’yi F yapar. Türkçe onları korur, W’yi V yapar ve sonları sertleştirir: “Bob” yerine “Bop”.",
+		"persian|turkish": "Fazladan ünlünün nereye gittiği. Farsça onu öne koyar (“eStella”, “espoons”); Türkçe içeri sokar (“Sitella”, “sipoons”). Türkçe ayrıca sonları sertleştirir.",
+		"arabic|hebrew": "R: Arapçada dil ucunda titrek, İbranicede boğazda. İbranicenin P ile sorunu yoktur.",
+		"hindi-urdu|bengali": "Bengalcede S, SH (“shix”), F de nefesli bir P (“phibe”) olur. Hintçe S ve F’yi korur, T ve D’yi daha çok kıvırır.",
+		"hindi-urdu|dravidian": "Güney Hint konuşması daha hızlıdır ve L ile N’yi de kıvırır. “and” ve “big” sonrasında bir “u” olup olmadığını dinleyin.",
+		"hindi-urdu|punjabi": "Pencapça ses keskin biçimde zıplar ve fazladan ünlü S’den sonra gelir: Hintçe “ispoons” karşısında “sapoons”.",
+		"hindi-urdu|nepali": "Nepalce SH’yi düzleştirip S yapar (“she” yerine “see”, “fresh” yerine “fres”) ve sesi daha düzdür.",
+		"south-asian|middle-eastern": "T ve D. Kıvrık ve oyuksa Güney Asya’dır. T ve D sade ama R sert titriyorsa ya da P, B oluyorsa Orta Doğu’yu düşünün.",
+		"mandarin|cantonese": "Kantonca sonları birden keser (“thick”, “snack”), R’yi L ya da W, N’yi L yapar ve ünlüden sonra R’si yoktur. Kuzey Mandarin “her” içinde ağır bir R kıvırır.",
+		"mandarin|japanese": "Japonca her ünsüzden sonra ünlü koyar (“su-na-kku”) ve L ile R’yi tek dokunuşta birleştirir. Mandarin sonlara bir şey eklemek yerine onları düşürür.",
+		"mandarin|korean": "F ve Z. Korece: “five” yerine “pibe”, “cheese” yerine “cheej”, “Bob” da “Pop” gibi başlar. Mandarin F’yi korur ve TH’yi S yapar.",
+		"japanese|korean": "Japonca: L ve R tek dokunuştur, her yere ünlü eklenir (“fu-ro-ggu”). Korece: F, P; Z, J olur ve son L nettir.",
+		"chinese|vietnamese": "Vietnamca daha da çok son kaybeder (“five” yerine “fi”, “please” yerine “plea”) ve son L’yi N yapar: “call” yerine “cawn”.",
+		"mandarin-mainland|mandarin-taiwan": "Ünlüden sonraki R: anakarada ağır ve kıvrık, Tayvan’da yok. Tayvan ayrıca SH’yi düzleştirip S yapar: “she” yerine “see”.",
+		"vietnamese|thai": "Tayca R’yi L yapar (“red” yerine “led”), S’li kümelerden önce “sa-” ekler ve son heceyi vurgular. Vietnamca sadece sonları düşürür.",
+		"filipino|vietnamese": "Filipin İngilizcesi sonlarını korur, her R’yi dokunuşla söyler ve “five” yerine “pibe” diyebilir. Vietnamcada sonlar kaybolur.",
+		"filipino|indonesian-malay": "Filipin İngilizcesinde “snack” ve “bags” içinde açık bir “ah” vardır. Endonezce “big” ve “frog” kelimelerini gırtlak durmasıyla keser.",
+		"thai|indonesian-malay": "Tay R’si L olur, son hece uzun ve vurguludur. Endonezya R’si titrektir.",
+		"west-african|east-african": "Doğu Afrika konuşması daha sakindir, L ile R’yi değiştirebilir (“red” yerine “led”) ve “big” sonrasına ünlü ekler. Batı Afrika’nın basamaklı, tonal bir sesi vardır.",
+		"west-african|ethiopian-eritrean": "Ünlüden sonraki R: Batı Afrika’da yok (“store” yerine “sto”), Etiyopya’da titrek. Etiyopyalılar ayrıca kümeleri böler: “sipoons”.",
+		"arabic-gulf|arabic-levant": "TH: Körfezliler onu korur. Lübnan, Suriye ve Ürdün’ün şehirlileri “sings” ve “zeez” der.",
+		"spanish-spain|spanish-latam": "TH ve S. İspanya: “things” içinde iyi bir TH ve kalın, hışırtılı bir S. Latin Amerika: “tings” ya da “sings” ve hafif bir S.",
+		"french-france|french-canada": "TH: Fransa’da “ze” ve “sings”, Quebec’te “de” ve “tings”.",
+		"romance|slavic": "W ve H. Slav konuşanlar “ve vill” der ve pürüzlü bir H kullanır; Roman dilleri konuşanlar W’yi korur ve H’yi zayıflatır. Slav sonları sertleşir: “bags” yerine “backs”.",
+		"germanic|slavic": "İkisi de sonları sertleştirir ve W yerine V der. Slav R’si titrektir, kısa I da “ee” olur (“seeks”). Cermen ritmi İngilizceye daha yakındır.",
+		"romance|middle-eastern": "Gırtlak sesleri ve sert titrek bir R (Orta Doğu) ile temiz ünlüler ve yumuşak P, T, K (Roman dilleri) arasındaki farkı dinleyin. “please” yerine “blease” Arapçadır.",
+		"east-asian|southeast-asian": "İkisi de son kaybeder. Güneydoğu Asya daha fazlasını kaybeder ve her heceyi daha kısa keser; Japonca ve Korece ise ünlü ekler.",
+		"east-asian|south-asian": "Güney Asya konuşması sonlarını korur, T ve D’yi kıvırır ve şarkımsı bir akışla ilerler. Doğu Asya daha kesiktir, sonları düşürür ya da değiştirir."
+	}
+}

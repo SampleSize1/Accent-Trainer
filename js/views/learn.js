@@ -1,3 +1,4 @@
+// @ts-check
 /* Learn: one accent at a time (what it sounds like, and many voices of it), or two side by side. */
 import { h, rich } from '../dom.js';
 import { t, language } from '../text.js';
@@ -63,8 +64,8 @@ export function learnView(ctx) {
 
 	// The set's accents as quick picks, with any varieties of the chosen one beneath.
 	const varieties = accent ? descendants(model.tree, accentId).filter((id) => model.voiceCount(id) > 0 && model.tree.byId.get(id).parent === accentId) : [];
-	const chooser = h('section', { class: 'card' },
-		h('div', { class: 'eyebrow' }, t('learn_eyebrow', { set: deck.name })),
+	const chooser = h('section', { class: 'acard' },
+		h('div', { class: 'eyebrow' }, t('shell.mode_study') + ' · ' + deck.name),
 		h('div', { class: 'chips' }, deck.accents.filter((id) => model.voiceCount(id) > 0).map((id) =>
 			h('button', { class: 'chip', type: 'button', 'data-act': 'learn-accent', 'data-arg': id, 'aria-pressed': String(id === accentId) }, model.name(id)))),
 		varieties.length ? h('div', { class: 'chips' }, h('span', { class: 'label', style: 'align-self:center' }, t('varieties')), varieties.map((id) =>
@@ -86,7 +87,7 @@ function accentCard(ctx, accentId, accent) {
 	const notes = !model.isLanguage(accentId);
 	const cues = notes ? cuesFor(model.tree, accentId) : [];
 	const { words, active } = litWords(state, cues, null);
-	return h('section', { class: 'card' },
+	return h('section', { class: 'acard' },
 		model.path(accentId) ? h('div', { class: 'crumbs' }, model.path(accentId)) : null,
 		h('h1', null, model.name(accentId)),
 		accent ? h('p', { class: 'lede' }, accent.summary) : null,
@@ -106,7 +107,7 @@ function compareCard(ctx, first, second) {
 	const all = rows.flatMap((r) => [...r.first, ...r.second]);
 	const { words, active } = litWords(state, all, tip ? tip.w : null);
 	const cell = (list) => (list.length ? h('div', null, list.map((c) => cueButton(c, active))) : h('div', { class: 'none' }, '–'));
-	return h('section', { class: 'card' },
+	return h('section', { class: 'acard' },
 		h('h1', null, language().join([model.name(first), model.name(second)])),
 		h('div', { class: 'voices two' },
 			voiceBlock(ctx, 'a', first, { heading: model.name(first), opening: true }),

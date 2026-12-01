@@ -1,0 +1,2189 @@
+{
+	"ui": {
+		"home_aria": "SampleSize_1:s startsida",
+		"sub": "Träna örat att skilja accenter åt",
+		"modes_aria": "Läge",
+		"mode.progress": "Framsteg",
+		"stat_acc": "Träffsäkerhet",
+		"stat_streak": "Svit",
+		"stat_heard": "Hörda röster",
+		"course": "Kurs",
+		"settings": "Inställningar",
+		"clean_exit": "Lämna ren vy",
+		"done": "Klar",
+		"level_n": "Nivå {n}",
+		"level_yours": "Egen nivå",
+		"your_own": "Eget val",
+		"change_set": "Byt urval",
+		"pick_yourself": "Välj accenter själv",
+		"clip_length": "Klipplängd",
+		"help.learn": "Lyssna på varje accent och se vad som avslöjar den. Ställ två bredvid varandra för att höra skillnaden.",
+		"help.practice": "Hör en röst och välj dess accent. Du ser svaret varje gång, och accenter du missar kommer tillbaka oftare.",
+		"clip.short": "Kort",
+		"clip.medium": "Mellan",
+		"clip.full": "Hel",
+		"clip_note.short": "Kort klipp",
+		"clip_note.medium": "Mellanlångt klipp",
+		"clip_note.full": "Helt klipp",
+		"clips.short": "korta klipp",
+		"clips.medium": "mellanlånga klipp",
+		"clips.full": "hela klipp",
+		"length_hint_phrase": "Kortare klipp är svårare. Ett kort klipp är en fras, tagen var som helst ur uppläsningen.",
+		"length_hint_start": "Kortare klipp är svårare. Ett kort klipp är uppläsningens första sex sekunder.",
+		"hints_label": "Ledtrådar vid svaren",
+		"hints_title": "Visa varje accents beskrivning på en rad under namnet (H)",
+		"autoplay_label": "Spela automatiskt",
+		"autoplay_title": "Starta varje inspelning så fort frågan visas",
+		"this_set": "Det här urvalet",
+		"open_in_learn": "Öppna {name} i Utforska",
+		"dropped": {
+			"one": "{names} är utelämnad tills vidare: arkivet har färre än {min} röster ({counts}).",
+			"other": "{names} är utelämnade tills vidare: arkivet har färre än {min} röster ({counts})."
+		},
+		"best_at": "Bästa test ({clips}): {score}/{total}",
+		"no_best": "Inget test gjort med den här klipplängden än",
+		"clean_view": "Ren vy",
+		"keys_hint": "<kbd>Mellanslag</kbd> spela · <kbd>1</kbd>–<kbd>9</kbd> svara · <kbd>Enter</kbd> nästa · <kbd>H</kbd> ledtrådar · <kbd>C</kbd> ren vy",
+		"credit": "Inspelningar: {archive}, Steven H. Weinberger, George Mason University, {licence}. Alla läser samma stycke. Gjord av @samplesize_1.",
+		"mastery.mastered": "Behärskad",
+		"mastery.strong": "Säker",
+		"mastery.learning": "Lär sig",
+		"mastery.started": "Påbörjad",
+		"mastery.new": "Ny",
+		"play_recording": "Spela inspelningen",
+		"passage_aria": "Stycket som alla talare läser",
+		"shared_by": "Gemensamt för accenterna: {name}",
+		"sex_f": "Kvinna",
+		"sex_m": "Man",
+		"born_in": "född i {place}",
+		"speaker_native": "{who}.",
+		"speaker_l2": "{who}. Förstaspråk {l1}{onset}.",
+		"onset_birth": ", engelska från födseln",
+		"onset_age": ", engelska från {n} års ålder",
+		"l2_english": "Engelska som andraspråk",
+		"pair_name": "{a} eller {b}?",
+		"your_own_set": "Ditt eget urval",
+		"custom_blurb": "Accenter du valt själv.",
+		"cancel": "Avbryt",
+		"compare": "Jämför",
+		"full_reading": "Hela uppläsningen",
+		"varieties": "Varianter",
+		"any_accent": "Valfri accent",
+		"compare_with": "Jämför med",
+		"nothing": "Inget",
+		"accents_group": "Accenter",
+		"languages_group": "Fler språk att lyssna på",
+		"no_recordings": "Inga inspelningar för den här accenten än.",
+		"play_opening": "Spela de första raderna, {name}",
+		"play_voice": "Spela den här rösten, {name}",
+		"voice_n": "Röst {i} av {n}",
+		"next_voice": "Nästa röst",
+		"previous": "Föregående",
+		"listen_for": "Vad du ska lyssna efter",
+		"no_notes_language": "Det finns inga lyssningsanteckningar för det här språket än. Lyssna på flera röster och hitta vad de har gemensamt.",
+		"cue_hint": "Välj ett kännetecken för att tända orden där det hörs. Det är tendenser: en flytande talare kanske bara visar ett eller två. (Anteckningarna är på engelska.)",
+		"keys_learn": "<kbd>Mellanslag</kbd> spelar, <kbd>N</kbd> går till nästa röst.",
+		"compare_hint": "Varje rund knapp spelar samma första rader, så att du kan växla fram och tillbaka på samma ord. <kbd>←</kbd> spelar den första, <kbd>→</kbd> den andra.",
+		"quickest_test": "Snabbaste sättet",
+		"side_by_side": "Sida vid sida",
+		"no_notes_pair": "Det finns inga lyssningsanteckningar för en av dem, så det finns inget att ställa bredvid varandra. Jämför dem med örat.",
+		"answers_aria": "Svar",
+		"need_two": "Välj minst två accenter för att öva på att skilja dem åt.",
+		"need_voices": "Det här urvalet behöver två accenter med minst {min} röster var, och inspelningarna som finns räcker inte till det än.",
+		"pick_accents": "Välj accenter",
+		"which_accent": "Vilken accent är det här?",
+		"play_space": "Spela inspelningen (Mellanslag)",
+		"listen_choose": "Lyssna, välj sedan.",
+		"question_n": "Fråga {n}",
+		"second_try": "tillbaka för ett andra försök",
+		"practice_intro": "Du hör en inspelning och väljer mellan {names}. Efter varje svar ser du vem som talade och vad som avslöjar accenten. Accenter du missar dyker upp oftare, och en missad inspelning kommer tillbaka några frågor senare.",
+		"fact.accents": "accenter",
+		"fact.practice_voices": "övningsröster",
+		"fact.recent": "senaste träffsäkerhet",
+		"fact.level": "din nivå",
+		"carry_on": "Fortsätt öva",
+		"start_practising": "Börja öva",
+		"learn_first": "Utforska de här accenterna först",
+		"right_name": "Rätt: {name}",
+		"it_was": "Det var: {name}",
+		"hear_again": "Hör den igen (Mellanslag)",
+		"you_chose": "du valde: {name}",
+		"tell_apart": "Så skiljer du dem åt",
+		"next": "Nästa",
+		"hear_voice": "Hör en röst: {name}",
+		"compare_two": "Jämför de två",
+		"flag_aria": "Flagga den här inspelningen",
+		"flag_title": "Utelämna den här inspelningen från och med nu",
+		"flag_pick": "Flagga…",
+		"flag.unclear": "Accenten är svår att höra",
+		"flag.mislabelled": "Låter som en annan accent",
+		"flag.bad audio": "Dålig ljudkvalitet",
+		"gives_away": "Det som avslöjar accenten: {name}",
+		"trouble_title": "Inspelningarna laddas inte",
+		"trouble_text": "Flera inspelningar i rad gick inte att spela. Kontrollera anslutningen; om du är uppkopplad kan Speech Accent Archives webbplats ligga nere en stund.",
+		"try_again": "Försök igen",
+		"test_lede": "Röster du aldrig övat med, och ingen återkoppling förrän i slutet.",
+		"test_intro": "Var och en av {names} frågas {n} gånger. En röst av fyra hålls utanför Lär dig för det här, så att resultatet visar om du kan accenten, inte personerna.",
+		"fact.questions": "frågor",
+		"fact.clip_length": "klipplängd",
+		"fact.best": "bästa hittills",
+		"fact.best_time": "bästa tid",
+		"start_test": "Starta testet",
+		"question_of": "Fråga {i} av {n}",
+		"end_test": "Avsluta testet",
+		"result_eyebrow": "Testresultat · {set}",
+		"fact.guessing": "vid gissning",
+		"borrowed": "{n} av rösterna finns också i Lär dig, eftersom en av de här accenterna har få inspelningar.",
+		"th_accent": "Accent",
+		"th_right": "Rätt",
+		"practise_set": "Öva på det här urvalet",
+		"missed": {
+			"=1": "Den du missade",
+			"other": "De {n} du missade"
+		},
+		"play": "Spela",
+		"chose": "Du valde: {name}",
+		"not_answered": "Inte besvarad",
+		"end_title": "Avsluta det här testet?",
+		"end_yes": "Avsluta testet",
+		"end_no": "Fortsätt",
+		"end_message": "Du har svarat på {n} av {total}. Ett test som avslutas i förtid räknas inte.",
+		"how_doing": "Hur det går för ditt öra",
+		"nothing_yet": "Inget att visa än",
+		"nothing_text": "Öva på ett urval så samlas din träffsäkerhet, dina svaga punkter och dina testresultat här. Allt sparas bara i den här webbläsaren: inget konto, inget skickas någonstans.",
+		"fact.answers": "övningssvar",
+		"fact.right": "rätt totalt",
+		"heard_of": "{n} av {total}",
+		"fact.heard": "hörda röster",
+		"fact.sets": "påbörjade urval",
+		"sets": "Urval",
+		"th_set": "Urval",
+		"th_mastery": "Behärskning",
+		"th_recent": "Senaste",
+		"th_best": "Bästa test",
+		"mixups": "Accenter du blandar ihop",
+		"mixups_text": "Öva på ett par för sig: två svar, många röster, tills skillnaden är uppenbar.",
+		"heard_as": "{truth} hörd som {guess}",
+		"mix_count": {
+			"one": "{n} gång, {pct} av inspelningarna med {name} du fick",
+			"other": "{n} gånger, {pct} av inspelningarna med {name} du fick"
+		},
+		"drill_pair": "Öva på det här paret",
+		"flagged": "Flaggade inspelningar",
+		"flagged_text": "De utelämnas i Utforska, Lär dig och Test. Kopiera listan för att ta bort dem ur verktyget för alla (den går in i uteslutningsfilen i byggmappen).",
+		"put_back": "Lägg tillbaka",
+		"copy_list": "Kopiera listan",
+		"start_over": "Börja om",
+		"start_over_text": "Rensar dina svar, testresultat och listan över vilka röster du hört. Inställningar och flaggade inspelningar finns kvar.",
+		"clear_mine": "Rensa mina framsteg",
+		"reset_title": "Rensa dina framsteg?",
+		"reset_yes": "Rensa",
+		"reset_no": "Behåll",
+		"reset_message": "Dina svar, testresultat och listan över hörda röster tas bort från den här webbläsaren. Det går inte att ångra.",
+		"custom_intro": "Bocka för accenterna du vill skilja åt: två för en övning, fler för en utmaning. En accent behöver {min} röster för att användas; siffran bredvid är hur många den har.",
+		"tick_two": "Bocka för minst två.",
+		"n_accents": {
+			"one": "{n} accent",
+			"other": "{n} accenter"
+		},
+		"use_these": "Använd dessa",
+		"toast_replaced": "Den inspelningen laddades inte, så här är en annan röst.",
+		"toast_dropped": "Den inspelningen laddades inte, så frågan togs bort.",
+		"toast_failed": "Den inspelningen laddades inte.",
+		"toast_flagged": "Flaggad. Den inspelningen utelämnas från och med nu.",
+		"toast_clip_locked": "Klipplängden är densamma tills testet är slut.",
+		"toast_copied": "Kopierat. Klistra in det i source/exclude.json under \"speakers\".",
+		"toast_copy_failed": "Kunde inte kopiera. Markera listan och kopiera den för hand.",
+		"toast_no_copy": "Kopiering går inte i den här webbläsaren."
+	},
+	"levels": {
+		"1": [
+			"Världsdelar",
+			"Den grövsta indelningen. Börja här."
+		],
+		"2": [
+			"Länder och språk",
+			"Ett steg finare: vilket språk eller vilket land."
+		],
+		"3": [
+			"Nära grannar",
+			"Accenter som delar de flesta av sina ljud."
+		],
+		"4": [
+			"Regioner",
+			"Varianter inom ett land eller ett språk."
+		]
+	},
+	"decks": {
+		"world-english": [
+			"Engelska i världen",
+			"Människor som växte upp med engelska. Varifrån?"
+		],
+		"world-regions": [
+			"Vilken del av världen?",
+			"Människor som lärt sig engelska som andraspråk. Vilken region kommer de från?"
+		],
+		"europe-west": [
+			"Västeuropa",
+			"Västeuropas sex stora språk."
+		],
+		"asia": [
+			"Genom Asien",
+			"Från Gulfen till Japan."
+		],
+		"world-regions-all": [
+			"Alla åtta regioner",
+			"Hela kartan, med Sydostasien och Afrika."
+		],
+		"famous-ten": [
+			"Tio kända accenter",
+			"De andraspråksaccenter som folk oftast försöker gissa."
+		],
+		"east-asia": [
+			"Östasien",
+			"Kinesiska, japanska eller koreanska, och vilken kinesiska."
+		],
+		"southeast-asia": [
+			"Sydostasien",
+			"Fyra accenter som alla tappar ordslut, var och en på sitt sätt."
+		],
+		"romance": [
+			"Romanska språk",
+			"Fem accenter med samma jämna rytm."
+		],
+		"germanic": [
+			"Germanska språk",
+			"Lätta accenter som gömmer sig i enstaka ljud."
+		],
+		"slavic": [
+			"Slaviska språk",
+			"Ryska och dess grannar."
+		],
+		"middle-east": [
+			"Mellanöstern",
+			"Fyra obesläktade språk som ofta klumpas ihop."
+		],
+		"south-asia": [
+			"Sydasien",
+			"De svåraste grannarna: de delar nästan allt."
+		],
+		"africa": [
+			"Afrika",
+			"Väst, öst och Afrikas horn."
+		],
+		"britain-ireland": [
+			"Storbritannien och Irland",
+			"Norra eller södra England, Skottland, Wales eller ena sidan av den irländska gränsen."
+		],
+		"north-america": [
+			"Amerikansk eller kanadensisk?",
+			"Ett ökänt svårt par."
+		],
+		"down-under": [
+			"Australisk eller nyzeeländsk?",
+			"En vokal avgör."
+		],
+		"us-regions": [
+			"USA:s regioner",
+			"Fem regioner. Bland yngre talare är skillnaderna små."
+		],
+		"spanish-varieties": [
+			"Spanien eller Latinamerika?",
+			"Spansktalande från båda sidor av Atlanten."
+		],
+		"arabic-varieties": [
+			"Arabiska: tre regioner",
+			"Gulfen, Levanten och Irak eller Nordafrika."
+		],
+		"dutch-varieties": [
+			"Nederländerna eller Flandern?",
+			"Nederländsktalande från båda sidor av gränsen."
+		],
+		"french-varieties": [
+			"Frankrike eller Québec?",
+			"Fransktalande från Europa eller från Kanada."
+		],
+		"mandarin-varieties": [
+			"Fastlandskina eller Taiwan?",
+			"Mandarintalande från fastlandet eller från Taiwan."
+		]
+	},
+	"accents": {
+		"native": "Engelska som modersmål",
+		"north-american": "Nordamerikansk",
+		"american": "Amerikansk",
+		"us-south": "Södra USA",
+		"us-new-england": "New England",
+		"us-new-york": "New York City",
+		"us-midwest": "Mellanvästern och Stora sjöarna",
+		"us-west": "Västra USA",
+		"canadian": "Kanadensisk",
+		"british-irish": "Brittisk och irländsk",
+		"scottish": "Skotsk",
+		"welsh": "Walesisk",
+		"northern-irish": "Nordirländsk",
+		"english-england": "Engelsk (England)",
+		"england-south": "Södra England",
+		"england-north": "Norra England och Midlands",
+		"irish": "Irländsk",
+		"australasian": "Australisk och nyzeeländsk",
+		"australian": "Australisk",
+		"new-zealand": "Nyzeeländsk",
+		"caribbean": "Karibisk",
+		"south-african": "Sydafrikansk",
+		"l2": "Engelska som andraspråk",
+		"romance": "Romansk",
+		"spanish": "Spanska",
+		"spanish-spain": "Spanska (Spanien)",
+		"spanish-latam": "Spanska (Latinamerika)",
+		"portuguese": "Portugisiska",
+		"french": "Franska",
+		"french-france": "Franska (Europa)",
+		"french-canada": "Franska (Kanada)",
+		"italian": "Italienska",
+		"romanian": "Rumänska",
+		"germanic": "Germansk",
+		"german": "Tyska",
+		"dutch": "Nederländska",
+		"dutch-netherlands": "Nederländska (Nederländerna)",
+		"dutch-belgium": "Nederländska (Flandern)",
+		"scandinavian": "Skandinavisk",
+		"slavic": "Slavisk",
+		"russian": "Ryska",
+		"ukrainian": "Ukrainska",
+		"polish": "Polska",
+		"czech-slovak": "Tjeckiska och slovakiska",
+		"bulgarian": "Bulgariska",
+		"macedonian": "Makedonska",
+		"serbo-croatian": "Serbiska, kroatiska och bosniska",
+		"middle-eastern": "Mellanöstern",
+		"arabic": "Arabiska",
+		"arabic-gulf": "Gulfarabiska",
+		"arabic-levant": "Levanten och Irak",
+		"arabic-north-africa": "Nordafrikansk arabiska",
+		"persian": "Persiska",
+		"turkish": "Turkiska",
+		"hebrew": "Hebreiska",
+		"kurdish": "Kurdiska",
+		"south-asian": "Sydasiatisk",
+		"hindi-urdu": "Hindi och urdu",
+		"bengali": "Bengali",
+		"nepali": "Nepali",
+		"punjabi": "Punjabi",
+		"gujarati": "Gujarati",
+		"dravidian": "Sydindisk",
+		"pashto": "Pashto",
+		"east-asian": "Östasiatisk",
+		"chinese": "Kinesiska",
+		"mandarin": "Mandarin",
+		"mandarin-mainland": "Mandarin (Fastlandskina)",
+		"mandarin-taiwan": "Mandarin (Taiwan)",
+		"cantonese": "Kantonesiska",
+		"japanese": "Japanska",
+		"korean": "Koreanska",
+		"mongolian": "Mongoliska",
+		"southeast-asian": "Sydostasiatisk",
+		"vietnamese": "Vietnamesiska",
+		"thai": "Thailändska",
+		"filipino": "Filippinsk",
+		"indonesian-malay": "Indonesiska och malajiska",
+		"african": "Afrikansk",
+		"west-african": "Västafrikansk",
+		"ethiopian-eritrean": "Etiopisk och eritreansk",
+		"east-african": "Östafrikansk"
+	},
+	"kinds": {
+		"r": "R-ljud",
+		"th": "TH-ljud",
+		"vowel": "Vokaler",
+		"l": "L-ljud",
+		"t": "T-ljud",
+		"final": "Ordslut",
+		"cluster": "Konsonantgrupper",
+		"vw": "V och W",
+		"stops": "P, T, K, B, D, G",
+		"sib": "S, Z, SH, CH",
+		"h": "H",
+		"ng": "NG",
+		"rhythm": "Rytm och melodi"
+	},
+	"notes": {
+		"native": [
+			"Engelska från födseln. De små orden krymper och de betonade bär rytmen.",
+			[
+				[
+					"Små ord försvinner nästan",
+					"Infödda talare plattar till de små orden: “to”, “of”, “and”, “a”, “for”, “at” får ett snabbt, neutralt “uh”. Den som talar engelska som andraspråk ger dem oftast full vikt."
+				]
+			]
+		],
+		"north-american": [
+			"Varje R uttalas, och ett T mellan vokaler blir ett snabbt D.",
+			[
+				[
+					"Varje R uttalas",
+					"R efter en vokal uttalas helt, med tungan hopdragen eller bakåtböjd."
+				],
+				[
+					"T blir ett snabbt D",
+					"“meet her” flyter ihop till “meeder”: T är en mjuk knackning, inte ett skarpt T."
+				],
+				[
+					"Ett platt A",
+					"“ask”, “plastic”, “snack” och “bags” har alla det platta A:et i “cat”. Det finns inget långt “ah” i “ask”."
+				],
+				[
+					"Öppet “ah” för kort O",
+					"“Bob” låter som “Bahb” och “frog” är öppet och orundat."
+				]
+			]
+		],
+		"american": [
+			"Den nordamerikanska grunden. Regionen hörs mest i vokalerna.",
+			[
+				[
+					"A stannar lågt före G",
+					"Utanför norra Mellanvästern behåller “bags” samma A som “snack”. Ett kanadensiskt “bags” glider ofta mot “baygs”."
+				],
+				[
+					"Regionen sitter i vokalerna",
+					"Konsonanterna ändras knappt i USA. För att placera en amerikan, lyssna på “five”, “call”, “Bob”, “bags” och “spoons”."
+				]
+			]
+		],
+		"us-south": [
+			"Ett långsammare dragande: “five” plattas till “fahv” och korta vokaler dras ut till två.",
+			[
+				[
+					"“five” plattas till",
+					"Glidningen i “five” försvinner: “fahv”. Det är det säkraste tecknet på Södern."
+				],
+				[
+					"Dragandet",
+					"Korta vokaler dras ut och bryts i två: “red” mot “ray-ud”, “kids” mot “kee-uds”, “bags” mot “bay-ugs”."
+				],
+				[
+					"E blir I före N",
+					"“Wednesday” börjar som “Win-”; “things” och “bring” lutar mot “thangs” och “brang”."
+				],
+				[
+					"Framflyttat OO och OH",
+					"“spoons”, “blue” och “scoop” börjar långt fram i munnen, och “snow” och “go” börjar med en “eh”-färg."
+				],
+				[
+					"Ohastig melodi",
+					"Ett långsammare tempo med långa betonade stavelser och stora rörelser upp och ner."
+				]
+			]
+		],
+		"us-new-england": [
+			"Östra New England kan tappa sina R och runda vokalen i “Bob”.",
+			[
+				[
+					"R kan försvinna",
+					"Runt Boston och uppåt kusten blir “store” “stoah” och “her” tappar sitt R. Många yngre behåller R, så att det saknas säger mer än att det finns."
+				],
+				[
+					"“Bob” och “call” låter lika",
+					"“Bob”, “frog”, “call” och “small” delar en rundad vokal, så “Bob” lutar mot “Bawb”."
+				],
+				[
+					"Brett A i “ask”",
+					"Traditionella talare ger “ask” ett längre, öppnare “ah”."
+				]
+			]
+		],
+		"us-new-york": [
+			"Ett höjt, rundat “aw” i “call” och “small”, och ett kort A som delar sig i två.",
+			[
+				[
+					"Höjt “aw”",
+					"“call”, “small”, “also” och “store” får en hög, rundad vokal som glider inåt: “caw-ul”, “smaw-ul”."
+				],
+				[
+					"Två olika korta A",
+					"“ask”, “bags” och “slabs” är spända och höjda (“eh-uhsk”), medan “snack” förblir platt. Att höra båda hos en talare är New Yorks fingeravtryck."
+				],
+				[
+					"R kan försvinna",
+					"Traditionellt New York-tal tappar R efter vokaler: “brother” som “bruthuh”. Det kommer och går hos samma talare."
+				],
+				[
+					"TH mot D och T",
+					"“these” och “the” kan börja med ett D-likt ljud, och “things” med ett T-likt."
+				]
+			]
+		],
+		"us-midwest": [
+			"Städerna vid Stora sjöarna höjer A:et i “snack”; norra Mellanvästern behåller långa, rena O.",
+			[
+				[
+					"Höjt A",
+					"Runt Chicago, Detroit och Cleveland klättrar A:et i “snack”, “ask” och “plastic” mot “ee-ah”: “snee-ack”."
+				],
+				[
+					"“Bob” flyttar fram",
+					"I samma städer glider “Bob” mot “Bab”."
+				],
+				[
+					"Långt, rent O",
+					"Minnesota och Wisconsin håller “snow”, “go” och “also” som ett långt, stadigt “oh”, och “bags” stiger till “baygs”."
+				],
+				[
+					"Ett starkt R",
+					"Uttalas fullt, ofta lite hårdare än vid kusterna."
+				]
+			]
+		],
+		"us-west": [
+			"Den minst utmärkande amerikanska klangen. “Bob” och “call” delar vokal, och OO börjar längre fram.",
+			[
+				[
+					"“Bob” och “call” låter lika",
+					"“call”, “small”, “Bob” och “frog” delar alla ett öppet, orundat “ah”."
+				],
+				[
+					"Framflyttat OO",
+					"Särskilt i Kalifornien börjar “spoons”, “blue” och “scoop” långt fram, nära “spewns”."
+				],
+				[
+					"A sänks, utom före N",
+					"“ask” och “snack” öppnas mot “ahsk”, medan “and” och “can” förblir spända."
+				],
+				[
+					"Inget sticker ut",
+					"Inga tappade R, inget dragande, inga höjda vokaler. Att andra tecken saknas är tecknet."
+				]
+			]
+		],
+		"canadian": [
+			"Nära västra USA, med ett lägre, bakåtdraget A och ett “bags” som stiger till “baygs”.",
+			[
+				[
+					"“bags” stiger",
+					"Före G klättrar A:et: “bags” mot “baygs”."
+				],
+				[
+					"A bakåtdraget",
+					"“ask”, “snack” och “plastic” öppnas mot “ah”: “plahstic”. Det är Canadian Shift."
+				],
+				[
+					"“Bob” och “call” låter lika",
+					"“Bob”, “frog”, “call”, “small” och “also” delar en lätt rundad vokal."
+				],
+				[
+					"Stadigare långa vokaler",
+					"På prärien glider “snow”, “go” och “maybe” mindre än i större delen av USA."
+				],
+				[
+					"Det kända tecknet saknas",
+					"Det här stycket har inget “about” eller “house”, så det höjda OU som avslöjar kanadensare dyker aldrig upp. A-vokalerna får göra jobbet."
+				]
+			]
+		],
+		"british-irish": [
+			"Ett skarpt T i “meet her”. R, A:et i “ask” och vokalen i “brother” sorterar regionerna.",
+			[
+				[
+					"T förblir T",
+					"“meet her” behåller ett riktigt T, eller ett stopp i strupen, aldrig det amerikanska D:et."
+				],
+				[
+					"Kort, rundat O",
+					"“Bob” och “frog” har ett kort, rundat O, med läpparna framskjutna."
+				]
+			]
+		],
+		"scottish": [
+			"Ett slaget R på varje R, och korta, rena vokaler utan glidning.",
+			[
+				[
+					"Slaget R överallt",
+					"Varje R uttalas, som ett snabbt slag eller en kort rullning, även efter vokaler."
+				],
+				[
+					"Rena, korta vokaler",
+					"“snow” och “go” är ett enkelt “oh”; “snake” och “train” ett enkelt “eh”. Ingen glidning i slutet."
+				],
+				[
+					"Framflyttat OO",
+					"“spoons”, “blue” och “scoop” bildas långt fram, som franskans “u”."
+				],
+				[
+					"Ett kort A",
+					"“ask”, “plastic”, “snack” och “bags” delar ett kort, öppet A."
+				],
+				[
+					"Mörkt L överallt",
+					"L är tjockt även i början av en stavelse."
+				]
+			]
+		],
+		"welsh": [
+			"En sjungande melodi som stiger på den betonade stavelsen, och långa, rena vokaler.",
+			[
+				[
+					"Sjungandet",
+					"Tonhöjden hoppar upp på den betonade stavelsen och dröjer kvar där, vilket ger en sjungande linje."
+				],
+				[
+					"Långa, rena vokaler",
+					"“snow”, “go”, “snake” och “train” hålls stadigt, utan glidning."
+				],
+				[
+					"Förlängda konsonanter mitt i ord",
+					"Konsonanten mitt i ett ord hålls kvar: “Stel-la”."
+				],
+				[
+					"Inget R efter vokaler, slaget annars",
+					"“her” och “store” tappar sitt R; “three” och “red” får ett lätt slag."
+				]
+			]
+		],
+		"northern-irish": [
+			"Ett hårt R, ett OO som bildas långt fram i munnen, och påståenden som stiger i slutet.",
+			[
+				[
+					"Stigande påståenden",
+					"Vanliga påståenden slutar uppåt, där de flesta accenter går nedåt."
+				],
+				[
+					"Mycket framflyttat OO",
+					"“spoons”, “blue” och “scoop” låter nästan som “spyoons”."
+				],
+				[
+					"“snake” bryts i två",
+					"“snake”, “train” och “station” går mot “snee-uk”, “tree-un”."
+				],
+				[
+					"Ett hårt R",
+					"Varje R uttalas, starkt bakåtböjt, närmare det amerikanska än det skotska."
+				],
+				[
+					"Sänkt kort I",
+					"“six”, “big” och “kids” sjunker mot “sex”, “beg”, “keds”."
+				]
+			]
+		],
+		"english-england": [
+			"R försvinner efter vokaler, och “snow” börjar från ett neutralt “uh”.",
+			[
+				[
+					"Inget R efter vokal",
+					"“her” är “huh”, “store” är “staw”, “brother” slutar på “-uh”."
+				],
+				[
+					"“snow” börjar i mitten",
+					"“snow”, “go” och “also” börjar från ett neutralt “uh” och glider uppåt."
+				],
+				[
+					"Skarpt eller sväljt T",
+					"T:et i “meet her” släpps antingen tydligt eller ersätts av ett stopp i strupen."
+				]
+			]
+		],
+		"england-south": [
+			"“ask” med ett långt “ah”, och “brother” med ett öppet “uh”.",
+			[
+				[
+					"Långt “ah” i “ask”",
+					"“ask” är “ahsk”, med vokalen i “father”."
+				],
+				[
+					"Öppet “uh” i “brother”",
+					"“brother” har ett tydligt öppet “uh”, annorlunda än vokalen i “put”."
+				],
+				[
+					"London: sväljt T",
+					"I och runt London blir T:et i “meet her” och “at” ett stopp i strupen."
+				],
+				[
+					"London: TH mot F och V",
+					"“things” som “fings”, “three” som “free”, “brother” som “bruvver”, “with” som “wiv”."
+				],
+				[
+					"London: L mot W",
+					"Ett L i slutet av en stavelse blir ett “w”: “call” som “caw-w”, “small”, “will”."
+				],
+				[
+					"London: brett “ay”",
+					"“snake”, “train” och “station” öppnas mot “snike”, “trine”."
+				]
+			]
+		],
+		"england-north": [
+			"“ask” med det korta A:et i “cat”, och “brother” med vokalen i “put”.",
+			[
+				[
+					"Kort A i “ask”",
+					"“ask” har det korta, platta A:et i “cat”, aldrig “ahsk”."
+				],
+				[
+					"“brother” som “put”",
+					"“brother” ligger nära “broother”: det finns inget separat öppet “uh”."
+				],
+				[
+					"Rena långa vokaler",
+					"I Yorkshire och Lancashire är “snow” och “go” ett stadigt “oh” och “snake” och “train” ett stadigt “eh”."
+				],
+				[
+					"Liverpool: väsande K och T",
+					"I Merseyside väser K och T i slutet av ord: “snack” som “snakh”, “thick” som “thikh”."
+				],
+				[
+					"Birmingham: “five” som “foive”",
+					"I West Midlands börjar “five” rundat, och “please” glider mot “pleyz”."
+				]
+			]
+		],
+		"irish": [
+			"Ett mjukt R på varje R, och TH som T eller D mot tänderna.",
+			[
+				[
+					"TH som T och D",
+					"“things” som “tings”, “three” som “tree”, “thick” som “tick”, “these” som “dese”."
+				],
+				[
+					"Mjukt R överallt",
+					"Varje R uttalas, jämnt och mjukt."
+				],
+				[
+					"Väsande T i slutet",
+					"Ett T i slutet av “meet” eller “at” är ett mjukt väsande, nära “sh”."
+				],
+				[
+					"Rena långa vokaler",
+					"“snow”, “go”, “snake” och “train” är stadiga, utan glidning."
+				],
+				[
+					"Ljust L överallt",
+					"L är lätt även i slutet: “call”, “small”, “will”."
+				],
+				[
+					"Dublin: “five” som “foive”",
+					"Lokalt Dublintal rundar början av “five” och ger “brother” vokalen i “put”."
+				]
+			]
+		],
+		"australasian": [
+			"Inget R efter vokaler, och ett “snake” som öppnas brett mot “snike”.",
+			[
+				[
+					"“snake” öppnas brett",
+					"“snake”, “maybe”, “train” och “station” börjar lågt och öppet: “snike”, “mybe”."
+				],
+				[
+					"“five” börjar bak",
+					"“five” går mot “foive”."
+				],
+				[
+					"Inget R efter vokal",
+					"“her” är “huh” och “store” är “staw”, som i England."
+				],
+				[
+					"T blir ett snabbt D",
+					"“meet her” kan flyta ihop till “meeder”, som i Nordamerika."
+				],
+				[
+					"Stigande slut",
+					"Påståenden slutar ofta uppåt."
+				]
+			]
+		],
+		"australian": [
+			"Kort I spänns mot “ee”: “six” lutar mot “seex”.",
+			[
+				[
+					"Spänt kort I",
+					"“six”, “thick”, “big” och “kids” är spända och höga och lutar mot “seex” och “keeds”."
+				],
+				[
+					"Långt “ah” i “ask”",
+					"“ask” är “ahsk”; “plastic” behåller oftast det korta A:et."
+				],
+				[
+					"A mot E",
+					"“snack” och “bags” lutar mot “sneck” och “begs”, men mindre än i Nya Zeeland."
+				],
+				[
+					"Framflyttat OO",
+					"“spoons”, “blue” och “scoop” börjar fram och glider."
+				]
+			]
+		],
+		"new-zealand": [
+			"Kort I faller ihop till “uh” och kort E stiger till “i”: “six red kids” som “sux rid kuds”.",
+			[
+				[
+					"“six” som “sux”",
+					"“six”, “thick”, “big” och “kids” sjunker till ett neutralt “uh”: “sux”, “thuck”, “bug”, “kuds”. Australien går åt andra hållet, mot “seex”."
+				],
+				[
+					"“red” som “rid”",
+					"“red”, “fresh”, “Stella” och “Wednesday” stiger mot “rid”, “frish”, “Stilla”, “Widnesday”."
+				],
+				[
+					"“snack” som “sneck”",
+					"“snack”, “bags” och “plastic” stiger mot “sneck”, “begs”, “plestic”."
+				]
+			]
+		],
+		"caribbean": [
+			"TH som T och D, rena vokaler och varje stavelse med full vikt.",
+			[
+				[
+					"TH som T och D",
+					"“these” som “dese”, “things” som “tings”, “three” som “tree”, “brother” som “brudda”."
+				],
+				[
+					"Rena vokaler",
+					"“snake”, “maybe” och “train” är ett stadigt “eh” eller “ie”; “snow” och “go” ett stadigt “oh”."
+				],
+				[
+					"“Bob” som “Bab”",
+					"Kort O är orundat och öppet: “Bab”, “frag”."
+				],
+				[
+					"Jämn vikt, stort tonomfång",
+					"Stavelserna kommer i jämn takt och de små orden plattas inte till, med stora svängningar i tonhöjd."
+				]
+			]
+		],
+		"south-african": [
+			"Inget R efter vokaler, ett djupt, bakre “ah” i “ask”, och kort E som höjs mot “i”.",
+			[
+				[
+					"Kort I delar sig",
+					"“with” och “will” sjunker mot “wuth” och “wull”, men intill K eller G förblir I:et skarpt: “six”, “kids”, “big”, “thick”."
+				],
+				[
+					"Djupt “ah” i “ask”",
+					"“ask” har ett långt, mycket bakre “ah”, nära “awsk”."
+				],
+				[
+					"“red” mot “rid”",
+					"“red”, “fresh” och “Stella” stiger, och “snack” och “bags” lutar mot “sneck”, “begs”."
+				],
+				[
+					"“five” plattas till",
+					"I bredare tal tappar “five” sin glidning: “fahv”."
+				],
+				[
+					"Inget R efter vokal",
+					"Som i England; ett R före en vokal kan vara slaget."
+				]
+			]
+		],
+		"l2": [
+			"Ett förstaspråks ljud och rytm, överförda till engelskan.",
+			[
+				[
+					"Lika vikt på varje stavelse",
+					"De flesta språk ger varje stavelse ungefär lika lång tid. Lyssna efter om “to”, “of”, “and” och “for” sägs fullt ut, där en infödd talare plattar till dem."
+				]
+			]
+		],
+		"romance": [
+			"Spanska, portugisiska, franska, italienska, rumänska: fem tydliga vokaler och stavelser i jämn takt.",
+			[
+				[
+					"Kort I blir “ee”",
+					"“six”, “thick”, “big” och “kids” förlängs mot “seeks”, “theek”, “beeg”, “keeds”."
+				],
+				[
+					"Ingen luftpuff",
+					"P, T och K börjar utan den lilla luftstöten: “please”, “call”, “toy” låter mjukare, nära B, D, G."
+				],
+				[
+					"Kulsprutsrytm",
+					"Stavelserna kommer i jämn takt och små ord sägs fullt ut."
+				]
+			]
+		],
+		"spanish": [
+			"En vokal före S-grupper (“eStella”), inget tonande Z och ett slaget R.",
+			[
+				[
+					"“eStella”",
+					"Ett kort “e” dyker upp före S plus konsonant: “eStella”, “espoons”, “esnow”, “esmall”, “estore”, “estation”."
+				],
+				[
+					"Inget Z",
+					"Z kommer ut som ett väsande S: “please”, “these”, “peas”, “cheese” och “bags” slutar alla på “ss”."
+				],
+				[
+					"Slaget eller rullat R",
+					"R är ett snabbt slag med tungspetsen, rullat i början av ord."
+				],
+				[
+					"V mot B",
+					"“five” lutar mot “fibe”: V och B är samma ljud på spanska."
+				],
+				[
+					"SH och CH byter plats",
+					"“she” kan komma ut som “chee”, och “cheese” som “sheese”."
+				],
+				[
+					"Slutkonsonanter bleknar",
+					"Grupper i slutet kortas: “and” som “an”, “kids” som “kis”."
+				]
+			]
+		],
+		"spanish-spain": [
+			"TH finns i Spanien, S är tjockt och slaskigt, och H skrapar.",
+			[
+				[
+					"Ett bra TH",
+					"Kastilianska har ett eget TH, så “things”, “thick” och “three” blir oftast rätt."
+				],
+				[
+					"Ett tjockt S",
+					"S bildas med tungspetsen och låter lite som “sh”."
+				],
+				[
+					"Ett skrapigt H",
+					"“her” börjar med ett strävt ljud längst bak i munnen."
+				]
+			]
+		],
+		"spanish-latam": [
+			"TH blir T eller S, och S är lätt, ibland borta i slutet av ord.",
+			[
+				[
+					"TH som T eller S",
+					"“things” som “tings” eller “sings”, “three” som “tree”, “these” som “dese”."
+				],
+				[
+					"Ett lätt S",
+					"S är tunt och rent. Talare från Karibien tappar det ofta i slutet: “peas”, “kids”, “slabs”."
+				],
+				[
+					"Ett mjukt H",
+					"“her” börjar med en lätt utandning, mjukare än i Spanien."
+				]
+			]
+		],
+		"portuguese": [
+			"Ett “ee” efter slutkonsonanter, L som blir W, och nasala vokaler.",
+			[
+				[
+					"Ett tillagt “ee”",
+					"Ett litet “ee” följer en slutkonsonant: “big” som “biggy”, “Bob” som “Bobby”, “frog” som “froggy”, “snack” som “snacky”."
+				],
+				[
+					"T och D blir CH och J",
+					"Med det “ee” efter sig blir T “ch” och D “j”: “meet” som “meechy”, “red” som “hedgy”, “plastic” som “plaschic”."
+				],
+				[
+					"Slut-L blir W",
+					"“call” som “caw”, “small” som “smaw”, “will” som “wiw”."
+				],
+				[
+					"R i början som H",
+					"Brasilianare uttalar R i början av ord som H: “red” som “hed”."
+				],
+				[
+					"Nasala vokaler",
+					"En vokal före N eller M nynnas genom näsan och själva N:et bleknar: “and”, “can”, “train”, “station”, “from”."
+				]
+			]
+		],
+		"french": [
+			"Inget H, TH som Z och S, ett skorrande R och betoningen på sista stavelsen.",
+			[
+				[
+					"TH som Z och S",
+					"“these” som “zeez”, “the” som “ze”, “things” som “sings”, “three” som “sree”, “brother” som “brozzer”."
+				],
+				[
+					"Tappat H",
+					"“her” tappar sitt H: “’er”."
+				],
+				[
+					"Skorrande R",
+					"R bildas längst bak i strupen, ett mjukt gurglande."
+				],
+				[
+					"Betoning på sista stavelsen",
+					"“StelLA”, “plasTIC”, “WednesDAY”, “staTION”: slutet av varje ord och fras är den tunga delen."
+				],
+				[
+					"Kort I blir “ee”",
+					"“six” som “seeks”, “big” som “beeg”."
+				]
+			]
+		],
+		"french-france": [
+			"Frankrike, Belgien, Schweiz. Den franska brytningen ur läroboken: TH som Z och S.",
+			[
+				[
+					"Z och S för TH",
+					"“the” som “ze” och “things” som “sings”."
+				]
+			]
+		],
+		"french-canada": [
+			"TH som D och T i stället för Z och S, med mer nordamerikanska vokaler.",
+			[
+				[
+					"D och T för TH",
+					"Talare från Québec säger “dese tings” och “tree”, där Frankrike säger “zeez sings”."
+				],
+				[
+					"T och D med väsning",
+					"T och D före “ee” får ett S eller Z: ett lätt “ts” i “plastic”."
+				],
+				[
+					"Nordamerikanska vokaler",
+					"Vokalerna i “snack”, “Bob” och “call” ligger närmare kanadensisk engelska."
+				]
+			]
+		],
+		"italian": [
+			"En vokal efter slutkonsonanter (“big-a”), dubbelkonsonanter och ett rullat R.",
+			[
+				[
+					"Ett tillagt “uh”",
+					"En liten vokal följer en slutkonsonant: “big-a”, “frog-a”, “Bob-a”, “and-a”, “red-a”."
+				],
+				[
+					"Dubbelkonsonanter",
+					"En konsonant mitt i ett ord hålls kvar: “Stel-la”."
+				],
+				[
+					"Rullat R",
+					"R rullas med tungspetsen."
+				],
+				[
+					"Tappat H",
+					"“her” som “’er”."
+				],
+				[
+					"TH som T och D",
+					"“things” som “tings”, “three” som “tree”, “these” som “dese”."
+				],
+				[
+					"En studsande melodi",
+					"Betonade vokaler dras ut, med tonhöjden som stiger och faller på var och en."
+				]
+			]
+		],
+		"romanian": [
+			"En romansk brytning som behåller sitt H: rullat R, tydliga vokaler, ingen tillagd vokal.",
+			[
+				[
+					"H stannar, och är starkt",
+					"“her” har ett tydligt, lite strävt H. Talare av franska, italienska och spanska försvagar eller tappar det."
+				],
+				[
+					"Rullat R",
+					"En fast rullning, även efter vokaler."
+				],
+				[
+					"Rena slut",
+					"Ingen vokal läggs till efter “big” eller “frog”, vilket skiljer den från italienska och portugisiska."
+				],
+				[
+					"TH som T, D, S eller Z",
+					"“things” som “tings” eller “sings”."
+				]
+			]
+		],
+		"germanic": [
+			"Tyska, nederländska, skandinaviska: en engelskliknande rytm, med tonande slut som blir hårda.",
+			[
+				[
+					"Slut blir hårda",
+					"En tonande konsonant i slutet förlorar sin ton: “bags” som “backs”, “kids” som “kits”, “frog” som “frock”, “Bob” som “Bop”, “red” som “ret”, “five” som “fife”."
+				],
+				[
+					"A mot E",
+					"“snack” och “bags” stiger mot “sneck” och “begs”."
+				],
+				[
+					"Nära infödd rytm",
+					"Betoning och tajming ligger nära engelskan, så brytningen gömmer sig i enskilda ljud."
+				]
+			]
+		],
+		"german": [
+			"W som V, TH som S och Z, och hårda slut.",
+			[
+				[
+					"W blir V",
+					"“we will” som “ve vill”, “with” som “vith”, “Wednesday” som “Vednesday”."
+				],
+				[
+					"TH som S och Z",
+					"“things” som “sings”, “these” som “zeez”, “three” som “sree”."
+				],
+				[
+					"S mot Z och SH",
+					"S före en vokal surrar: “six” som “zix”, “also” som “alzo”. En del säger “Shtella” och “shpoons”."
+				],
+				[
+					"Skorrande R",
+					"R bildas längst bak i strupen och bleknar efter en vokal: “her” som “heah”."
+				]
+			]
+		],
+		"dutch": [
+			"Mjukare än tyskan: TH som T och D, ett slaskigt S och ett W halvvägs till V.",
+			[
+				[
+					"TH som T och D",
+					"“these things” som “dese tings”, “three” som “tree”. Tyskar säger S och Z här."
+				],
+				[
+					"Ett slaskigt S",
+					"S bildas längre bak och låter lite som “sh”."
+				],
+				[
+					"W halvvägs till V",
+					"W bildas med läpp och tänder, mjukare än tyskans V."
+				],
+				[
+					"Slut blir hårda",
+					"“bags” som “backs”, “kids” som “kits”, “five” som “fife”."
+				]
+			]
+		],
+		"dutch-netherlands": [
+			"Ett tjockt, amerikanskt klingande R i slutet av ord, och glidande långa vokaler.",
+			[
+				[
+					"Hopdraget R i slutet",
+					"“her”, “store” och “brother” slutar på ett tjockt, amerikanskt klingande R."
+				],
+				[
+					"Glidande långa vokaler",
+					"“snow”, “go” och “maybe” glider tydligt."
+				],
+				[
+					"Det slaskigaste S:et",
+					"Det “sh”-liknande S:et är starkast i Nederländerna."
+				]
+			]
+		],
+		"dutch-belgium": [
+			"Ett slaget R med tungspetsen, renare vokaler och ett renare S.",
+			[
+				[
+					"Slaget R",
+					"R är ett slag eller en kort rullning med tungspetsen."
+				],
+				[
+					"Stadigare långa vokaler",
+					"“snow”, “go” och “maybe” hålls med lite glidning."
+				],
+				[
+					"Ett mjukare uttal",
+					"Mildare överlag, med ett renare S än i Nederländerna."
+				]
+			]
+		],
+		"scandinavian": [
+			"Svenska, norska, danska: en sjungande tonhöjd, inget Z och CH som SH.",
+			[
+				[
+					"Sjungande tonhöjd",
+					"Tonhöjden studsar upp och ner över varje betonat ord, mest i svenska och norska."
+				],
+				[
+					"Inget Z",
+					"“please”, “these”, “peas” och “cheese” slutar på ett väsande S."
+				],
+				[
+					"CH som SH",
+					"“cheese” lutar mot “sheese”."
+				],
+				[
+					"W mot V",
+					"“we”, “will” och “Wednesday” kan börja med ett V."
+				],
+				[
+					"TH som T och D",
+					"“things” som “tings”, “these” som “dese”."
+				]
+			]
+		],
+		"slavic": [
+			"Ryska, polska och deras grannar: ett rullat R, W som V och hårda slut.",
+			[
+				[
+					"W blir V",
+					"“we will” som “ve vill”, “with” som “vit”."
+				],
+				[
+					"Rullat R",
+					"R är slaget eller rullat och uttalas efter vokaler."
+				],
+				[
+					"Kort I blir “ee”",
+					"“six” som “seeks”, “big” som “beeg”; och “snack” stiger till “snek”."
+				],
+				[
+					"Slut blir hårda",
+					"“bags” som “backs”, “frog” som “frock”, “Bob” som “Bop”."
+				]
+			]
+		],
+		"russian": [
+			"H som ett strävt “kh”, mjukade konsonanter före “ee” och ett tungt, mörkt L.",
+			[
+				[
+					"H som “kh”",
+					"“her” börjar med ett strävt ljud längst bak i munnen: “kher”."
+				],
+				[
+					"Ett “y” smyger in",
+					"Konsonanter mjukas upp före “ee”: “need” som “nyeed”, “meet” som “myeet”, “peas” som “pyeez”."
+				],
+				[
+					"Tungt, mörkt L",
+					"L är tjockt och mörkt överallt: “please”, “blue”, “plastic”."
+				],
+				[
+					"NG slutar på K",
+					"“things” som “sinks”, “bring” som “brink”."
+				],
+				[
+					"TH som S och Z, eller T och D",
+					"“things” som “sings”, “these” som “zeez”."
+				],
+				[
+					"Tung, fallande melodi",
+					"Starka betoningar, med tonhöjden som faller brant efter varje."
+				]
+			]
+		],
+		"ukrainian": [
+			"Nära ryskan, men med ett riktigt, luftigt H och en mjukare klang överlag.",
+			[
+				[
+					"Ett riktigt H",
+					"“her” har ett mjukt, tonande H, inte ryskans “kh”."
+				],
+				[
+					"V mot W i slutet",
+					"Ett V i slutet mjukas mot W: “five” som “fi-w”."
+				],
+				[
+					"Fylligare obetonade vokaler",
+					"Obetonade vokaler behåller sin färg i stället för att suddas ut."
+				]
+			]
+		],
+		"polish": [
+			"Betoning på näst sista stavelsen, ett ljust L och ett NG som slutar på K eller G.",
+			[
+				[
+					"NG slutar på K eller G",
+					"“bring” som “brink”, “things” som “tinks”."
+				],
+				[
+					"Ljust L",
+					"L är lätt, utan ryskans tunga mörker."
+				],
+				[
+					"TH som T, D eller F",
+					"“things” som “tings” eller “fings”, “these” som “dese”."
+				],
+				[
+					"Ett dovt kort I",
+					"Efter en hård konsonant blir kort I dovt och centralt: “six”, “with”."
+				],
+				[
+					"Fast betoning på näst sista",
+					"Betoningen ligger på näst sista stavelsen, vilket ger en jämn takt."
+				]
+			]
+		],
+		"czech-slovak": [
+			"Betoning alltid på första stavelsen, och ett riktigt H.",
+			[
+				[
+					"Betoning på första stavelsen",
+					"Varje ord betonas på första stavelsen, med tydligt olika långa och korta vokaler."
+				],
+				[
+					"Ett riktigt H",
+					"“her” har ett tonande H, inte “kh”."
+				],
+				[
+					"Slut blir hårda",
+					"“bags” som “backs”, “kids” som “kits”."
+				]
+			]
+		],
+		"bulgarian": [
+			"Lättare än ryskan, med en stark “uh”-vokal och suddiga obetonade vokaler.",
+			[
+				[
+					"Ett starkt “uh”",
+					"Den neutrala vokalen är fyllig och mörk, och obetonade vokaler suddas ut mot den."
+				],
+				[
+					"Slut blir hårda",
+					"“bags” som “backs”, “frog” som “frock”."
+				],
+				[
+					"Lite uppmjukning",
+					"Konsonanter förblir hårda före “ee”: inget “nyeed”."
+				]
+			]
+		],
+		"macedonian": [
+			"Tydliga, oreducerade vokaler, med betoningen dragen mot början av ordet.",
+			[
+				[
+					"Betoningen dras framåt",
+					"I längre ord kommer betoningen tidigt, på tredje stavelsen från slutet."
+				],
+				[
+					"Tydliga vokaler",
+					"Fem rena vokaler, var och en uttalad fullt, utan suddighet."
+				],
+				[
+					"Slut blir hårda",
+					"“bags” som “backs”, “kids” som “kits”."
+				]
+			]
+		],
+		"serbo-croatian": [
+			"Den slaviska brytning vars slut förblir tonande, med melodisk tonhöjd.",
+			[
+				[
+					"Slut förblir tonande",
+					"“bags”, “kids” och “frog” behåller sina tonande slut. Talare av ryska, polska och bulgariska gör dem hårda."
+				],
+				[
+					"Melodisk tonhöjd",
+					"Tonhöjden stiger eller faller på varje betonad stavelse."
+				],
+				[
+					"Fem tydliga vokaler",
+					"Ingen suddighet i obetonade vokaler."
+				]
+			]
+		],
+		"middle-eastern": [
+			"Arabiska, persiska, turkiska, hebreiska: ett rullat eller skorrande R och vokaler som bryter upp konsonantgrupper.",
+			[
+				[
+					"Grupper bryts upp",
+					"En vokal smyger in före eller i en grupp konsonanter: “Stella”, “spoons”, “plastic”, “three”."
+				],
+				[
+					"Ett starkt R",
+					"R är slaget, rullat eller bildat i strupen, och uttalas överallt."
+				]
+			]
+		],
+		"arabic": [
+			"P som B, V som F, ett rullat R, och korta I och E som byter plats.",
+			[
+				[
+					"P blir B",
+					"“please” som “blease”, “peas” som “beas”, “plastic” som “blastic”, “scoop” som “scoob”."
+				],
+				[
+					"V blir F",
+					"“five” som “fife”."
+				],
+				[
+					"I och E byter plats",
+					"“six” mot “sex”, “big” mot “beg”, “red” mot “rid”."
+				],
+				[
+					"En vokal i grupperna",
+					"“spoons” som “sipoons”, “plastic” som “bilastic”, “three” som “thiree”."
+				],
+				[
+					"Rullat R, alltid uttalat",
+					"Ett fast slag eller rullning, även efter vokaler."
+				],
+				[
+					"Ett hårt G efter NG",
+					"“things” som “thing-gz”, “bring” som “bring-g”."
+				]
+			]
+		],
+		"arabic-gulf": [
+			"TH behålls intakt, och det starkaste P som B.",
+			[
+				[
+					"Ett bra TH",
+					"Gulfdialekterna har TH, så “these”, “things” och “three” blir oftast rätt."
+				],
+				[
+					"Starkt P som B",
+					"“blease”, “blastic”, “sboons”."
+				],
+				[
+					"En tung, avvägd takt",
+					"Djupa, emfatiska konsonanter och ett avmätt tempo."
+				]
+			]
+		],
+		"arabic-levant": [
+			"En lättare, mer melodisk brytning. Stadsbor gör TH till S och Z.",
+			[
+				[
+					"TH som S och Z",
+					"I Beirut, Damaskus och Amman är “things” “sings” och “these” “zeez”. Irakier behåller oftast TH."
+				],
+				[
+					"P är mindre av ett problem",
+					"Irakisk arabiska har P, så “please” och “peas” blir ofta rätt."
+				],
+				[
+					"Lättare melodi",
+					"Mjukare konsonanter och en mer musikalisk linje än i Gulfen."
+				]
+			]
+		],
+		"arabic-north-africa": [
+			"Egyptier säger S och Z för TH; marockaner kortar sina vokaler och klarar grupper lätt.",
+			[
+				[
+					"Egypten: TH som S och Z",
+					"“things” som “sings”, “these” som “zeez”, “three” som “sree”."
+				],
+				[
+					"Marocko: rena grupper",
+					"Marockansk arabiska är full av konsonantgrupper, så “spoons” och “plastic” får ingen extra vokal och korta vokaler kortas."
+				],
+				[
+					"Marocko: ibland ett franskt R",
+					"Fransk skolgång kan ge ett skorrande R och betoning på sista stavelsen."
+				]
+			]
+		],
+		"persian": [
+			"En vokal före S-grupper som på spanska, W som V, och bra P och V, till skillnad från arabiskan.",
+			[
+				[
+					"“eStella”, “pelastic”",
+					"Ett “e” före S-grupper (“espoons”, “estore”) och i de andra: “pelastic”, “bolu”, “teree”, “terain”."
+				],
+				[
+					"W blir V",
+					"“we will” som “ve vill”, “Wednesday” som “Vednesday”."
+				],
+				[
+					"P och V går bra",
+					"“please” och “five” blir rätt. En arabisktalande säger “blease” och “fife”."
+				],
+				[
+					"Ett rundat “aw”",
+					"“call”, “small” och “also”, och ofta “Bob” och “frog”, får en djup, rundad vokal."
+				],
+				[
+					"TH som T och D",
+					"“things” som “tings”, “these” som “dese”."
+				],
+				[
+					"Betoning på sista stavelsen",
+					"En mjuk linje som stiger mot slutet av varje fras."
+				]
+			]
+		],
+		"turkish": [
+			"En vokal inskjuten i varje grupp (“sipoons”), W som V och hårda slut.",
+			[
+				[
+					"En vokal i gruppen",
+					"“spoons” som “sipoons”, “snow” som “sinow”, “Stella” som “Sitella”, “plastic” som “pilastic”, “train” som “tiren”. Spanska och persiska sätter vokalen före i stället."
+				],
+				[
+					"W blir V",
+					"“we will” som “ve vill”."
+				],
+				[
+					"Slut blir hårda",
+					"“Bob” som “Bop”, “bags” som “backs”, “red” som “ret”."
+				],
+				[
+					"Ett viskat R i slutet",
+					"R är slaget, och i slutet av ord blir det ett luftigt väsande."
+				],
+				[
+					"Platt och jämn",
+					"Jämn tonhöjd med en lätt betoning på sista stavelsen."
+				]
+			]
+		],
+		"hebrew": [
+			"Ett skorrande R som på franska, fem enkla vokaler och ett rakt, fallande tal.",
+			[
+				[
+					"Skorrande R",
+					"R bildas längst bak i strupen och uttalas även efter vokaler."
+				],
+				[
+					"Fem enkla vokaler",
+					"“six” som “seeks”, “snack” som “snek”."
+				],
+				[
+					"Svagt H",
+					"“her” har ett svagt H eller inget alls."
+				],
+				[
+					"TH som T och D, eller S och Z",
+					"“these things” som “dese tings” eller “zeez sings”."
+				],
+				[
+					"Rakt och fallande",
+					"Betoning sent i ordet och en platt linje som faller i slutet."
+				]
+			]
+		],
+		"kurdish": [
+			"Nära persiskan, men med ett eget W.",
+			[
+				[
+					"Ett bra W",
+					"“we will” behåller sitt W. Talare av persiska och turkiska säger V."
+				],
+				[
+					"Rullat R",
+					"En fast rullning."
+				],
+				[
+					"En vokal i grupper",
+					"“spoons” och “plastic” får en extra vokal."
+				]
+			]
+		],
+		"south-asian": [
+			"Indien, Pakistan, Bangladesh, Nepal: T och D med tungan bakåtböjd, och V och W som ett ljud.",
+			[
+				[
+					"Bakåtböjda T och D",
+					"T och D bildas med tungspetsen böjd bakåt mot gommen, vilket ger ett ihåligt, hårt ljud. Det är kännetecknet."
+				],
+				[
+					"V och W är ett ljud",
+					"“five”, “we”, “will” och “Wednesday” delar ett ljud halvvägs mellan V och W."
+				],
+				[
+					"TH mot tänderna",
+					"“things” och “three” börjar med ett aspirerat T mot tänderna; “these” och “brother” med ett D."
+				],
+				[
+					"Långa, rena vokaler",
+					"“snake”, “maybe” och “train” är ett stadigt “eh”; “snow”, “go” och “also” ett stadigt “oh”."
+				],
+				[
+					"Slaget R, alltid uttalat",
+					"R är ett lätt slag och uttalas efter vokaler."
+				],
+				[
+					"Stigande sjungande",
+					"Jämna stavelser med en tonhöjd som stiger på det betonade ordet."
+				]
+			]
+		],
+		"hindi-urdu": [
+			"Den sydasiatiska grundklangen, ofta med en vokal före S-grupper.",
+			[
+				[
+					"“iStella”",
+					"Ett kort “i” före S plus konsonant: “ispoons”, “ismall”, “istore”, “istation”."
+				],
+				[
+					"Z mot J",
+					"Vissa hinditalare säger “pleaj” och “cheej”. Urdutalare behåller Z."
+				],
+				[
+					"A mot E",
+					"“snack” och “bags” stiger mot “snek” och “begs”."
+				]
+			]
+		],
+		"bengali": [
+			"S mot SH, F och V som aspirerade P och B, och rundare vokaler.",
+			[
+				[
+					"S blir SH",
+					"“six” som “shix”, “Stella” som “Shtella”, “small” som “shmall”, “also” som “olsho”."
+				],
+				[
+					"F och V som PH och BH",
+					"“five” som “phibe”, “fresh” som “phresh”, “frog” som “phrog”."
+				],
+				[
+					"Z blir J",
+					"“please” som “pleej”, “cheese” som “cheej”, “these” som “deej”."
+				],
+				[
+					"Rundare vokaler",
+					"Kort A rundas mot “aw”, och långa och korta vokaler låter lika: “six” och “seeks”."
+				],
+				[
+					"Mjukare T och D",
+					"Mindre bakåtböjda än på hindi."
+				]
+			]
+		],
+		"nepali": [
+			"SH plattas till S, F och V blir PH och B, och melodin är jämn.",
+			[
+				[
+					"SH blir S",
+					"“she” som “see”, “fresh” som “fres”, “station” som “stesan”."
+				],
+				[
+					"F och V som PH och B",
+					"“five” som “phibe”."
+				],
+				[
+					"Z blir J",
+					"“please” som “pleej”."
+				],
+				[
+					"Jämn melodi",
+					"Jämn och platt, med mindre stigning än på hindi."
+				]
+			]
+		],
+		"punjabi": [
+			"En studsande tonhöjd från ett tonspråk, och “sa-” före S-grupper.",
+			[
+				[
+					"Studsande tonhöjd",
+					"Punjabi är ett tonspråk: tonhöjden dyker och klättrar skarpt på betonade stavelser."
+				],
+				[
+					"“sa-poons”",
+					"Den extra vokalen kommer efter S: “sapoons”, “satore”. Hinditalare sätter den före: “ispoons”."
+				],
+				[
+					"Tunga konsonanter",
+					"Starkt bakåtböjda T och D, och konsonanter som hålls länge."
+				]
+			]
+		],
+		"gujarati": [
+			"En luftig röst, Z mot J och F som ett aspirerat P.",
+			[
+				[
+					"Z blir J",
+					"“please” som “pleej”, “cheese” som “cheej”."
+				],
+				[
+					"F som PH",
+					"“five” som “phive”, “fresh” som “phresh”."
+				],
+				[
+					"Luftig röst",
+					"En mjuk, mumlande klang på många vokaler."
+				]
+			]
+		],
+		"dravidian": [
+			"Tamil, telugu, malayalam, kannada: även L och N böjs bakåt, och tempot är snabbt och jämnt.",
+			[
+				[
+					"Bakåtböjda L och N",
+					"Även L och N bildas med bakåtböjd tunga."
+				],
+				[
+					"Ett tillagt “u”",
+					"Ett kort “u” följer en slutkonsonant: “and-u”, “big-u”, “Bob-u”."
+				],
+				[
+					"Ett “y” eller “w” glider in",
+					"Ett ord som börjar på vokal kan få ett glidljud: “ask” och “and” med ett svagt “y”, “also” med ett svagt “w”."
+				],
+				[
+					"Snabbt och jämnt",
+					"Snabba, staccato stavelser av samma längd."
+				]
+			]
+		],
+		"pashto": [
+			"Afghanistan och nordvästra Pakistan: F som P, med bakåtböjda T och D.",
+			[
+				[
+					"F blir P",
+					"“five” som “pive”, “fresh” som “presh”, “frog” som “prog”."
+				],
+				[
+					"Bakåtböjda T och D",
+					"T och D bildas med tungspetsen böjd bakåt, som på hindi."
+				],
+				[
+					"TH som T och D",
+					"“things” som “tings”."
+				]
+			]
+		],
+		"east-asian": [
+			"Kinesiska, japanska, koreanska: stavelser som levereras en i taget. L och R skiljer de tre åt.",
+			[
+				[
+					"Stavelse för stavelse",
+					"Varje stavelse är ungefär lika lång och har sin egen tonhöjd, och orden flyter inte ihop."
+				],
+				[
+					"L och R",
+					"Varje språk hanterar L och R på sitt sätt, så “Stella”, “red”, “bring” och “call” är orden att jämföra."
+				],
+				[
+					"Svaga slut",
+					"Konsonanter i slutet av ord tappas, klipps eller får en vokal."
+				]
+			]
+		],
+		"chinese": [
+			"Tonala, hackiga stavelser, med tappade slut och TH som S.",
+			[
+				[
+					"Slut faller bort",
+					"Slutkonsonanter försvinner eller försvagas: “big” som “bi”, “frog” som “fro”, “need” som “nee”, “and” som “an”."
+				],
+				[
+					"TH som S och Z",
+					"“things” som “sings”, “thick” som “sick”, “three” som “sree”, “these” som “zeez”."
+				],
+				[
+					"Slut-L blir “o”",
+					"“call” som “caw”, “small” som “smaw”, “will” som “wiw”."
+				],
+				[
+					"En ton på varje stavelse",
+					"Varje stavelse bär sin egen tonhöjd, vilket ger en hackig, trappstegsformad linje."
+				]
+			]
+		],
+		"mandarin": [
+			"Tappade slut, TH som S, V som W, och i norr ett starkt bakåtböjt R.",
+			[
+				[
+					"V blir W",
+					"“five” slutar på W eller på ingenting: “fi-w”."
+				],
+				[
+					"Ett bakåtböjt R efter vokaler",
+					"Talare från norr har sitt eget R, så “her”, “store” och “brother” är starkt bakåtböjda."
+				],
+				[
+					"N och NG byter plats",
+					"“things” som “thins”, “bring” som “brin”."
+				],
+				[
+					"N och L byter plats",
+					"Talare från söder och mitten säger “need” som “leed” och “snow” som “slow”."
+				],
+				[
+					"A mot E",
+					"“snack” som “snek”, “bags” som “begs”."
+				]
+			]
+		],
+		"mandarin-mainland": [
+			"Ett bakåtböjt R och tydliga SH, CH och S.",
+			[
+				[
+					"Bakåtböjt R",
+					"“her”, “store” och “brother” slutar på ett tungt R, mest i Peking och norr."
+				],
+				[
+					"SH och S hålls isär",
+					"“she” och “fresh” har ett tydligt SH; “six” och “snow” ett tydligt S."
+				]
+			]
+		],
+		"mandarin-taiwan": [
+			"Inget bakåtböjt R, SH plattat till S, och en lättare, mjukare linje.",
+			[
+				[
+					"Inget R efter vokaler",
+					"“her”, “store” och “brother” slutar utan R."
+				],
+				[
+					"SH blir S",
+					"“she” som “see”, “fresh” som “fres”, “station” som “stasion”."
+				],
+				[
+					"F mot HW",
+					"Den som talar taiwanesisk hokkien hemma kan säga “five” som “hwive”."
+				],
+				[
+					"En mjukare melodi",
+					"Lättare och mildare än i norra fastlandet."
+				]
+			]
+		],
+		"cantonese": [
+			"Kort avklippta slut, R som L eller W, N som L och brittiskt präglade vokaler.",
+			[
+				[
+					"Avklippta slut",
+					"Ett P, T eller K i slutet klipps av utan att släppas: “thick”, “snack”, “big”, “meet” och “red” tvärstannar."
+				],
+				[
+					"R blir L eller W",
+					"“red” som “wed”, “bring” som “bling”, “fresh” som “flesh”, “frog” som “fog”, “train” som “chain”."
+				],
+				[
+					"N blir L",
+					"“need” som “leed”, “snow” som “slow”, “snake” som “slake”."
+				],
+				[
+					"TH som F och D",
+					"“things” som “fings”, “three” som “free”, “thick” som “fick”."
+				],
+				[
+					"Z som S, SH som S",
+					"“please” och “cheese” slutar på S; “she” som “see”."
+				],
+				[
+					"Inget R efter vokaler",
+					"Hongkongengelska följer brittisk engelska: “her” och “store” har inget R, och “ask” är “ahsk”."
+				]
+			]
+		],
+		"japanese": [
+			"L och R sammansmälta till ett slag, en vokal efter varje konsonant och en platt, jämn linje.",
+			[
+				[
+					"L och R är ett slag",
+					"“Stella” som “Sutera”, “please” som “purizu”, “blue” som “buru”, “call” som “koru”."
+				],
+				[
+					"En vokal efter varje konsonant",
+					"“snack” som “su-na-kku”, “big” som “bi-ggu”, “frog” som “fu-ro-ggu”, “and” som “an-do”."
+				],
+				[
+					"TH som S och Z",
+					"“things” som “sings”, “thick” som “sick”, “these” som “zeez”, “brother” som “buraza”."
+				],
+				[
+					"V blir B, F blåses",
+					"“five” som “faibu”, med ett mjukt F som blåses mellan båda läpparna."
+				],
+				[
+					"“si” blir “shi”",
+					"“six” som “shikkusu”."
+				],
+				[
+					"Platt och jämnt",
+					"Lika slag med små tonsteg och nästan ingen betoning."
+				]
+			]
+		],
+		"korean": [
+			"F som P, V som B, Z som J, och B som hårdnar till P i början av ord.",
+			[
+				[
+					"F blir P, V blir B",
+					"“five” som “pibe”, “fresh” som “presh”, “frog” som “prog”, “for” som “por”."
+				],
+				[
+					"Z blir J",
+					"“please” som “pleej”, “cheese” som “cheej”, “these” som “deej”."
+				],
+				[
+					"B hårdnar till P",
+					"B, D och G i början av ord förlorar sin ton: “Bob” mot “Pop”, “big” mot “pig”, “bags” mot “pags”."
+				],
+				[
+					"Ett tillagt “uh”",
+					"Ett kort “uh” följer vissa slut: “cheese-uh”, “snake-uh”, “fresh-ee”."
+				],
+				[
+					"Ett tydligt slut-L",
+					"L i slutet är starkt och ljust: “call”, “small”, “will”. Mellan vokaler smälter L och R ihop till ett slag."
+				],
+				[
+					"Platt, med lång sista stavelse",
+					"Jämna stavelser och en utdragen stigning eller fall i slutet av varje fras."
+				]
+			]
+		],
+		"mongolian": [
+			"Ett rullat R, ett luftigt, väsande L och betoning på första stavelsen.",
+			[
+				[
+					"Ett väsande L",
+					"L bildas med luft som strömmar förbi tungan, nära “hl” eller “shl”."
+				],
+				[
+					"Rullat R",
+					"En fast rullning, uttalad efter vokaler."
+				],
+				[
+					"Betoning på första stavelsen",
+					"Betoning på första stavelsen, med senare vokaler kortklippta."
+				]
+			]
+		],
+		"southeast-asian": [
+			"Vietnamesiska, thai, filippinska, indonesiska: ordslut försvinner och varje stavelse är kort.",
+			[
+				[
+					"Saknade slut",
+					"Slutkonsonanter, och framför allt slutgrupper, tappas eller kortas: “six” som “sik”, “kids” som “kit”, “things” som “ting”."
+				],
+				[
+					"TH som T och D",
+					"“things” som “tings”, “these” som “dese”, “three” som “tree”."
+				],
+				[
+					"Korta, separata stavelser",
+					"Varje stavelse är kort och står för sig själv."
+				]
+			]
+		],
+		"vietnamese": [
+			"Ordsluten försvinner, slut-L blir N, och varje stavelse har sin egen ton.",
+			[
+				[
+					"Ordslut försvinner",
+					"“six” som “sik”, “five” som “fi”, “please” som “plea”, “kids” som “kit”, “snake” som “sney”."
+				],
+				[
+					"Slut-L blir N",
+					"“call” som “cawn”, “small” som “smawn”, “will” som “win”."
+				],
+				[
+					"P i början mot B",
+					"Vietnamesiskan har inget P i början av ord: “please” som “blease”, “peas” som “bea”."
+				],
+				[
+					"TR som CH",
+					"“train” som “chain”, “three” som “chee”."
+				],
+				[
+					"En ton på varje stavelse",
+					"Korta, avhuggna stavelser, var och en med egen tonhöjd, och ingen bindning mellan orden."
+				]
+			]
+		],
+		"thai": [
+			"R som L, slut reducerade till P, T, K eller N, “sa-” före S-grupper och betoning på sista stavelsen.",
+			[
+				[
+					"R blir L, eller faller bort",
+					"“red” som “led”, “bring” som “bing”, “fresh” som “fet”, “three” som “tee”, “frog” som “fog”, “blue” som “boo”."
+				],
+				[
+					"Reducerade slut",
+					"Bara ett fåtal ljud kan avsluta ett thailändskt ord: “call” som “cawn”, “fresh” som “fret”, “cheese” som “cheet”, “bags” som “bak”."
+				],
+				[
+					"“sa-poon”",
+					"En vokal efter S: “sa-poon”, “sa-now”, “sa-tella”, “sa-nack”, “sa-mall”."
+				],
+				[
+					"SH blir CH",
+					"“she” som “chee”, “station” som “stay-chan”."
+				],
+				[
+					"Betoning på sista stavelsen",
+					"Sista stavelsen i varje ord är lång och bär en stigning eller ett fall: “Stel-LA”, “plas-TIC”."
+				]
+			]
+		],
+		"filipino": [
+			"Amerikanskt R, men slaget; F som P, V som B och öppna “ah”-vokaler.",
+			[
+				[
+					"F som P, V som B",
+					"“five” som “pibe”, “fresh” som “presh”, “frog” som “prog”. Yngre talare undviker det ofta."
+				],
+				[
+					"Slaget R, alltid uttalat",
+					"R uttalas överallt som i amerikansk engelska, men med ett slag eller en kort rullning."
+				],
+				[
+					"Öppet “ah”",
+					"“snack”, “bags”, “plastic” och “ask” har ett brett “ah”: “snahk”, “bahgs”."
+				],
+				[
+					"TH som T och D",
+					"“things” som “tings”, “these” som “dese”, “brother” som “brader”."
+				],
+				[
+					"Z blir S",
+					"“please” som “pleass”, “cheese” som “chiss”."
+				],
+				[
+					"Krispigt och jämnt",
+					"Rena, jämnt tajmade stavelser utan luftpuff på P, T och K."
+				]
+			]
+		],
+		"indonesian-malay": [
+			"Slutklusiler som klipps av i strupen, F och V mot P, och ett rullat R.",
+			[
+				[
+					"Slut som klipps i strupen",
+					"Ett P, T, K, B, D eller G i slutet blir ett stopp i strupen: “big”, “snack”, “frog”, “Bob”, “red”."
+				],
+				[
+					"F och V mot P",
+					"“five” som “pife” eller “faif”."
+				],
+				[
+					"Rullat R",
+					"Indonesier rullar varje R. Malaysier följer ofta brittisk engelska och tappar det efter vokaler."
+				],
+				[
+					"SH som S, Z som S eller J",
+					"“she” som “see”, “please” som “pleass”."
+				],
+				[
+					"Jämnt, med lång sista stavelse",
+					"Platt betoning och en utdragen sista stavelse."
+				]
+			]
+		],
+		"african": [
+			"Väst- och Östafrika: få, rena vokaler, TH som T och D, och varje stavelse med full vikt.",
+			[
+				[
+					"Få, rena vokaler",
+					"“her” som “heh” eller “ha”, “brother” som “broda”, “snake” med ett stadigt “eh”, “snow” med ett stadigt “oh”."
+				],
+				[
+					"TH som T och D",
+					"“things” som “tings”, “these” som “dese”, “three” som “tree”."
+				],
+				[
+					"Full vikt hela vägen",
+					"Ingen stavelse plattas till, och tonhöjden rör sig i steg som i ett tonspråk."
+				]
+			]
+		],
+		"west-african": [
+			"Nigeria, Ghana, Sierra Leone: inget R efter vokaler, öppna “ah”-vokaler och en trappstegsformad, tonal tonhöjd.",
+			[
+				[
+					"Inget R efter vokal",
+					"“store” som “sto”, “for” som “fo”, “brother” som “broda”."
+				],
+				[
+					"Öppet “ah”",
+					"“snack”, “bags”, “ask” och “plastic” har alla ett brett “ah”, och “six” låter som “seeks”."
+				],
+				[
+					"Kortade slutgrupper",
+					"“kids” som “kid”, “things” som “ting”, “slabs” som “slab”."
+				],
+				[
+					"Trappstegsformad, tonal tonhöjd",
+					"Höga och låga toner växlar från stavelse till stavelse."
+				]
+			]
+		],
+		"ethiopian-eritrean": [
+			"Amhariska och tigrinja: ett rullat R, en vokal inskjuten i grupper och dubbelkonsonanter.",
+			[
+				[
+					"Rullat R, alltid uttalat",
+					"En tydlig rullning, även efter vokaler. Talare från Väst- och Östafrika tappar oftast det R:et."
+				],
+				[
+					"En vokal i grupper",
+					"“spoons” som “sipoons” eller “ispoons”, “plastic” som “pilastic”, “three” som “tiree”."
+				],
+				[
+					"TH som S och Z, eller T och D",
+					"“these” som “zeez”, “things” som “sings”."
+				],
+				[
+					"Skarpa, smällande konsonanter",
+					"P, T och K kan komma ut med en hård smäll, och konsonanter mitt i ord hålls länge."
+				]
+			]
+		],
+		"east-african": [
+			"Kenya, Uganda, Tanzania: fem rena vokaler, L och R som byter plats, och ett lugnt, jämnt tempo.",
+			[
+				[
+					"Fem rena vokaler",
+					"“her” som “ha”, “brother” som “bratha”, “six” som “seeks”, “call” som “col”."
+				],
+				[
+					"L och R byter plats",
+					"Talare av kikuyu och andra bantuspråk kan säga “red” som “led”, “please” som “prease”, “frog” som “flog”."
+				],
+				[
+					"En tillagd vokal",
+					"En liten vokal efter en slutkonsonant: “big-i”, “and-i”."
+				],
+				[
+					"SH och S byter plats",
+					"“she” som “see”, “fresh” som “fres”, eller “cheese” som “sheese”."
+				],
+				[
+					"Lugnt och jämnt",
+					"Ett avmätt tempo med betoningen på näst sista stavelsen."
+				]
+			]
+		]
+	},
+	"tips": {
+		"australian|new-zealand": "Lyssna på “six” och “kids”. Ett spänt “seex” är australiskt; “sux” och “kuds” är nyzeeländska. Sedan “red”: “rid” är Nya Zeeland.",
+		"american|canadian": "Gå till A:et. Kanadensiska “plastic” och “ask” öppnas mot “ah”, och “bags” stiger till “baygs”. Det här stycket har inget “about”, så du har bara vokalerna.",
+		"north-american|irish": "Båda uttalar varje R. Irländska “things” och “three” börjar med ett T mot tänderna, och “snow” och “snake” glider inte.",
+		"north-american|scottish": "Båda uttalar varje R, men det skotska R:et är slaget eller rullat, och “snow” och “go” är ett kort “oh”.",
+		"english-england|australian": "Ingen av dem har R efter vokaler. Australiskt “snake” öppnas till “snike” och “five” till “foive”, och påståenden stiger i slutet.",
+		"scottish|irish": "Skotskt R är slaget och hårt, och vokalerna är kortklippta. Irländskt R är mjukt, och TH blir T: “tings”, “tree”.",
+		"scottish|northern-irish": "Nordirländska påståenden stiger i slutet och R:et är bakåtböjt, inte slaget. “snake” bryts till “snee-uk”.",
+		"irish|northern-irish": "Nordirländskan stiger i slutet av påståenden och behåller ett riktigt TH. I republiken blir TH T och D.",
+		"england-south|england-north": "Två ord avgör. “ask”: långt “ahsk” är Södern, kort, platt “ask” Norden. “brother”: öppet “uh” är Södern, vokalen i “put” Norden.",
+		"english-england|south-african": "Sydafrikanska “with” och “will” sjunker mot “wuth” och “wull”, “red” stiger mot “rid”, och “ask” har ett mycket djupt “ah”.",
+		"us-south|us-midwest": "“five” är testet: “fahv” är Södern. Ett höjt “snee-ack” för “snack” pekar mot Stora sjöarna.",
+		"us-new-england|us-new-york": "Båda kan tappa R. New York höjer “call” och “small” till ett trångt “caw-ul”; Boston öppnar “Bob” mot “Bawb” och håller “call” lägre.",
+		"us-west|us-midwest": "Lyssna efter ett höjt A i “snack” och “ask” (Stora sjöarna) eller ett långt, stadigt “oh” i “snow” (norra Mellanvästern). Finns ingetdera, tänk Västern.",
+		"spanish|portuguese": "Spanskan lägger till en vokal före: “eStella”, “espoons”. Portugisiskan lägger till en i slutet: “biggy”, “froggy”, och gör slut-L till W: “caw” för “call”.",
+		"spanish|italian": "Spanskan lägger till en vokal före S-grupper (“eStella”) och har inget Z. Italienskan lägger till en efter slutkonsonanter (“big-a”) och tappar H.",
+		"spanish|french": "R:et avgör: slaget med tungspetsen är spanska, gurglat i strupen är franska. Franskan tappar också H och säger “ze” för “the”.",
+		"french|italian": "Båda tappar H. Franskt R sitter i strupen och TH blir Z och S; italienskt R är rullat, TH blir T och D, och en vokal hänger efter “big” och “frog”.",
+		"italian|portuguese": "Båda lägger till en vokal i slutet. Portugisiskan gör “meet” till “meechy” och “call” till “caw”, och nynnar sina vokaler genom näsan.",
+		"italian|romanian": "Rumänskan behåller ett starkt H i “her” och lägger inte till någon vokal efter “big” eller “frog”.",
+		"spanish|romanian": "Inget “eStella” på rumänska, och Z går bra: “please” och “cheese” surrar i slutet.",
+		"german|dutch": "TH: tyskan säger S och Z (“sings”, “zeez”), nederländskan T och D (“tings”, “dese”). W: ett hårt V på tyska, mjukare på nederländska. Nederländskt S är slaskigt.",
+		"german|scandinavian": "Skandinavisk tonhöjd studsar upp och ner och “cheese” lutar mot “sheese”. Tyskan är plattare, med “ve vill” och ett skorrande R.",
+		"dutch|scandinavian": "Nederländskan har det slaskiga S:et och hårda slut (“backs” för “bags”). Skandinaviskan har den sjungande tonhöjden.",
+		"dutch-netherlands|dutch-belgium": "R:et i slutet av “her” och “store”: tjockt och amerikanskt klingande i Nederländerna, slaget i Flandern.",
+		"russian|polish": "Ryskt H är “kh” (“kher”), L är tungt och mörkt, och ett “y” smyger in i “need”. Polskan har ett ljust L och en fast betoning på näst sista.",
+		"russian|serbo-croatian": "Ryskan gör slut hårda (“backs” för “bags”) och konsonanter mjuka (“nyeed”). Serbiska och kroatiska håller sluten tonande och konsonanterna hårda.",
+		"russian|bulgarian": "Bulgariskan har lite av ryskans “y” i “need” och “meet”, och ett fylligt, mörkt “uh” i de små orden.",
+		"bulgarian|macedonian": "Bulgariskan suddar obetonade vokaler mot “uh”. Makedonskan håller varje vokal tydlig och drar betoningen mot början av ordet.",
+		"arabic|persian": "P och V. Arabiska: “blease”, “fife”. Persiskan har båda ljuden, men gör W till V (“ve vill”) och säger “eStella”.",
+		"arabic|turkish": "Arabiskan gör P till B och V till F. Turkiskan behåller dem, gör W till V och gör slut hårda: “Bop” för “Bob”.",
+		"persian|turkish": "Var den extra vokalen hamnar. Persiskan sätter den före (“eStella”, “espoons”); turkiskan skjuter in den (“Sitella”, “sipoons”). Turkiskan gör dessutom slut hårda.",
+		"arabic|hebrew": "R:et: rullat med tungspetsen på arabiska, i strupen på hebreiska. Hebreiskan har inga problem med P.",
+		"hindi-urdu|bengali": "På bengali blir S SH (“shix”) och F ett aspirerat P (“phibe”). Hindi behåller S och F och böjer T och D bakåt hårdare.",
+		"hindi-urdu|dravidian": "Sydindiskt tal är snabbare och böjer även L och N bakåt. Lyssna efter ett “u” efter “and” och “big”.",
+		"hindi-urdu|punjabi": "Punjabis tonhöjd studsar skarpt, och den extra vokalen kommer efter S: “sapoons” mot hindins “ispoons”.",
+		"hindi-urdu|nepali": "Nepali plattar till SH till S (“see” för “she”, “fres” för “fresh”) och är jämnare i tonhöjd.",
+		"south-asian|middle-eastern": "T och D. Bakåtböjda och ihåliga är sydasiatiskt. Är T och D vanliga men R:et hårt rullat eller P blir B, tänk Mellanöstern.",
+		"mandarin|cantonese": "Kantonesiskan klipper slut tvärt (“thick”, “snack”), gör R till L eller W och N till L, och har inget R efter vokaler. Nordlig mandarin böjer ett tungt R i “her”.",
+		"mandarin|japanese": "Japanskan sätter en vokal efter varje konsonant (“su-na-kku”) och smälter ihop L och R till ett slag. Mandarin tappar slut i stället för att lägga till.",
+		"mandarin|korean": "F och Z. Koreanska: “pibe” för “five”, “cheej” för “cheese”, och “Bob” börjar som “Pop”. Mandarin behåller F och gör TH till S.",
+		"japanese|korean": "Japanska: L och R är ett slag, och vokaler läggs till överallt (“fu-ro-ggu”). Koreanska: F blir P, Z blir J, och slut-L är tydligt.",
+		"chinese|vietnamese": "Vietnamesiskan tappar ännu fler slut (“fi” för “five”, “plea” för “please”) och gör slut-L till N: “cawn” för “call”.",
+		"mandarin-mainland|mandarin-taiwan": "R:et efter vokaler: tungt och bakåtböjt på fastlandet, saknas i Taiwan. Taiwan plattar dessutom till SH till S: “see” för “she”.",
+		"vietnamese|thai": "Thai gör R till L (“led” för “red”), lägger till “sa-” före S-grupper och betonar sista stavelsen. Vietnamesiskan tappar helt enkelt sluten.",
+		"filipino|vietnamese": "Filippinsk engelska behåller sina slut, uttalar varje R med ett slag och kan säga “pibe” för “five”. På vietnamesiska försvinner sluten.",
+		"filipino|indonesian-malay": "Filippinsk engelska har ett öppet “ah” i “snack” och “bags”. Indonesiskan klipper av “big” och “frog” med ett stopp i strupen.",
+		"thai|indonesian-malay": "Thailändskt R blir L och sista stavelsen är lång och betonad. Indonesiskt R är rullat.",
+		"west-african|east-african": "Östafrikanskt tal är lugnare, kan byta L och R (“led” för “red”) och lägger till en vokal efter “big”. Västafrikanskt har en trappstegsformad, tonal tonhöjd.",
+		"west-african|ethiopian-eritrean": "R:et efter vokaler: saknas i Västafrika (“sto” för “store”), rullat i Etiopien. Etiopiska talare bryter dessutom upp grupper: “sipoons”.",
+		"arabic-gulf|arabic-levant": "TH: talare från Gulfen behåller det. Stadsbor från Libanon, Syrien och Jordanien säger “sings” och “zeez”.",
+		"spanish-spain|spanish-latam": "TH och S. Spanien: ett bra TH i “things” och ett tjockt, slaskigt S. Latinamerika: “tings” eller “sings”, och ett lätt S.",
+		"french-france|french-canada": "TH: “ze” och “sings” i Frankrike, “de” och “tings” i Québec.",
+		"romance|slavic": "W och H. Slaviska talare säger “ve vill” och ett strävt H; romanska talare behåller W och försvagar H. Slaviska slut blir hårda: “backs” för “bags”.",
+		"germanic|slavic": "Båda gör slut hårda och säger V för W. Slaviskt R är rullat och kort I blir “ee” (“seeks”). Germansk rytm ligger närmare engelskan.",
+		"romance|middle-eastern": "Lyssna efter strupljud och ett hårt rullat R (Mellanöstern) mot rena vokaler och mjuka P, T, K (romanskt). “blease” för “please” är arabiska.",
+		"east-asian|southeast-asian": "Båda tappar slut. Sydostasiatiskt tal tappar fler och klipper varje stavelse kortare; japanska och koreanska lägger i stället till vokaler.",
+		"east-asian|south-asian": "Sydasiatiskt tal behåller sina slut, böjer T och D bakåt och rullar på i en sjungande ton. Östasiatiskt tal är hackigare och tappar eller ändrar sluten."
+	}
+}

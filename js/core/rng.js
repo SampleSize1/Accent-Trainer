@@ -1,3 +1,4 @@
+// @ts-check
 /* Random numbers that can be seeded, so a quiz can be replayed exactly in tests. */
 
 /** A small, fast generator (mulberry32). Returns a function giving numbers in [0, 1). */
