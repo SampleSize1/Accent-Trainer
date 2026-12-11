@@ -9,9 +9,10 @@
  */
 import { pick, weightedPick } from './rng.js';
 import { missRate } from './stats.js';
+import { BACK_SOON } from '../../shell/spacing.js';
 
 const AVOID_RECENT_VOICES = 12; // a voice is not reused within this many questions, when the pool allows
-const REPEAT_AFTER = [3, 5]; // a missed recording comes back this many questions later (min, max)
+const REPEAT_AFTER = [BACK_SOON, BACK_SOON + 2]; // a missed recording comes back this many questions later (min, max; from the gaps every tool keeps, shell/spacing.js)
 
 /**
  * @param {{
